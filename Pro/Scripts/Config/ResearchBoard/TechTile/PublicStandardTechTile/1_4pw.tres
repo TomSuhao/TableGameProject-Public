@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://bqkj1hjlw4fy"]
+
+[ext_resource type="Resource" uid="uid://clykwmqgirg3s" path="res://Pro/Scripts/Config/Action/TechAction/20_4pw.tres" id="1_ef44q"]
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_f1d0s"]
+[ext_resource type="Script" uid="uid://oiilkqrgsihf" path="res://Pro/Scripts/Config/Effect/action_gain_config.gd" id="3_ef44q"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_fhkg6"]
+[ext_resource type="Texture2D" uid="uid://83a6g51cmv23" path="res://Assets/Images/标准科技板/7.png" id="4_fhkg6"]
+
+[sub_resource type="Resource" id="Resource_fhkg6"]
+script = ExtResource("3_ef44q")
+action_gain = ExtResource("1_ef44q")
+metadata/_custom_type_script = "uid://oiilkqrgsihf"
+
+[resource]
+script = ExtResource("3_fhkg6")
+id = 21
+name = "4p↑"
+tech_tile_type = 6
+effect_config = Array[ExtResource("1_f1d0s")]([SubResource("Resource_fhkg6")])
+icon = ExtResource("4_fhkg6")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

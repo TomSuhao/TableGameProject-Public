@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://bdojsl1i54gsb"]
+
+[ext_resource type="Resource" uid="uid://b6c6msopj2ril" path="res://Pro/Scripts/Config/Action/SpecialAction/65_pink_gaia.tres" id="1_abf60"]
+[ext_resource type="Script" uid="uid://dmwvusoewa1p6" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_action.gd" id="2_a2s12"]
+
+[resource]
+script = ExtResource("2_a2s12")
+action = ExtResource("1_abf60")
+id = 18
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

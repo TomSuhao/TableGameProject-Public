@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://cd6v1wt3nkfki"]
+
+[ext_resource type="Resource" uid="uid://bw4r8ms155a5m" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/white_Nevlas.tres" id="1_25lfl"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_unmy7"]
+[ext_resource type="Resource" uid="uid://c1ry3jgrvbq47" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/white_Nevlas.tres" id="3_orptl"]
+[ext_resource type="Resource" uid="uid://bocydoyqmlo52" path="res://Pro/Scripts/Config/Ability/ExpandAbility/9_gp3_k_exchange.tres" id="3_unmy7"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_c30r6"]
+[ext_resource type="Resource" uid="uid://crstcc24o7yyh" path="res://Pro/Scripts/Config/Ability/TriggerAbility/46_enter_spaceship_p.tres" id="4_orptl"]
+[ext_resource type="Resource" uid="uid://1g62ojv8t8pp" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/white.tres" id="5_bucfw"]
+[ext_resource type="Resource" uid="uid://dfuq5ymd4rs8t" path="res://Pro/Scripts/Config/Ability/ExpandAbility/5_sci.tres" id="5_c30r6"]
+[ext_resource type="Texture2D" uid="uid://80kabbxre88e" path="res://Assets/Images/种族头像/7.png" id="6_bucfw"]
+
+[resource]
+script = ExtResource("4_c30r6")
+name = "超星"
+description = "超星种族
+要塞能力为两倍豆效能"
+planetary_institue = ExtResource("3_orptl")
+terraforming_board = ExtResource("5_bucfw")
+building_board = ExtResource("1_25lfl")
+facton_ability = Array[ExtResource("2_unmy7")]([ExtResource("3_unmy7"), ExtResource("4_orptl"), ExtResource("5_c30r6")])
+icon = ExtResource("6_bucfw")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

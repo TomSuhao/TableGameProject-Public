@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://dycwkywskttjk"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_7vtqm"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_jurqm"]
+[ext_resource type="Texture2D" uid="uid://wqgkf1parjm0" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc25080154996438543090939574336D4FD8DA2686C7B5E37A9C3C66FC5F2.png" id="3_jurqm"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_yoycd"]
+
+[sub_resource type="Resource" id="Resource_akbwf"]
+script = ExtResource("2_jurqm")
+condition = 24
+way = 2
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_yoycd")
+id = 10
+artifact_type = 9
+name = "sci level 3"
+effect_config = Array[ExtResource("1_7vtqm")]([SubResource("Resource_akbwf")])
+icon = ExtResource("3_jurqm")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

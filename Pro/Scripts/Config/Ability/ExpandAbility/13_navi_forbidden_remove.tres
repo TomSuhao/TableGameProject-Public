@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://bu2bhsh2p7vkg"]
+
+[ext_resource type="Resource" uid="uid://brp6abw6usjff" path="res://Pro/Scripts/Config/Ability/OverrideAbility/33_navi_forbidden.tres" id="1_oq4cg"]
+[ext_resource type="Script" uid="uid://crivo8e2uj4da" path="res://Pro/Scripts/Config/Ability/ExpandAbility/ability_remove.gd" id="2_mfqdg"]
+
+[resource]
+script = ExtResource("2_mfqdg")
+ability = ExtResource("1_oq4cg")
+id = 13
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

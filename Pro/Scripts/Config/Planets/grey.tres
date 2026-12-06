@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlanetConfig" format=3 uid="uid://pkif2kf2an66"]
+
+[ext_resource type="Texture2D" uid="uid://c6mgltf20dbu0" path="res://Assets/Images/星球/0.png" id="1_1xe41"]
+[ext_resource type="Script" uid="uid://g2mtpxdvg5te" path="res://Pro/Scripts/Config/Planets/planet_config.gd" id="2_ssear"]
+
+[resource]
+script = ExtResource("2_ssear")
+nanme = "灰星"
+planet_type = 5
+icon = ExtResource("1_1xe41")
+map_size = Vector2(85, 85)
+color = Color(0.4627451, 0.4627451, 0.4627451, 1)
+metadata/_custom_type_script = "uid://g2mtpxdvg5te"

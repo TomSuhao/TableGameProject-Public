@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://cqd0vsm32yruq"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_qwjyn"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_vq0fy"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_ap2du"]
+[ext_resource type="Resource" uid="uid://bsdn1o1nkqiha" path="res://Pro/Scripts/Config/Ability/TriggerAbility/45_passive_charge_p1.tres" id="3_edd3m"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_vq0fy")
+unlock_ability = ExtResource("3_edd3m")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_ap2du")
+id = 11
+description = "利爪要塞"
+effect_config = Array[ExtResource("1_qwjyn")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://b4lt0bkt8j32f"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_xr6hw"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_hkcui"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_3042b"]
+[ext_resource type="Texture2D" uid="uid://duhl5qfvr88h2" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc250801549964385370578F85AEB2E3091394A2E697DE00DA419DC135A9D.png" id="3_hkcui"]
+
+[sub_resource type="Resource" id="Resource_n6ivs"]
+script = ExtResource("2_hkcui")
+condition = 23
+way = 2
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_3042b")
+id = 6
+artifact_type = 8
+name = "gaia level 3"
+effect_config = Array[ExtResource("1_xr6hw")]([SubResource("Resource_n6ivs")])
+icon = ExtResource("3_hkcui")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

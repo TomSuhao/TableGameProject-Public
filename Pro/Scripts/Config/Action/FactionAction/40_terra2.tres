@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://bepgopgq7nrya"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_f2jaq"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="2_oavf2"]
+[ext_resource type="Script" uid="uid://f5bc5jmljqmd" path="res://Pro/Scripts/Config/Effect/action_enhance_config.gd" id="2_pu57b"]
+[ext_resource type="Texture2D" uid="uid://bvveyv24enq4t" path="res://Assets/Images/个人行动/15.png" id="3_pu57b"]
+
+[sub_resource type="Resource" id="Resource_7d70t"]
+script = ExtResource("2_pu57b")
+action_enhance = Dictionary[int, int]({
+0: 2
+})
+metadata/_custom_type_script = "uid://f5bc5jmljqmd"
+
+[resource]
+script = ExtResource("2_oavf2")
+id = 40
+action_type = 26
+name = "terra2"
+action_area = 5
+effect_config = Array[ExtResource("1_f2jaq")]([SubResource("Resource_7d70t")])
+icon = ExtResource("3_pu57b")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

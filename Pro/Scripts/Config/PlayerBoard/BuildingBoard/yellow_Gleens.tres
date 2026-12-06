@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://goxdw34i5om7"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_uehjs"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_c4ddj"]
+[ext_resource type="Texture2D" uid="uid://mn6pqygon0vi" path="res://Assets/Images/种族学院收入/1.png" id="2_usb4p"]
+[ext_resource type="Texture2D" uid="uid://bpuim2n2ssm7r" path="res://Assets/Images/种族矿场收入/1.png" id="3_s3o2q"]
+[ext_resource type="Texture2D" uid="uid://de47arvuap6u6" path="res://Assets/Images/种族要塞收入/1.png" id="4_qbejh"]
+[ext_resource type="Texture2D" uid="uid://ba4wxso2ubxv4" path="res://Assets/Images/种族实验室收入/1.png" id="5_fy47m"]
+[ext_resource type="Texture2D" uid="uid://dmoypmklnnfvt" path="res://Assets/Images/种族交易中心收入/1.png" id="7_grssj"]
+
+[resource]
+script = ExtResource("2_c4ddj")
+id = 9
+description = "格伦建筑面板"
+base_resource = Dictionary[int, int]({
+0: 15,
+1: 5,
+2: 3,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 2,
+1: 4
+})
+base_income = Dictionary[int, int]({
+1: 1,
+2: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_uehjs")
+planetary_institue_income = Dictionary[int, int]({
+1: 1,
+5: 4
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+0: 2
+})
+miner_income_icon = ExtResource("3_s3o2q")
+trading_center_income_icon = ExtResource("7_grssj")
+research_lab_income_icon = ExtResource("5_fy47m")
+academies_income_icon = ExtResource("2_usb4p")
+planetary_institue_income_icon = ExtResource("4_qbejh")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://chb7jpqf3n6sr"]
+
+[ext_resource type="Script" uid="uid://dmaodahvtb00f" path="res://Pro/Scripts/Config/Ability/TriggerAbility/gaia_gain_tech_tile.gd" id="1_jevvu"]
+
+[resource]
+script = ExtResource("1_jevvu")
+power_cost_per_tile = 4
+id = 47
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

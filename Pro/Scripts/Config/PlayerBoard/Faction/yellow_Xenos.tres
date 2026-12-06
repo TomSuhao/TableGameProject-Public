@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://dj5qsldrqdvqu"]
+
+[ext_resource type="Resource" uid="uid://cdfg3pnsedv67" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/yellow_Xenos.tres" id="1_7t74j"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_fv0ic"]
+[ext_resource type="Resource" uid="uid://dpbaccyc63j8k" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/yellow_Xenos.tres" id="3_fv0ic"]
+[ext_resource type="Resource" uid="uid://b0taax287n8nv" path="res://Pro/Scripts/Config/Ability/ExpandAbility/2_qic.tres" id="3_t4ugt"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_qwmby"]
+[ext_resource type="Resource" uid="uid://cqpqq5qneltve" path="res://Pro/Scripts/Config/Ability/ExpandAbility/17_o_p3_exchange.tres" id="4_t4ugt"]
+[ext_resource type="Texture2D" uid="uid://cp4le1u7uartu" path="res://Assets/Images/种族头像/2.png" id="5_qwmby"]
+[ext_resource type="Resource" uid="uid://wawkuwah27b5" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/yellow.tres" id="5_t4ugt"]
+
+[resource]
+script = ExtResource("4_qwmby")
+id = 8
+name = "异空"
+description = "异空种族"
+faction_type = 8
+planetary_institue = ExtResource("3_fv0ic")
+terraforming_board = ExtResource("5_t4ugt")
+building_board = ExtResource("1_7t74j")
+facton_ability = Array[ExtResource("2_fv0ic")]([ExtResource("3_t4ugt"), ExtResource("4_t4ugt")])
+icon = ExtResource("5_qwmby")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

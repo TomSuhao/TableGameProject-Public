@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://cxt4blc6d5gut"]
+
+[ext_resource type="Resource" uid="uid://chnq5sg05mgmq" path="res://Pro/Scripts/Config/Action/SpecialAction/63_advance_lowest_level.tres" id="1_qujmc"]
+[ext_resource type="Script" uid="uid://dmwvusoewa1p6" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_action.gd" id="2_1meb4"]
+
+[resource]
+script = ExtResource("2_1meb4")
+action = ExtResource("1_qujmc")
+id = 16
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

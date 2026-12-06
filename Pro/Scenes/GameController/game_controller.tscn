@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://x02oi8qrbjld"]
+
+[ext_resource type="Script" uid="uid://cdf615fhtsppa" path="res://Pro/Scripts/GameController/game_controller.gd" id="1_y7ted"]
+
+[node name="GameController" type="Node" unique_id=1600968594]
+script = ExtResource("1_y7ted")

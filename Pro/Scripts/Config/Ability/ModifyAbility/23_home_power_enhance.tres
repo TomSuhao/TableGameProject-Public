@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://cq7qabjvo7ccb"]
+
+[ext_resource type="Script" uid="uid://f7ok4emc3jxn" path="res://Pro/Scripts/Config/Ability/ModifyAbility/home_power_enhance.gd" id="1_6no83"]
+
+[resource]
+script = ExtResource("1_6no83")
+enhance_value = 1
+id = 23

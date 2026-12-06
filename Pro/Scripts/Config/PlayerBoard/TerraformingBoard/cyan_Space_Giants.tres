@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TerraformingBoardConfig" load_steps=2 format=3 uid="uid://n18g7dyovsdl"]
+
+[ext_resource type="Script" uid="uid://dj2rdd8o7st3k" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/terraforming_board_config.gd" id="1_bnbct"]
+
+[resource]
+script = ExtResource("1_bnbct")
+id = 10
+terra_type = 1
+home_planet = 7
+same_value = 2
+green_value = 2
+color = Color(0, 1, 1, 1)
+metadata/_custom_type_script = "uid://dj2rdd8o7st3k"

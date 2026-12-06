@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="FederationConfig" format=3 uid="uid://cc0j1ebsthyej"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_70d5y"]
+[ext_resource type="Script" uid="uid://blak54pvs128s" path="res://Pro/Scripts/Config/Effect/resource_gain_config.gd" id="2_0410c"]
+[ext_resource type="Texture2D" uid="uid://ceqm0lmnu670t" path="res://Assets/Images/联邦标记/33.png" id="3_13wx1"]
+[ext_resource type="Script" uid="uid://buw3w6oqf7s5b" path="res://Pro/Scripts/Config/Federation/federation_config.gd" id="3_pca37"]
+[ext_resource type="Texture2D" uid="uid://dexg8dgtklirt" path="res://Assets/Images/联邦标记/13.png" id="4_et6ss"]
+
+[sub_resource type="Resource" id="Resource_ooidw"]
+script = ExtResource("2_0410c")
+resource_gain = Dictionary[int, int]({
+4: 8,
+6: 2
+})
+metadata/_custom_type_script = "uid://blak54pvs128s"
+
+[resource]
+script = ExtResource("3_pca37")
+id = 8
+federation_type = 1
+name = "8vp 2p1"
+is_available = true
+effect_config = Array[ExtResource("1_70d5y")]([SubResource("Resource_ooidw")])
+amount = 3
+icon = ExtResource("3_13wx1")
+icon_back = ExtResource("4_et6ss")
+metadata/_custom_type_script = "uid://buw3w6oqf7s5b"

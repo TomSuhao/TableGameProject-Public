@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BuildingConfig" format=3 uid="uid://c60fewatrdifk"]
+
+[ext_resource type="Texture2D" uid="uid://bs3s0mb0lw6j7" path="res://Assets/Images/建筑/1.png" id="1_verwf"]
+[ext_resource type="Script" uid="uid://gjawgru3eqr7" path="res://Pro/Scripts/Config/Buildings/building_config.gd" id="2_1oqxc"]
+
+[resource]
+script = ExtResource("2_1oqxc")
+building_type = 4
+name = "学院"
+power = 3
+amount = 2
+cost = Dictionary[int, int]({
+0: 6,
+1: 6
+})
+icon = ExtResource("1_verwf")
+map_size = Vector2(80, 80)
+metadata/_custom_type_script = "uid://gjawgru3eqr7"

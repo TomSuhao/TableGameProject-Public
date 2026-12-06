@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3 uid="uid://i6glxkgbbha7"]
+
+[ext_resource type="Script" uid="uid://bym8rchisnex2" path="res://Pro/Scripts/Config/Ability/TriggerAbility/building_ability_unlock.gd" id="1_sykwl"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_oqw7t"]
+[ext_resource type="Resource" uid="uid://dc4kqbbn3ibk1" path="res://Pro/Scripts/Config/Ability/ExpandAbility/14_q_forbidden_remove.tres" id="3_ceeqp"]
+
+[sub_resource type="Resource" id="Resource_4lxmd"]
+script = ExtResource("2_oqw7t")
+unlock_ability = ExtResource("3_ceeqp")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("1_sykwl")
+building_type = 7
+unlock = SubResource("Resource_4lxmd")
+id = 44
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

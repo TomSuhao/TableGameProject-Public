@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://gy4ehe7njx16"]
+
+[ext_resource type="Resource" uid="uid://bkyh43pc50e48" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/blue_Lantids.tres" id="1_iljeu"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_qbbnu"]
+[ext_resource type="Resource" uid="uid://byub0dd0q062c" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/blue_Lantids.tres" id="3_iljeu"]
+[ext_resource type="Resource" uid="uid://bkafwy2mctjns" path="res://Pro/Scripts/Config/Ability/OverrideAbility/31_miner_occupy.tres" id="3_qbbnu"]
+[ext_resource type="Texture2D" uid="uid://c4wnqu7npqmx6" path="res://Assets/Images/种族头像/6.png" id="4_31sfl"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_wot2p"]
+[ext_resource type="Resource" uid="uid://duocbtpwugla" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/blue.tres" id="5_hlr6e"]
+
+[resource]
+script = ExtResource("4_wot2p")
+id = 3
+name = "海豚"
+description = "海豚种族"
+faction_type = 3
+planetary_institue = ExtResource("3_iljeu")
+terraforming_board = ExtResource("5_hlr6e")
+building_board = ExtResource("1_iljeu")
+facton_ability = Array[ExtResource("2_qbbnu")]([ExtResource("3_qbbnu")])
+icon = ExtResource("4_31sfl")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

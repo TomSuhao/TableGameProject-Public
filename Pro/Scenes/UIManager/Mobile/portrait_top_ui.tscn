@@ -1,0 +1,887 @@
+[gd_scene format=3 uid="uid://ev1nxxt3w18f"]
+
+[ext_resource type="Script" uid="uid://bxk05lw5vfsfk" path="res://Pro/Scripts/UIManager/top_ui.gd" id="1_vbd6e"]
+[ext_resource type="Texture2D" uid="uid://chkfk8f47b7v4" path="res://Assets/Images/星球/10.png" id="2_uakpg"]
+[ext_resource type="Texture2D" uid="uid://4gyvce7labsp" path="res://Assets/Images/星球/11.png" id="3_4eq26"]
+[ext_resource type="Texture2D" uid="uid://dl4hg2khqegud" path="res://Assets/Images/星球/3.png" id="4_hyrby"]
+[ext_resource type="Texture2D" uid="uid://c6mgltf20dbu0" path="res://Assets/Images/星球/0.png" id="5_qgqdn"]
+[ext_resource type="Texture2D" uid="uid://3337swbl70m7" path="res://Assets/Images/星球/1.png" id="6_gwti3"]
+[ext_resource type="Texture2D" uid="uid://ceepavfvsekj2" path="res://Assets/Images/星球/8.png" id="7_p4xnl"]
+[ext_resource type="Texture2D" uid="uid://uwbyhga2p40r" path="res://Assets/Images/星球/4.png" id="8_rptl0"]
+[ext_resource type="Texture2D" uid="uid://cqn4phcew26s" path="res://Assets/Images/星球/5.png" id="9_ncthv"]
+[ext_resource type="Texture2D" uid="uid://dhoqwf44dipss" path="res://Assets/Images/星球/2.png" id="10_lox5g"]
+[ext_resource type="Texture2D" uid="uid://c6vpmssud3bev" path="res://Assets/Images/星球/7.png" id="11_1epte"]
+[ext_resource type="Texture2D" uid="uid://bj6n5cxspq88n" path="res://Assets/Images/星球/9.png" id="12_7x5bw"]
+[ext_resource type="Texture2D" uid="uid://bfy3nphnyun43" path="res://Assets/Images/特殊/10.png" id="13_l0bmb"]
+[ext_resource type="Texture2D" uid="uid://cyjq06yvobo8x" path="res://Assets/Images/特殊/11.png" id="14_6yaxk"]
+[ext_resource type="Texture2D" uid="uid://cup0x7e0chkpa" path="res://Assets/Images/特殊/12.png" id="15_obv56"]
+
+[node name="TopUI" type="Control" unique_id=1276876655]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+size_flags_horizontal = 0
+mouse_filter = 2
+script = ExtResource("1_vbd6e")
+
+[node name="planet" type="HBoxContainer" parent="." unique_id=792209140]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -617.0
+offset_bottom = 50.0
+grow_horizontal = 0
+
+[node name="cyan" type="TextureRect" parent="planet" unique_id=1921646102]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("2_uakpg")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="cyan_container" type="HBoxContainer" parent="planet/cyan" unique_id=28404252]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/cyan/cyan_container" unique_id=1112289478]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/cyan/cyan_container" unique_id=1687722238]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/cyan/cyan_container" unique_id=245772459]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/cyan/cyan_container" unique_id=123935122]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="cyan_terra" type="Label" parent="planet/cyan" unique_id=2049865518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pink" type="TextureRect" parent="planet" unique_id=112366642]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("3_4eq26")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="pink_container" type="HBoxContainer" parent="planet/pink" unique_id=1908556561]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/pink/pink_container" unique_id=1985429843]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="planet/pink/pink_container/ColorRect" unique_id=1924233874]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 3.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="planet/pink/pink_container" unique_id=835798831]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label2" type="Label" parent="planet/pink/pink_container/ColorRect2" unique_id=524125118]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect3" type="ColorRect" parent="planet/pink/pink_container" unique_id=1831736281]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect4" type="ColorRect" parent="planet/pink/pink_container" unique_id=1850884544]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="brown" type="TextureRect" parent="planet" unique_id=1245367732]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("4_hyrby")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="brown_container" type="HBoxContainer" parent="planet/brown" unique_id=1392146964]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/brown/brown_container" unique_id=1193234766]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/brown/brown_container" unique_id=1222991717]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/brown/brown_container" unique_id=733896847]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/brown/brown_container" unique_id=1749308888]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="brown_terra" type="Label" parent="planet/brown" unique_id=307844416]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="grey" type="TextureRect" parent="planet" unique_id=784347985]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("5_qgqdn")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="grey_container" type="HBoxContainer" parent="planet/grey" unique_id=1008266372]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/grey/grey_container" unique_id=260569626]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/grey/grey_container" unique_id=92403508]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/grey/grey_container" unique_id=1055923422]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/grey/grey_container" unique_id=1983323157]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="grey_terra" type="Label" parent="planet/grey" unique_id=219866004]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="white" type="TextureRect" parent="planet" unique_id=342782930]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("6_gwti3")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="white_container" type="HBoxContainer" parent="planet/white" unique_id=291547817]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/white/white_container" unique_id=1404999745]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/white/white_container" unique_id=335641089]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/white/white_container" unique_id=1090202234]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/white/white_container" unique_id=1319468133]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="white_terra" type="Label" parent="planet/white" unique_id=1521965787]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="blue" type="TextureRect" parent="planet" unique_id=771908235]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("7_p4xnl")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="blue_container" type="HBoxContainer" parent="planet/blue" unique_id=1250377615]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/blue/blue_container" unique_id=1504981624]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/blue/blue_container" unique_id=822211607]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/blue/blue_container" unique_id=1719190133]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/blue/blue_container" unique_id=1046945884]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="blue_terra" type="Label" parent="planet/blue" unique_id=489935566]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="red" type="TextureRect" parent="planet" unique_id=974995475]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("8_rptl0")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="red_container" type="HBoxContainer" parent="planet/red" unique_id=850280045]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/red/red_container" unique_id=986315962]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/red/red_container" unique_id=1690673532]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/red/red_container" unique_id=1453512115]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/red/red_container" unique_id=1920590608]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="red_terra" type="Label" parent="planet/red" unique_id=2090314812]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="orange" type="TextureRect" parent="planet" unique_id=93183397]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("9_ncthv")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="orange_container" type="HBoxContainer" parent="planet/orange" unique_id=1309975440]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/orange/orange_container" unique_id=1770064184]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/orange/orange_container" unique_id=280297099]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/orange/orange_container" unique_id=1905085657]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/orange/orange_container" unique_id=1531626028]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="orange_terra" type="Label" parent="planet/orange" unique_id=901982511]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="yellow" type="TextureRect" parent="planet" unique_id=1551146064]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("10_lox5g")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="yellow_container" type="HBoxContainer" parent="planet/yellow" unique_id=104975840]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/yellow/yellow_container" unique_id=1452576257]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/yellow/yellow_container" unique_id=1579534650]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/yellow/yellow_container" unique_id=1008837475]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/yellow/yellow_container" unique_id=1081290755]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="yellow_terra" type="Label" parent="planet/yellow" unique_id=1846242338]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="green" type="TextureRect" parent="planet" unique_id=1833204218]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("11_1epte")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="green_container" type="HBoxContainer" parent="planet/green" unique_id=1353362267]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/green/green_container" unique_id=1555269039]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="planet/green/green_container" unique_id=1920188990]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="planet/green/green_container" unique_id=1009782116]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="planet/green/green_container" unique_id=695694810]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="green_terra" type="Label" parent="planet/green" unique_id=618872679]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="black" type="TextureRect" parent="planet" unique_id=469015779]
+custom_minimum_size = Vector2(35, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("12_7x5bw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="black_container" type="HBoxContainer" parent="planet/black" unique_id=1044280742]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="planet/black/black_container" unique_id=1480170695]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="turn" type="HBoxContainer" parent="." unique_id=1907062420]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 1
+offset_left = 450.0
+offset_top = 70.0
+offset_right = 554.0
+offset_bottom = 100.0
+
+[node name="ColorRect" type="ColorRect" parent="turn" unique_id=608885932]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="turn" unique_id=2112538317]
+layout_mode = 2
+text = "pass"
+
+[node name="ColorRect2" type="ColorRect" parent="turn" unique_id=615116945]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="button_right" type="HBoxContainer" parent="." unique_id=1234621716]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -440.0
+offset_top = 140.0
+offset_bottom = 190.0
+grow_horizontal = 0
+alignment = 2
+
+[node name="Button_undo" type="Button" parent="button_right" unique_id=1232452206]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "大撤回"
+
+[node name="Button_refresh" type="Button" parent="button_right" unique_id=1003973601]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "刷新"
+
+[node name="Button_return" type="Button" parent="button_right" unique_id=1681861520]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "退出"
+
+[node name="Button_save" type="Button" parent="button_right" unique_id=938780818]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "保存"
+
+[node name="Button_load" type="Button" parent="button_right" unique_id=1979479644]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "读取"
+
+[node name="Button_setting" type="Button" parent="button_right" unique_id=420990024]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "设置"
+
+[node name="prompt_banner" type="Label" parent="." unique_id=191797603]
+modulate = Color(1, 1, 0, 1)
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 1
+offset_left = 450.0
+offset_top = 100.0
+offset_right = 550.0
+offset_bottom = 130.0
+text = "选择你的行动"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer_top_left" type="MarginContainer" parent="." unique_id=514125354]
+layout_mode = 1
+offset_right = 104.0
+offset_bottom = 50.0
+
+[node name="sector" type="HBoxContainer" parent="MarginContainer_top_left" unique_id=2027444747]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+
+[node name="sector" type="TextureRect" parent="MarginContainer_top_left/sector" unique_id=567353917]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("13_l0bmb")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="sector_container" type="HBoxContainer" parent="MarginContainer_top_left/sector/sector" unique_id=1847825184]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer_top_left/sector/sector/sector_container" unique_id=594170633]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="MarginContainer_top_left/sector/sector/sector_container/ColorRect" unique_id=454794987]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 3.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer_top_left/sector/sector/sector_container" unique_id=527959514]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label2" type="Label" parent="MarginContainer_top_left/sector/sector/sector_container/ColorRect2" unique_id=490083653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer_top_left/sector/sector/sector_container" unique_id=496198765]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer_top_left/sector/sector/sector_container" unique_id=2039793412]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="deepspace" type="TextureRect" parent="MarginContainer_top_left/sector" unique_id=191520348]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("14_6yaxk")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="deepspace_container" type="HBoxContainer" parent="MarginContainer_top_left/sector/deepspace" unique_id=180139445]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer_top_left/sector/deepspace/deepspace_container" unique_id=348477618]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="MarginContainer_top_left/sector/deepspace/deepspace_container/ColorRect" unique_id=2111129977]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 3.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer_top_left/sector/deepspace/deepspace_container" unique_id=516789966]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label2" type="Label" parent="MarginContainer_top_left/sector/deepspace/deepspace_container/ColorRect2" unique_id=251236043]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer_top_left/sector/deepspace/deepspace_container" unique_id=1351055692]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer_top_left/sector/deepspace/deepspace_container" unique_id=281919314]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="type" type="TextureRect" parent="MarginContainer_top_left/sector" unique_id=1779812694]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("15_obv56")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="type_container" type="HBoxContainer" parent="MarginContainer_top_left/sector/type" unique_id=1655975523]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer_top_left/sector/type/type_container" unique_id=63179097]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="MarginContainer_top_left/sector/type/type_container/ColorRect" unique_id=2032472461]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 3.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer_top_left/sector/type/type_container" unique_id=1028982922]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label2" type="Label" parent="MarginContainer_top_left/sector/type/type_container/ColorRect2" unique_id=186355366]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = 1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer_top_left/sector/type/type_container" unique_id=1520019497]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer_top_left/sector/type/type_container" unique_id=742353694]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[connection signal="button_down" from="button_right/Button_undo" to="." method="_on_button_undo_button_down"]
+[connection signal="button_down" from="button_right/Button_refresh" to="." method="_on_button_refresh_button_down"]
+[connection signal="button_down" from="button_right/Button_return" to="." method="_on_button_return_button_down"]
+[connection signal="button_down" from="button_right/Button_save" to="." method="_on_button_save_button_down"]
+[connection signal="button_down" from="button_right/Button_load" to="." method="_on_button_load_button_down"]
+[connection signal="button_down" from="button_right/Button_setting" to="." method="_on_button_setting_button_down"]

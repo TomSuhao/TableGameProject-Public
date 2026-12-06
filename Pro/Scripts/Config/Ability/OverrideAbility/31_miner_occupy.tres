@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://bkafwy2mctjns"]
+
+[ext_resource type="Script" uid="uid://dxrobljemdekc" path="res://Pro/Scripts/Config/Ability/OverrideAbility/miner_occupy.gd" id="1_q4x34"]
+
+[resource]
+script = ExtResource("1_q4x34")
+id = 31
+metadata/_custom_type_script = "uid://dq264hkijfmsd"

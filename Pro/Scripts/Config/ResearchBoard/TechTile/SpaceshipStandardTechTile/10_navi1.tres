@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://cq6wuohtm6g3a"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_8ia3r"]
+[ext_resource type="Script" uid="uid://d0bdu2tvl3brw" path="res://Pro/Scripts/Config/Effect/state_effect_config.gd" id="2_yo4nt"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_07jxp"]
+[ext_resource type="Texture2D" uid="uid://jedte5n0kwmq" path="res://Assets/Images/标准科技板/10.png" id="3_yo4nt"]
+
+[sub_resource type="Resource" id="Resource_b5xqx"]
+script = ExtResource("2_yo4nt")
+state_type = Dictionary[int, int]({
+1: 1
+})
+metadata/_custom_type_script = "uid://d0bdu2tvl3brw"
+
+[resource]
+script = ExtResource("3_07jxp")
+id = 10
+name = "navi1"
+tech_tile_type = 10
+tech_tile_area = 1
+effect_config = Array[ExtResource("1_8ia3r")]([SubResource("Resource_b5xqx")])
+icon = ExtResource("3_yo4nt")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

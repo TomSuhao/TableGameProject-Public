@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://bk0rbn7fcga6e"]
+
+[ext_resource type="Script" uid="uid://cghxld75w28x3" path="res://Pro/Scripts/lobby_controller.gd" id="1_s1tsx"]
+[ext_resource type="PackedScene" uid="uid://cxs6sj0kp55u2" path="res://Pro/Scenes/faction_stats_ui.tscn" id="2_kq7dl"]
+[ext_resource type="PackedScene" uid="uid://plfeso3jcmvx" path="res://Pro/Scenes/Chat/chat_panel.tscn" id="3_chat"]
+
+[node name="Lobby" type="Control" unique_id=1802472031]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s1tsx")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=984103369]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -156.0
+offset_right = 227.0
+offset_bottom = 156.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1110105762]
+layout_mode = 2
+
+[node name="player_name" type="LineEdit" parent="HBoxContainer/VBoxContainer" unique_id=109689187]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+placeholder_text = "player_name"
+
+[node name="ip_adress" type="LineEdit" parent="HBoxContainer/VBoxContainer" unique_id=1652928711]
+visible = false
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "127.0.0.1"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=889971184]
+visible = false
+layout_mode = 2
+
+[node name="host" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=2123533613]
+custom_minimum_size = Vector2(40, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "host"
+
+[node name="join" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1110307351]
+custom_minimum_size = Vector2(40, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "join
+"
+
+[node name="steam_host" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1925293722]
+visible = false
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "host"
+
+[node name="steam_find" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=949461013]
+visible = false
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "find"
+
+[node name="server_host" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=863398612]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "创建房间"
+
+[node name="server_find" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=162556130]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "搜索房间"
+
+[node name="start" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1865453551]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "开始联机游戏"
+
+[node name="server_join" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=2077504022]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "快速重连"
+
+[node name="leave" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=14755785]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "离开房间"
+
+[node name="local_start" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1450026454]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "开始本地游戏"
+
+[node name="replay_start" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1292930602]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "回放模式"
+
+[node name="connect_network" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=17698651]
+visible = false
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "connect"
+
+[node name="Panel" type="Panel" parent="HBoxContainer" unique_id=27866626]
+custom_minimum_size = Vector2(300, 250)
+layout_mode = 2
+
+[node name="Room" type="VBoxContainer" parent="HBoxContainer/Panel" unique_id=2008597481]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -106.5
+offset_right = 106.5
+offset_bottom = 207.0
+grow_horizontal = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/Panel/Room" unique_id=2062847095]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+size_flags_vertical = 0
+text = "房间"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer" unique_id=683300685]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="HBoxContainer/VBoxContainer2" unique_id=1249877756]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer2/Panel" unique_id=285671818]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "大厅"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="steam_room" type="ItemList" parent="HBoxContainer/VBoxContainer2" unique_id=2000315550]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/v_separation = 10
+scroll_hint_mode = 3
+
+[node name="Button" type="Button" parent="." unique_id=213722643]
+visible = false
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Button_faction_stats" type="Button" parent="." unique_id=1826026837]
+visible = false
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -36.0
+offset_right = 36.0
+offset_bottom = 31.0
+grow_horizontal = 2
+text = "种族统计"
+
+[node name="FactionStatsUI" parent="." unique_id=1028729143 instance=ExtResource("2_kq7dl")]
+visible = false
+layout_mode = 1
+
+[node name="ChatPanel" parent="." unique_id=240774434 instance=ExtResource("3_chat")]
+
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/HBoxContainer/host" to="." method="_on_host_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/HBoxContainer/join" to="." method="_on_join_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/steam_host" to="." method="_on_steam_host_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/steam_find" to="." method="_on_steam_find_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/server_host" to="." method="_on_server_host_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/server_find" to="." method="_on_server_find_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/start" to="." method="_on_start_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/server_join" to="." method="_on_server_join_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/leave" to="." method="_on_leave_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/local_start" to="." method="_on_local_start_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/replay_start" to="." method="_on_replay_start_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/connect_network" to="." method="_on_connect_network_button_down"]
+[connection signal="item_activated" from="HBoxContainer/VBoxContainer2/steam_room" to="." method="_on_steam_room_item_activated"]
+[connection signal="item_clicked" from="HBoxContainer/VBoxContainer2/steam_room" to="." method="_on_steam_room_item_clicked"]
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button_faction_stats" to="." method="_on_button_faction_stats_button_down"]

@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bv7p4p6v3hy5v"]
+
+[ext_resource type="Script" uid="uid://dkdl0vxam13hy" path="res://Pro/Scripts/UIManager/setting_ui.gd" id="1_h1vx1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vx00p"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="SettingUI" type="Control" unique_id=351871828]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h1vx1")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1414926882]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1767551039]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vx00p")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=476584664]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=586750390]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1451963403]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Button_window" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=331195484]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "窗口模式"
+
+[node name="Button_windwo_fullscreen" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1122561558]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "无边框全屏"
+
+[node name="Button_fullscreen" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=493657937]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "独占全屏"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1214536822]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/line_separation = 5
+text = "平衡性调整
+飞城 4分
+格伦 1o
+人类 2k 盖亚机可以作为距离计算起点
+伊塔进舰不爆豆
+利爪 进舰改为 7分加爆豆
+火人5分进舰
+女王 要塞技能ok
+智械 上绿1q 初始一级盖
+星域o 改为星域pass 1
+3k高科 改为 4k高科
+原版经济轨"
+
+[node name="version" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1303788787]
+layout_mode = 2
+text = "版本号: 0.31"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=1310074885]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer/Button_window" to="." method="_on_button_window_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer/Button_windwo_fullscreen" to="." method="_on_button_windwo_fullscreen_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer/Button_fullscreen" to="." method="_on_button_fullscreen_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

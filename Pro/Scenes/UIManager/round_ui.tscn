@@ -1,0 +1,473 @@
+[gd_scene format=3 uid="uid://boac6i0mbi0pp"]
+
+[ext_resource type="Script" uid="uid://c30u48q7l8u38" path="res://Pro/Scripts/UIManager/round_ui.gd" id="1_u2nfe"]
+[ext_resource type="Texture2D" uid="uid://derb25kqqamsh" path="res://Assets/Images/助推板/2.png" id="2_k24fr"]
+[ext_resource type="Texture2D" uid="uid://b5ejbh5xldlfo" path="res://Assets/Images/助推板/6.png" id="3_0cflq"]
+[ext_resource type="Texture2D" uid="uid://cemn11ts5tu1a" path="res://Assets/Images/助推板/9.png" id="4_uaxvb"]
+[ext_resource type="Texture2D" uid="uid://bgy0g0cvsfe01" path="res://Assets/Images/助推板/1.png" id="5_8aqh3"]
+[ext_resource type="Texture2D" uid="uid://c0us6spl4kcdm" path="res://Assets/Images/助推板/httpssteamusercontentaakamaihdnetugc2323362510596618904FB762F20714EC3DD2968D0465543791E4CFE2A08.png" id="6_xkcpl"]
+[ext_resource type="Texture2D" uid="uid://xew2k4y7f0u4" path="res://Assets/Images/助推板/httpssteamusercontentaakamaihdnetugc2323362510596617388068F9E028048337E03ACC0F6A0AFA76711F31FC4.png" id="7_7mlh2"]
+[ext_resource type="Texture2D" uid="uid://b0bwxmgyissei" path="res://Assets/Images/助推板/8.png" id="8_k5sxt"]
+[ext_resource type="Texture2D" uid="uid://dagtx7klkoqfv" path="res://Assets/Images/助推板/httpssteamusercontentaakamaihdnetugc2323362510596622178314CD8052DE0E74BA3C66029717900D0138F07C0.png" id="9_2xuls"]
+[ext_resource type="Texture2D" uid="uid://b2u1jjvivg4nk" path="res://Assets/Images/助推板/0.png" id="10_huuvw"]
+[ext_resource type="Texture2D" uid="uid://bxujkfnhqtjq4" path="res://Assets/Images/助推板/5.png" id="11_amwy7"]
+[ext_resource type="Texture2D" uid="uid://du17g2qrl54bm" path="res://Assets/Images/助推板/3.png" id="12_72e7n"]
+[ext_resource type="Texture2D" uid="uid://dgup26hqaece1" path="res://Assets/Images/助推板/7.png" id="13_eesvg"]
+[ext_resource type="Texture2D" uid="uid://brtag8j1a6531" path="res://Assets/Images/助推板/httpssteamusercontentaakamaihdnetugc23233625105966205428C9ADF9E1FF69D5D160FD8783CD63E2682E6D9EA.png" id="14_7woi1"]
+[ext_resource type="Texture2D" uid="uid://dfr5gxuqm5e1g" path="res://Assets/Images/助推板/4.png" id="15_sn4g1"]
+[ext_resource type="Texture2D" uid="uid://dubbgskl3eyqq" path="res://Assets/Images/回合计分/8.png" id="16_7woi1"]
+[ext_resource type="Texture2D" uid="uid://c7sqx1youdhd0" path="res://Assets/Images/回合计分/9.png" id="17_sn4g1"]
+[ext_resource type="Texture2D" uid="uid://bss6p6cacqqpo" path="res://Assets/Images/回合计分/3.png" id="18_ywk75"]
+[ext_resource type="Texture2D" uid="uid://cy6vwxkqmqcgr" path="res://Assets/Images/回合计分/2.png" id="19_v86sh"]
+[ext_resource type="Texture2D" uid="uid://16kboj5223th" path="res://Assets/Images/回合计分/5.png" id="20_4fhe7"]
+[ext_resource type="Texture2D" uid="uid://cu3s8u5ft17w8" path="res://Assets/Images/回合计分/httpssteamusercontentaakamaihdnetugc232336251059706261691C98949181158BDA0248B86877F13D33B3AB033.png" id="21_f0a5g"]
+[ext_resource type="Texture2D" uid="uid://we73bv1m7tvj" path="res://Assets/Images/回合计分/6.png" id="22_v77pt"]
+[ext_resource type="Texture2D" uid="uid://dfjkmvlbh3xqp" path="res://Assets/Images/回合计分/4.png" id="23_sw462"]
+[ext_resource type="Texture2D" uid="uid://dfac7t0u5u42r" path="res://Assets/Images/回合计分/7.png" id="24_o62x3"]
+[ext_resource type="Texture2D" uid="uid://cc4evsvlhxs6h" path="res://Assets/Images/回合计分/1.png" id="25_5mjwa"]
+[ext_resource type="Texture2D" uid="uid://b0xrfic4eecss" path="res://Assets/Images/回合计分/httpssteamusercontentaakamaihdnetugc2323362510597060405F2A4D028BE05D2C975E36C859780A422AF8DB0D5.png" id="26_5gowj"]
+[ext_resource type="Texture2D" uid="uid://bw8m6xwhe8iy8" path="res://Assets/Images/回合计分/httpssteamusercontentaakamaihdnetugc23233625105970647339ACB0B46771CBAB489829E2EA3BA99406A05AFD3.png" id="27_bm2i6"]
+[ext_resource type="Texture2D" uid="uid://dbtqyewfc0uxv" path="res://Assets/Images/终局计分/3.png" id="28_5mjwa"]
+[ext_resource type="Texture2D" uid="uid://kxqmfojxnofy" path="res://Assets/Images/终局计分/8.png" id="29_5gowj"]
+[ext_resource type="Texture2D" uid="uid://krdv1jsib1pr" path="res://Assets/Images/终局计分/4.png" id="30_bm2i6"]
+[ext_resource type="Texture2D" uid="uid://byixy41u2ns35" path="res://Assets/Images/终局计分/2.png" id="31_ob1ec"]
+[ext_resource type="Texture2D" uid="uid://bcr81rlgv5mj5" path="res://Assets/Images/终局计分/1.png" id="32_qqj8j"]
+[ext_resource type="Texture2D" uid="uid://dsg43s7ginw47" path="res://Assets/Images/终局计分/5.png" id="33_crfwp"]
+[ext_resource type="Texture2D" uid="uid://cgrkc0q7jayo0" path="res://Assets/Images/终局计分/7.png" id="34_355cu"]
+[ext_resource type="Texture2D" uid="uid://bgnv06o64fnhy" path="res://Assets/Images/终局计分/6.png" id="35_a160w"]
+[ext_resource type="Texture2D" uid="uid://bnw003yqh34gu" path="res://Assets/Images/终局计分/0.png" id="36_p6qol"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bod7h"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="Round_manager" type="Control" unique_id=942717093]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u2nfe")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=103389989]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=442966457]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bod7h")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=187370066]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_bottom = 30
+
+[node name="Container" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=1132507590]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 20
+
+[node name="player_contaner" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container" unique_id=262993842]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="booster1" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=1397093246]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="booster2" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=141315887]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster3" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=1896431061]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster4" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=653474118]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster5" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=829539990]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster6" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=196979655]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster7" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/player_contaner" unique_id=765489327]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+
+[node name="booster" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container" unique_id=1960306106]
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="big_building4_4pw" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1705500130]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("2_k24fr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="research_lab3_k" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1464875203]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("3_0cflq")
+expand_icon = true
+
+[node name="trading_center2_o" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1489986393]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("4_uaxvb")
+expand_icon = true
+
+[node name="miner1_o" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=334487555]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("5_8aqh3")
+expand_icon = true
+
+[node name="gaia3_o" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1318136529]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("6_xkcpl")
+expand_icon = true
+
+[node name="deepspace2_3c" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1018090552]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("7_7mlh2")
+expand_icon = true
+
+[node name="green1_4c" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1596207167]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("8_k5sxt")
+expand_icon = true
+
+[node name="type1_o" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=603139640]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("9_2xuls")
+expand_icon = true
+
+[node name="c2_q" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=405921276]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("10_huuvw")
+expand_icon = true
+
+[node name="p2_o" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=42207647]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("11_amwy7")
+expand_icon = true
+
+[node name="o_k" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=1976559808]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("12_72e7n")
+expand_icon = true
+
+[node name="terra1_2c" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=19026463]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("13_eesvg")
+expand_icon = true
+
+[node name="fast_gaia_2pw" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=462836691]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("14_7woi1")
+expand_icon = true
+
+[node name="range3_2pw" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/booster" unique_id=747955683]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+icon = ExtResource("15_sn4g1")
+expand_icon = true
+
+[node name="round_socre" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container" unique_id=252832730]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="miner_2" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=823379908]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("16_7woi1")
+flat = true
+expand_icon = true
+
+[node name="miner_green_3" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=1291795057]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("17_sn4g1")
+flat = true
+expand_icon = true
+
+[node name="miner_green_4" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=2057839859]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("18_ywk75")
+flat = true
+expand_icon = true
+
+[node name="trading_center_3" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=319076972]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("19_v86sh")
+flat = true
+expand_icon = true
+
+[node name="trading_center_4" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=1403021919]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("20_4fhe7")
+flat = true
+expand_icon = true
+
+[node name="research_lab_4" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=1280753425]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("21_f0a5g")
+flat = true
+expand_icon = true
+
+[node name="big_building_5" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=2035121247]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("22_v77pt")
+flat = true
+expand_icon = true
+
+[node name="big_building2_5" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=463066144]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("22_v77pt")
+flat = true
+expand_icon = true
+
+[node name="federation_5" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=1415318636]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("23_sw462")
+flat = true
+expand_icon = true
+
+[node name="advance_2" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=1541104044]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("24_o62x3")
+flat = true
+expand_icon = true
+
+[node name="terra_2" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=308276969]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("25_5mjwa")
+flat = true
+expand_icon = true
+
+[node name="new_type_3" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=690514424]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("26_5gowj")
+flat = true
+expand_icon = true
+
+[node name="new_sector_3" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/round_socre" unique_id=610188831]
+custom_minimum_size = Vector2(130, 150)
+layout_mode = 2
+icon = ExtResource("27_bm2i6")
+flat = true
+expand_icon = true
+
+[node name="final_score1" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container" unique_id=1690204354]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="sector" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=1825873429]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("28_5mjwa")
+flat = true
+expand_icon = true
+
+[node name="pink" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=1602225871]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("29_5gowj")
+flat = true
+expand_icon = true
+
+[node name="green" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=594971480]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("30_bm2i6")
+flat = true
+expand_icon = true
+
+[node name="deepspace" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=1783202659]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("31_ob1ec")
+flat = true
+expand_icon = true
+
+[node name="type" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=817068316]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("32_qqj8j")
+flat = true
+expand_icon = true
+
+[node name="satellite" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=817640839]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("33_crfwp")
+flat = true
+expand_icon = true
+
+[node name="building" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=438840112]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("34_355cu")
+flat = true
+expand_icon = true
+
+[node name="building_in_federation" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=1439063368]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("35_a160w")
+flat = true
+expand_icon = true
+
+[node name="big_building_distance" type="Button" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=742831628]
+custom_minimum_size = Vector2(170, 120)
+layout_mode = 2
+icon = ExtResource("36_p6qol")
+flat = true
+expand_icon = true
+
+[node name="final1_container" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score1" unique_id=666548793]
+layout_mode = 2
+
+[node name="player1" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container" unique_id=1510190723]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container/player1" unique_id=1320198413]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container/player1" unique_id=1830888313]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player2" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container" unique_id=1390263472]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="player3" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container" unique_id=1909942776]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="player4" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score1/final1_container" unique_id=376791971]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="final_score2" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container" unique_id=449060402]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="final2_container" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score2" unique_id=1083447319]
+layout_mode = 2
+
+[node name="player1" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container" unique_id=2007436045]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container/player1" unique_id=1527910336]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container/player1" unique_id=155595647]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player2" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container" unique_id=1087053983]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="player3" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container" unique_id=1151082461]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="player4" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/Container/final_score2/final2_container" unique_id=88600566]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=1492365857]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/big_building4_4pw" to="." method="_on_big_building_4_4_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/research_lab3_k" to="." method="_on_research_lab_3_k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/trading_center2_o" to="." method="_on_trading_center_2_o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/miner1_o" to="." method="_on_miner_1_o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/gaia3_o" to="." method="_on_gaia_3_o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/deepspace2_3c" to="." method="_on_deepspace_2_3c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/green1_4c" to="." method="_on_green_1_4c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/type1_o" to="." method="_on_type_1_o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/c2_q" to="." method="_on_c_2_q_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/p2_o" to="." method="_on_p_2_o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/o_k" to="." method="_on_o_k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/terra1_2c" to="." method="_on_terra_1_2c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/fast_gaia_2pw" to="." method="_on_fast_gaia_2_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/Container/booster/range3_2pw" to="." method="_on_range_3_2_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

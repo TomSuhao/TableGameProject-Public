@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GameConfig" load_steps=7 format=3 uid="uid://4gd35icroqhr"]
+
+[ext_resource type="Script" uid="uid://cr2hpjw2bn75t" path="res://Pro/Scripts/Config/MapBoard/Deepspaces/deepspace_config.gd" id="1_js86q"]
+[ext_resource type="Script" uid="uid://dhqt6n6xqiwqn" path="res://Pro/Scripts/Config/MapBoard/Interspace/Interspace_config.gd" id="2_txbsx"]
+[ext_resource type="Resource" uid="uid://djt634mf1atws" path="res://Pro/Scripts/Config/Action/origin_board.tres" id="3_5w4d2"]
+[ext_resource type="Script" uid="uid://bos07kvmi63gm" path="res://Pro/Scripts/Config/Game/game_config.gd" id="4_gku10"]
+[ext_resource type="Script" uid="uid://yr00qk6vp4y4" path="res://Pro/Scripts/Config/MapBoard/Sectors/sector_config.gd" id="5_eli1p"]
+[ext_resource type="Resource" uid="uid://6yqpfylh5fjq" path="res://Pro/Scripts/Config/Spaceship/origin_board.tres" id="6_jsjr6"]
+
+[resource]
+script = ExtResource("4_gku10")
+player_num = 4
+sector_num = 10
+deepspace_num = 8
+spaceship_num = 4
+interspace_num = 10
+spaceships = ExtResource("6_jsjr6")
+public_actions = ExtResource("3_5w4d2")
+metadata/_custom_type_script = "uid://bos07kvmi63gm"

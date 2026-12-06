@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cm2trc071l5t5"]
+
+[ext_resource type="Script" uid="uid://dhv4kq5i62h6q" path="res://Pro/Scenes/UIManager/mini_round.gd" id="1_bbm5h"]
+[ext_resource type="Texture2D" uid="uid://8c2yvgw0nxls" path="res://Assets/Images/回合计分/0.png" id="1_ma7tw"]
+[ext_resource type="Texture2D" uid="uid://cy6vwxkqmqcgr" path="res://Assets/Images/回合计分/2.png" id="2_bbm5h"]
+[ext_resource type="Texture2D" uid="uid://bss6p6cacqqpo" path="res://Assets/Images/回合计分/3.png" id="3_be74h"]
+[ext_resource type="Texture2D" uid="uid://dfjkmvlbh3xqp" path="res://Assets/Images/回合计分/4.png" id="4_aunna"]
+[ext_resource type="Texture2D" uid="uid://16kboj5223th" path="res://Assets/Images/回合计分/5.png" id="5_xo0hx"]
+[ext_resource type="Texture2D" uid="uid://dfac7t0u5u42r" path="res://Assets/Images/回合计分/7.png" id="6_sha1e"]
+[ext_resource type="Texture2D" uid="uid://bnw003yqh34gu" path="res://Assets/Images/终局计分/0.png" id="7_vc0ma"]
+[ext_resource type="Texture2D" uid="uid://bcr81rlgv5mj5" path="res://Assets/Images/终局计分/1.png" id="8_pb0mj"]
+
+[node name="MiniRound" type="Panel" unique_id=1417839877]
+custom_minimum_size = Vector2(180, 220)
+script = ExtResource("1_bbm5h")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=768419397]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer" unique_id=64637910]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="final1" type="Button" parent="VBoxContainer/HBoxContainer3" unique_id=77486862]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("7_vc0ma")
+expand_icon = true
+
+[node name="final2" type="Button" parent="VBoxContainer/HBoxContainer3" unique_id=1384999601]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("8_pb0mj")
+expand_icon = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=310049258]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="round1" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=390413619]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("1_ma7tw")
+expand_icon = true
+
+[node name="round2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=356106998]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("2_bbm5h")
+expand_icon = true
+
+[node name="round3" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1690597743]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("3_be74h")
+expand_icon = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=1990724346]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="round4" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1283845954]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("4_aunna")
+expand_icon = true
+
+[node name="round5" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=154414193]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("5_xo0hx")
+expand_icon = true
+
+[node name="round6" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1029006863]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("6_sha1e")
+expand_icon = true

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://c0x2s278w2h2n"]
+
+[ext_resource type="Resource" uid="uid://cktoa62om14d0" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/red_Ivits.tres" id="1_t1uua"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_ilnal"]
+[ext_resource type="Resource" uid="uid://34cn47exm70c" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/red_Ivits.tres" id="3_t1uua"]
+[ext_resource type="Resource" uid="uid://b3tivh8kmi44h" path="res://Pro/Scripts/Config/Ability/OverrideAbility/36_federation_cost_q.tres" id="3_ym5lg"]
+[ext_resource type="Resource" uid="uid://cxifimbtnf8dj" path="res://Pro/Scripts/Config/Ability/OverrideAbility/34_federation_connected.tres" id="4_8fdx4"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_ym5lg"]
+[ext_resource type="Resource" uid="uid://cxr6ylmds3fsx" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/red.tres" id="5_8fdx4"]
+[ext_resource type="Resource" uid="uid://b772ndislltan" path="res://Pro/Scripts/Config/Ability/ModifyAbility/24_station.tres" id="5_c07w1"]
+[ext_resource type="Texture2D" uid="uid://biqbsommddbpg" path="res://Assets/Images/种族头像/3.png" id="6_8fdx4"]
+
+[resource]
+script = ExtResource("4_ym5lg")
+id = 5
+name = "蜂人"
+description = "蜂人种族"
+faction_type = 5
+planetary_institue = ExtResource("3_t1uua")
+terraforming_board = ExtResource("5_8fdx4")
+building_board = ExtResource("1_t1uua")
+facton_ability = Array[ExtResource("2_ilnal")]([ExtResource("3_ym5lg"), ExtResource("4_8fdx4"), ExtResource("5_c07w1")])
+icon = ExtResource("6_8fdx4")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

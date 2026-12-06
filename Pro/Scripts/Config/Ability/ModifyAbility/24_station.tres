@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://b772ndislltan"]
+
+[ext_resource type="Script" uid="uid://dpd44qrce0kon" path="res://Pro/Scripts/Config/Ability/ModifyAbility/station.gd" id="1_x62v3"]
+
+[resource]
+script = ExtResource("1_x62v3")
+power_value = 1
+id = 24

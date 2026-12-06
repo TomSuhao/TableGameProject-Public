@@ -1,0 +1,243 @@
+[gd_scene format=3 uid="uid://44tr4ipshn27"]
+
+[ext_resource type="Script" uid="uid://c4bpnjtfnkoc5" path="res://Pro/Scripts/UIManager/faction_board_ui.gd" id="1_wtm2q"]
+[ext_resource type="Texture2D" uid="uid://80kabbxre88e" path="res://Assets/Images/种族头像/7.png" id="2_bbiav"]
+[ext_resource type="Texture2D" uid="uid://mesces5xnn7h" path="res://Assets/Images/种族头像/8.png" id="3_hpp5d"]
+[ext_resource type="Texture2D" uid="uid://c4kjblohgu5lb" path="res://Assets/Images/种族头像/5.png" id="4_6dj63"]
+[ext_resource type="Texture2D" uid="uid://c4wnqu7npqmx6" path="res://Assets/Images/种族头像/6.png" id="5_u1rwf"]
+[ext_resource type="Texture2D" uid="uid://bn23eajnrnumn" path="res://Assets/Images/种族头像/4.png" id="6_8orpb"]
+[ext_resource type="Texture2D" uid="uid://biqbsommddbpg" path="res://Assets/Images/种族头像/3.png" id="7_nc8j5"]
+[ext_resource type="Texture2D" uid="uid://cq2jgubh0otxw" path="res://Assets/Images/种族头像/10.png" id="8_pl413"]
+[ext_resource type="Texture2D" uid="uid://bi3uxjyhoeia6" path="res://Assets/Images/种族头像/9.png" id="9_4luf4"]
+[ext_resource type="Texture2D" uid="uid://cp4le1u7uartu" path="res://Assets/Images/种族头像/2.png" id="10_ya2vr"]
+[ext_resource type="Texture2D" uid="uid://t6h67svx07li" path="res://Assets/Images/种族头像/1.png" id="11_rmlsn"]
+[ext_resource type="Texture2D" uid="uid://bdihy6slfpg2i" path="res://Assets/Images/种族头像/13.png" id="12_p7lsa"]
+[ext_resource type="Texture2D" uid="uid://bj3lhoktjp7bj" path="res://Assets/Images/种族头像/0.png" id="13_elw2x"]
+[ext_resource type="Texture2D" uid="uid://wgr2cjultpub" path="res://Assets/Images/种族头像/12.png" id="14_v3cp4"]
+[ext_resource type="Texture2D" uid="uid://ddbv3nef4127p" path="res://Assets/Images/种族头像/11.png" id="15_mqjmp"]
+[ext_resource type="Texture2D" uid="uid://bscyampr2y2gt" path="res://Assets/Images/种族头像/15.png" id="16_m6kd3"]
+[ext_resource type="Texture2D" uid="uid://bawhis80bbrt7" path="res://Assets/Images/种族头像/14.png" id="17_v328f"]
+[ext_resource type="Texture2D" uid="uid://dq1n0602lal3u" path="res://Assets/Images/种族头像/17.png" id="18_r6sba"]
+[ext_resource type="Texture2D" uid="uid://c8hytmaviwpap" path="res://Assets/Images/种族头像/16.png" id="19_wcbtw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bfcj"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="Faction_board_UI" type="Control" unique_id=1692076680]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wtm2q")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=455655733]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=203370760]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6bfcj")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=736104141]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="faction" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=86762816]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="blue" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=1567526402]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=1838781812]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=584793994]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=2125502436]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect5" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=789728215]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect6" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=1563119366]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect7" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/faction" unique_id=1982391083]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=2019627784]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 4
+
+[node name="Button_超星" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=321009278]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("2_bbiav")
+expand_icon = true
+
+[node name="Button_伊塔" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1676203160]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("3_hpp5d")
+expand_icon = true
+
+[node name="Button_人类" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=2014212362]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("4_6dj63")
+expand_icon = true
+
+[node name="Button_海豚" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1299900350]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("5_u1rwf")
+expand_icon = true
+
+[node name="Button_火鸡" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=355946789]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("6_8orpb")
+expand_icon = true
+
+[node name="Button_蜂人" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=2018333393]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("7_nc8j5")
+expand_icon = true
+
+[node name="Button_精矿" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=982108113]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("8_pl413")
+expand_icon = true
+
+[node name="Button_火人" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1824544206]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("9_4luf4")
+expand_icon = true
+
+[node name="Button_异空" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=363822924]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("10_ya2vr")
+expand_icon = true
+
+[node name="Button_格伦" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=4148875]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("11_rmlsn")
+expand_icon = true
+
+[node name="Button_大使" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1109947457]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("12_p7lsa")
+expand_icon = true
+
+[node name="Button_利爪" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1328298981]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("13_elw2x")
+expand_icon = true
+
+[node name="Button_章鱼" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=408176028]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("14_v3cp4")
+expand_icon = true
+
+[node name="Button_机器" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1731799978]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("15_mqjmp")
+expand_icon = true
+
+[node name="Button_女王" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=2139659457]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("16_m6kd3")
+expand_icon = true
+
+[node name="Button_智械" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1305840271]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("17_v328f")
+expand_icon = true
+
+[node name="Button_主角" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=2123698081]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("18_r6sba")
+expand_icon = true
+
+[node name="Button_巨人" type="Button" parent="MarginContainer/Panel/MarginContainer/GridContainer" unique_id=1676720330]
+custom_minimum_size = Vector2(150, 130)
+layout_mode = 2
+icon = ExtResource("19_wcbtw")
+expand_icon = true
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=2130934688]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_超星" to="." method="_on_button_超星_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_伊塔" to="." method="_on_button_伊塔_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_人类" to="." method="_on_button_人类_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_海豚" to="." method="_on_button_海豚_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_火鸡" to="." method="_on_button_火鸡_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_蜂人" to="." method="_on_button_蜂人_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_精矿" to="." method="_on_button_精矿_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_火人" to="." method="_on_button_火人_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_异空" to="." method="_on_button_异空_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_格伦" to="." method="_on_button_格伦_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_大使" to="." method="_on_button_大使_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_利爪" to="." method="_on_button_利爪_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_章鱼" to="." method="_on_button_章鱼_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_机器" to="." method="_on_button_机器_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_女王" to="." method="_on_button_女王_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_智械" to="." method="_on_button_智械_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_主角" to="." method="_on_button_主角_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/GridContainer/Button_巨人" to="." method="_on_button_巨人_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

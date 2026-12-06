@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://d30wfyrrfl8tb"]
+
+[ext_resource type="Texture2D" uid="uid://b2u1jjvivg4nk" path="res://Assets/Images/助推板/0.png" id="1_2k227"]
+[ext_resource type="Script" uid="uid://esop24ge5qoc" path="res://Pro/Scenes/UIManager/mini_booster.gd" id="1_evsf3"]
+[ext_resource type="Texture2D" uid="uid://bgy0g0cvsfe01" path="res://Assets/Images/助推板/1.png" id="2_evsf3"]
+[ext_resource type="Texture2D" uid="uid://derb25kqqamsh" path="res://Assets/Images/助推板/2.png" id="3_rfkd8"]
+[ext_resource type="Texture2D" uid="uid://du17g2qrl54bm" path="res://Assets/Images/助推板/3.png" id="4_7u50k"]
+
+[node name="MiniBooster" type="Panel" unique_id=1366521540]
+custom_minimum_size = Vector2(180, 220)
+script = ExtResource("1_evsf3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1717881637]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1770038907]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=558383711]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("1_2k227")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1797355627]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("2_evsf3")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1356842991]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("3_rfkd8")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=570171248]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("4_7u50k")
+expand_icon = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer" unique_id=1327780444]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+
+[node name="Button2" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1226527693]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("2_evsf3")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1466237565]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("3_rfkd8")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="VBoxContainer/HBoxContainer2" unique_id=1680940290]
+custom_minimum_size = Vector2(42, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("4_7u50k")
+expand_icon = true

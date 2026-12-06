@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://cnecxn6qukjgk"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_rynet"]
+[ext_resource type="Script" uid="uid://f5bc5jmljqmd" path="res://Pro/Scripts/Config/Effect/action_enhance_config.gd" id="2_32bkr"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_dxwmo"]
+
+[sub_resource type="Resource" id="Resource_kcm7d"]
+script = ExtResource("2_32bkr")
+action_enhance = Dictionary[int, int]({
+2: 3
+})
+metadata/_custom_type_script = "uid://f5bc5jmljqmd"
+
+[resource]
+script = ExtResource("3_dxwmo")
+id = 15
+action_type = 18
+name = "rang3 1k"
+action_area = 1
+cost = Dictionary[int, int]({
+2: 1
+})
+effect_config = Array[ExtResource("1_rynet")]([SubResource("Resource_kcm7d")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

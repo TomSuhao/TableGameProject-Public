@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AbilityRemove" format=3 uid="uid://dc4kqbbn3ibk1"]
+
+[ext_resource type="Resource" uid="uid://cxbc3y4464568" path="res://Pro/Scripts/Config/Ability/OverrideAbility/32_gain_q_forbidden.tres" id="1_1lxwn"]
+[ext_resource type="Script" uid="uid://crivo8e2uj4da" path="res://Pro/Scripts/Config/Ability/ExpandAbility/ability_remove.gd" id="2_v7mov"]
+
+[resource]
+script = ExtResource("2_v7mov")
+ability = ExtResource("1_1lxwn")
+id = 14
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

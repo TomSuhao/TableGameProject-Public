@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://bflht4wqw7hxo"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_sy3fr"]
+[ext_resource type="Resource" uid="uid://b8ebukltc24yv" path="res://Pro/Scripts/Config/Action/SpecialAction/62_downgrade.tres" id="2_sy3fr"]
+[ext_resource type="Script" uid="uid://oiilkqrgsihf" path="res://Pro/Scripts/Config/Effect/action_gain_config.gd" id="3_hqafx"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="4_w8qce"]
+
+[sub_resource type="Resource" id="Resource_lovgq"]
+script = ExtResource("3_hqafx")
+action_gain = ExtResource("2_sy3fr")
+metadata/_custom_type_script = "uid://oiilkqrgsihf"
+
+[resource]
+script = ExtResource("4_w8qce")
+id = 12
+description = "章鱼要塞"
+effect_config = Array[ExtResource("1_sy3fr")]([SubResource("Resource_lovgq")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

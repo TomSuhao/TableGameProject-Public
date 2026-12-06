@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ActionBoardConfig" format=3 uid="uid://djt634mf1atws"]
+
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="1_iwhwa"]
+[ext_resource type="Resource" uid="uid://b13nkvapp14cc" path="res://Pro/Scripts/Config/Action/PubilcAction/3_3k_7pw.tres" id="2_c3hjr"]
+[ext_resource type="Resource" uid="uid://63jcvnmcnw2g" path="res://Pro/Scripts/Config/Action/PubilcAction/6_terra2_5pw.tres" id="3_hok40"]
+[ext_resource type="Resource" uid="uid://b2li4y2toycei" path="res://Pro/Scripts/Config/Action/PubilcAction/1_2o_4pw.tres" id="4_c2smx"]
+[ext_resource type="Resource" uid="uid://by0syviq40807" path="res://Pro/Scripts/Config/Action/PubilcAction/4_7c_4pw.tres" id="5_q864r"]
+[ext_resource type="Resource" uid="uid://dlhi6meeq0tj6" path="res://Pro/Scripts/Config/Action/PubilcAction/0_2k_4pw.tres" id="6_nsb7k"]
+[ext_resource type="Resource" uid="uid://cgfirpuvgact7" path="res://Pro/Scripts/Config/Action/PubilcAction/5_terra1_3pw.tres" id="7_qdivq"]
+[ext_resource type="Resource" uid="uid://b826qorm4spj" path="res://Pro/Scripts/Config/Action/PubilcAction/2_2p1_3pw.tres" id="8_v6wbg"]
+[ext_resource type="Script" uid="uid://brb4mgca8a2r4" path="res://Pro/Scripts/Config/Action/action_board_config.gd" id="9_kk2a5"]
+
+[resource]
+script = ExtResource("9_kk2a5")
+description = "标准公共行动面板"
+actions = Array[ExtResource("1_iwhwa")]([ExtResource("2_c3hjr"), ExtResource("3_hok40"), ExtResource("4_c2smx"), ExtResource("5_q864r"), ExtResource("6_nsb7k"), ExtResource("7_qdivq"), ExtResource("8_v6wbg")])
+metadata/_custom_type_script = "uid://brb4mgca8a2r4"

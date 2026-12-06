@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://dtrngplo0pegs"]
+
+[ext_resource type="Resource" uid="uid://bnrjb5r2s2wxn" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/grey_Bescods.tres" id="1_2v8us"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_11nfi"]
+[ext_resource type="Resource" uid="uid://cxt4blc6d5gut" path="res://Pro/Scripts/Config/Ability/ExpandAbility/16_advance_lowest_level.tres" id="3_4ufap"]
+[ext_resource type="Resource" uid="uid://bhenq2d67gdl5" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/grey_Bescods.tres" id="3_11nfi"]
+[ext_resource type="Texture2D" uid="uid://ddbv3nef4127p" path="res://Assets/Images/种族头像/11.png" id="4_4ufap"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_n1kq4"]
+[ext_resource type="Resource" uid="uid://cf4g0iqp0ls8a" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/grey.tres" id="5_p4ip7"]
+
+[resource]
+script = ExtResource("4_n1kq4")
+id = 13
+name = "机器"
+description = "机器种族"
+faction_type = 13
+planetary_institue = ExtResource("3_11nfi")
+terraforming_board = ExtResource("5_p4ip7")
+building_board = ExtResource("1_2v8us")
+facton_ability = Array[ExtResource("2_11nfi")]([ExtResource("3_4ufap")])
+icon = ExtResource("4_4ufap")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

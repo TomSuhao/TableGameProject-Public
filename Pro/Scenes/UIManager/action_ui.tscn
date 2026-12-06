@@ -1,0 +1,618 @@
+[gd_scene format=3 uid="uid://dc5y4xneerd8l"]
+
+[ext_resource type="Script" uid="uid://cyydyx01m37r7" path="res://Pro/Scripts/UIManager/action_ui.gd" id="1_cjsu3"]
+[ext_resource type="Texture2D" uid="uid://bsjglhkeaii13" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc23233625105966318847F7B5B2522FF173A8193682F1F00831B53BF6EA5.png" id="2_a7pti"]
+[ext_resource type="Texture2D" uid="uid://b6twiroaoi8q7" path="res://Assets/Images/舰队/httpssteamusercontentaakamaihdnetugc247986546989108233111BFF1BDA4A83901C94B754E2548C92725177814.png" id="2_unt56"]
+[ext_resource type="Texture2D" uid="uid://b8ixxp4ljf6l5" path="res://Assets/Images/舰队/httpssteamusercontentaakamaihdnetugc2508015499643876270FB2DCC4B438B5AADF707F078D640FF69EBF5C12C.png" id="3_o0pqd"]
+[ext_resource type="Texture2D" uid="uid://cra03uafpeowb" path="res://Assets/Images/舰队/httpssteamusercontentaakamaihdnetugc2479865469891083573EA5942C57508A596F60205D5AC237CA972E906AF.png" id="4_c0hx2"]
+[ext_resource type="Texture2D" uid="uid://dt3mexwb7xlxq" path="res://Assets/Images/舰队/httpssteamusercontentaakamaihdnetugc24798654698910889959F68FD11BC3A25476128C8D9231CCE44AF26D867.png" id="5_acath"]
+[ext_resource type="Texture2D" uid="uid://bwsq445kabjdj" path="res://Assets/Images/行动/0.png" id="6_cqlyw"]
+[ext_resource type="Texture2D" uid="uid://b64fp40iqn7we" path="res://Assets/Images/标准科技板/12.png" id="6_o0pqd"]
+[ext_resource type="Texture2D" uid="uid://cybbidvjx0rl4" path="res://Assets/Images/行动/fold.png" id="7_2n4u8"]
+[ext_resource type="Texture2D" uid="uid://b07uasiiythri" path="res://Assets/Images/联邦标记/0.png" id="7_acath"]
+[ext_resource type="Texture2D" uid="uid://bvjhexrjmwq5s" path="res://Assets/Images/行动/1.png" id="7_wlb71"]
+[ext_resource type="Texture2D" uid="uid://jh84j1lq52tl" path="res://Assets/Images/行动/2.png" id="8_2n4u8"]
+[ext_resource type="Texture2D" uid="uid://b51tcfw2jr0k6" path="res://Assets/Images/联邦标记/1.png" id="8_87x3m"]
+[ext_resource type="Texture2D" uid="uid://oldrwcmmuwd3" path="res://Assets/Images/行动/3.png" id="9_gkr0n"]
+[ext_resource type="Texture2D" uid="uid://dqwme2kvm83u7" path="res://Assets/Images/行动/4.png" id="10_jg0ml"]
+[ext_resource type="Texture2D" uid="uid://dkxmde5evbv6d" path="res://Assets/Images/行动/5.png" id="11_sbk24"]
+[ext_resource type="Texture2D" uid="uid://b10hxg2lxvlcd" path="res://Assets/Images/行动/6.png" id="12_pmyj7"]
+[ext_resource type="Texture2D" uid="uid://dekqbui0fmm3f" path="res://Assets/Images/行动/10.png" id="13_56boc"]
+[ext_resource type="Texture2D" uid="uid://bgjtg4khb2oap" path="res://Assets/Images/舰队/3.png" id="14_sbk24"]
+[ext_resource type="Texture2D" uid="uid://b180u6nqfdi6" path="res://Assets/Images/行动/11.png" id="14_tflr6"]
+[ext_resource type="Texture2D" uid="uid://dxu2apva1vo2r" path="res://Assets/Images/行动/12.png" id="15_f88ts"]
+[ext_resource type="Texture2D" uid="uid://hhbdof3bpv5l" path="res://Assets/Images/行动/13.png" id="18_5sse2"]
+[ext_resource type="Texture2D" uid="uid://c4plboq863vl3" path="res://Assets/Images/行动/14.png" id="19_akhgi"]
+[ext_resource type="Texture2D" uid="uid://c7pk0k0idm0rq" path="res://Assets/Images/行动/15.png" id="20_hll1j"]
+[ext_resource type="Texture2D" uid="uid://i5ltyd1wtvos" path="res://Assets/Images/舰队/1.png" id="20_pmyj7"]
+[ext_resource type="Texture2D" uid="uid://2rl2o8rhhcmp" path="res://Assets/Images/行动/16.png" id="22_snc1p"]
+[ext_resource type="Texture2D" uid="uid://bb6rba43fcpjb" path="res://Assets/Images/行动/17.png" id="23_out3k"]
+[ext_resource type="Texture2D" uid="uid://crbnbbmrleyj5" path="res://Assets/Images/行动/18.png" id="24_5xmo5"]
+[ext_resource type="Texture2D" uid="uid://bu8kh7fvgvx5m" path="res://Assets/Images/舰队/2.png" id="25_56boc"]
+[ext_resource type="Texture2D" uid="uid://bqlunc8tmo5rg" path="res://Assets/Images/行动/19.png" id="25_a5km7"]
+[ext_resource type="Texture2D" uid="uid://b162dbsl1wn2g" path="res://Assets/Images/行动/20.png" id="26_0r1lx"]
+[ext_resource type="Texture2D" uid="uid://bd8dwd1a8mhc2" path="res://Assets/Images/行动/21.png" id="27_s47tt"]
+[ext_resource type="Texture2D" uid="uid://bn7wux6eqhlc7" path="res://Assets/Images/舰队/0.png" id="29_tflr6"]
+[ext_resource type="Texture2D" uid="uid://cggf02jdyg1dl" path="res://Assets/Images/个人行动/9.png" id="34_56boc"]
+[ext_resource type="Texture2D" uid="uid://cre43d3nbng6l" path="res://Assets/Images/个人行动/12.png" id="34_pmyj7"]
+[ext_resource type="Texture2D" uid="uid://yvtmh56amlys" path="res://Assets/Images/联邦标记/31.png" id="34_tflr6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n68wc"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="Action_manager" type="Control" unique_id=631146674]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cjsu3")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=296129675]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1366239247]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n68wc")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1424059810]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_bottom = 30
+
+[node name="background" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=1143932524]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/background" unique_id=368891592]
+custom_minimum_size = Vector2(700, 150)
+layout_mode = 2
+texture = ExtResource("2_unt56")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/background" unique_id=384987828]
+custom_minimum_size = Vector2(700, 150)
+layout_mode = 2
+texture = ExtResource("3_o0pqd")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/background" unique_id=1813205759]
+custom_minimum_size = Vector2(700, 150)
+layout_mode = 2
+texture = ExtResource("4_c0hx2")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/background" unique_id=1464684019]
+custom_minimum_size = Vector2(700, 150)
+layout_mode = 2
+texture = ExtResource("5_acath")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=288827716]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 20
+
+[node name="Public_action" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1563031406]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="Button_3k7pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=684432988]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("6_cqlyw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_3k7pw" unique_id=1462674497]
+custom_minimum_size = Vector2(70, 60)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -60.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("7_2n4u8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_2terra5pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=1505819962]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("7_wlb71")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_2o4pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=410380209]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("8_2n4u8")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_7c4pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=436823589]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("9_gkr0n")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_2k4pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=1006409375]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("10_jg0ml")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_1terra3pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=938208392]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("11_sbk24")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_2p3pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action" unique_id=1828865134]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("12_pmyj7")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Spaceship1" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1618764263]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="player1" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=2095722424]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="spaceship1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=1206621991]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("14_sbk24")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_tile_2q" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=1897066768]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("13_56boc")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_gaia_2pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=1298625820]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("14_tflr6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_1terra_3c" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=242356911]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("15_f88ts")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_o3k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=1276782141]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("6_o0pqd")
+icon_alignment = 1
+expand_icon = true
+
+[node name="federation1" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1" unique_id=1196965074]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+icon = ExtResource("7_acath")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Spaceship2" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1988456234]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="player2" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=1952139126]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="spaceship2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=2047845901]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("20_pmyj7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_type_2q" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=377626681]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("18_5sse2")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_advance_3pw2k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=1489862313]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("19_akhgi")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_pink_6c" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=1468834388]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("20_hll1j")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_navi1" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=990016832]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("6_o0pqd")
+icon_alignment = 1
+expand_icon = true
+
+[node name="federation2" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2" unique_id=1778515427]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+icon = ExtResource("8_87x3m")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Spaceship3" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1779378093]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
+
+[node name="player3" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=1733022490]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="spaceship3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=682837127]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("25_56boc")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_gain_tech_3q" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=614083812]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("22_snc1p")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_tc_3pw1o" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=1840844951]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("23_out3k")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_2c1q_2k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=1913514489]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("24_5xmo5")
+icon_alignment = 1
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3/Button_2c1q_2k" unique_id=601062718]
+custom_minimum_size = Vector2(70, 60)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -60.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("7_2n4u8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_terra2_m" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=742311306]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("6_o0pqd")
+icon_alignment = 1
+expand_icon = true
+
+[node name="federation3" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3" unique_id=2139309461]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+icon = ExtResource("8_87x3m")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Spaceship4" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=68635219]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="player4" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=1916735280]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="spaceship4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=1160838027]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("29_tflr6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_score_federation_3q" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=498206630]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("25_a5km7")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_rl_3pw2o" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=72188309]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("26_0r1lx")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_3range_1k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=1953767320]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("27_s47tt")
+icon_alignment = 1
+expand_icon = true
+
+[node name="federation4" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=1409255730]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+icon = ExtResource("8_87x3m")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Artifact1" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=822654784]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("2_a7pti")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Artifact2" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4" unique_id=1432174588]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "3k1q"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Aritfacts" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=584303148]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 11
+
+[node name="fede1" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=1550118776]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="fede2" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=1531875499]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="fede3" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=990090830]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="fede4" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=256086199]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="fede5" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=553924084]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="fede6" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=130836630]
+custom_minimum_size = Vector2(80, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "1"
+icon = ExtResource("34_tflr6")
+expand_icon = true
+
+[node name="Artifact3" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=654745040]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "pm7vp"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Artifact4" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Aritfacts" unique_id=2122663601]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "deepspace3"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Personal_action" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1169863329]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="other_action_left" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action" unique_id=2023877070]
+visible = false
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action/other_action_left" unique_id=584330046]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+icon = ExtResource("34_56boc")
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action/other_action_left/Button" unique_id=1482443301]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = -18.0
+offset_right = 21.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_2n4u8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="player_action" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action" unique_id=506889065]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action/player_action" unique_id=510017034]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+icon = ExtResource("34_pmyj7")
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action/player_action/Button" unique_id=1046866598]
+custom_minimum_size = Vector2(100, 90)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -48.0
+offset_right = 50.0
+offset_bottom = 42.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_2n4u8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="other_action_right" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action" unique_id=1187148567]
+visible = false
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Button2" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Personal_action/other_action_right" unique_id=1171845874]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=1952448547]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_3k7pw" to="." method="_on_button_3k_7_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_2terra5pw" to="." method="_on_button_2_terra_5_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_2o4pw" to="." method="_on_button_2o_4_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_7c4pw" to="." method="_on_button_7c_4_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_2k4pw" to="." method="_on_button_2k_4_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_1terra3pw" to="." method="_on_button_1_terra_3_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Public_action/Button_2p3pw" to="." method="_on_button_2p_3_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1/Button_tile_2q" to="." method="_on_button_tile_2q_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1/Button_gaia_2pw" to="." method="_on_button_gaia_2_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship1/Button_1terra_3c" to="." method="_on_button_1_terra_3c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2/Button_type_2q" to="." method="_on_button_type_2q_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2/Button_advance_3pw2k" to="." method="_on_button_advance_3_pw_2k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship2/Button_pink_6c" to="." method="_on_button_pink_6c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3/Button_gain_tech_3q" to="." method="_on_button_gain_tech_3q_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3/Button_tc_3pw1o" to="." method="_on_button_tc_3_pw_1o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship3/Button_2c1q_2k" to="." method="_on_button_2c_1q_2k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4/Button_score_federation_3q" to="." method="_on_button_score_federation_3q_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4/Button_rl_3pw2o" to="." method="_on_button_rl_3_pw_2o_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Spaceship4/Button_3range_1k" to="." method="_on_button_3_range_1k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

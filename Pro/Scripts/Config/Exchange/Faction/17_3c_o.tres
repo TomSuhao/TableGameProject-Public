@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ExchangeConfig" format=3 uid="uid://pynp6cfjuptt"]
+
+[ext_resource type="Texture2D" uid="uid://dbjdcfad285gm" path="res://Assets/Images/快速行动/11.png" id="1_6hawh"]
+[ext_resource type="Script" uid="uid://04la8rpf5r6w" path="res://Pro/Scripts/Config/Exchange/exchange_config.gd" id="1_s7k1e"]
+
+[resource]
+script = ExtResource("1_s7k1e")
+id = 17
+name = "3c_o"
+cost = Dictionary[int, int]({
+0: 3
+})
+gain = Dictionary[int, int]({
+1: 1
+})
+icon = ExtResource("1_6hawh")
+metadata/_custom_type_script = "uid://04la8rpf5r6w"

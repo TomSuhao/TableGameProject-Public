@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ResearchLevelConfig" format=3 uid="uid://dfu1v6s3pxrij"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_fl5y3"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="2_xkrc4"]
+[ext_resource type="Script" uid="uid://dcmmu0mwnmltq" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/research_level_config.gd" id="3_mcspj"]
+
+[sub_resource type="Resource" id="Resource_ygqqx"]
+script = ExtResource("2_xkrc4")
+income = Dictionary[int, int]({
+0: 4,
+1: 2,
+5: 4
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[resource]
+script = ExtResource("3_mcspj")
+id = 44
+research_type = 4
+effect_config = Array[ExtResource("1_fl5y3")]([SubResource("Resource_ygqqx")])
+metadata/_custom_type_script = "uid://dcmmu0mwnmltq"

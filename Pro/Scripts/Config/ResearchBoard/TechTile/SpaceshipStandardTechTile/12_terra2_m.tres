@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://teiyikpv84ai"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_8ubcy"]
+[ext_resource type="Script" uid="uid://dix1ddiiiye2c" path="res://Pro/Scripts/Config/Effect/special_miner_config.gd" id="2_tu8qf"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_r4gll"]
+[ext_resource type="Texture2D" uid="uid://b64fp40iqn7we" path="res://Assets/Images/标准科技板/12.png" id="3_tu8qf"]
+
+[sub_resource type="Resource" id="Resource_sis0j"]
+script = ExtResource("2_tu8qf")
+terra_free = 2
+miner_free = true
+metadata/_custom_type_script = "uid://dix1ddiiiye2c"
+
+[resource]
+script = ExtResource("3_r4gll")
+id = 12
+name = "terra2_m"
+tech_tile_type = 11
+tech_tile_area = 1
+effect_config = Array[ExtResource("1_8ubcy")]([SubResource("Resource_sis0j")])
+icon = ExtResource("3_tu8qf")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://rdasnamis7bg"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_8engc"]
+[ext_resource type="Script" uid="uid://blak54pvs128s" path="res://Pro/Scripts/Config/Effect/resource_gain_config.gd" id="2_c7ct2"]
+[ext_resource type="Texture2D" uid="uid://kcqg7dgvqv38" path="res://Assets/Images/个人行动/2.png" id="3_c7ct2"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_hangm"]
+
+[sub_resource type="Resource" id="Resource_tstcd"]
+script = ExtResource("2_c7ct2")
+resource_gain = Dictionary[int, int]({
+1: 3
+})
+metadata/_custom_type_script = "uid://blak54pvs128s"
+
+[resource]
+script = ExtResource("3_hangm")
+id = 21
+action_type = 20
+name = "3o"
+action_area = 2
+effect_config = Array[ExtResource("1_8engc")]([SubResource("Resource_tstcd")])
+icon = ExtResource("3_c7ct2")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

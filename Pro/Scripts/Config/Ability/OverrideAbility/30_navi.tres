@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="LevelForbidden" format=3 uid="uid://dg0t7700h7oe3"]
+
+[ext_resource type="Script" uid="uid://dq264hkijfmsd" path="res://Pro/Scripts/Config/Ability/OverrideAbility/level_forbidden.gd" id="1_rdkhy"]
+
+[resource]
+script = ExtResource("1_rdkhy")
+level = 1
+id = 30
+metadata/_custom_type_script = "uid://dq264hkijfmsd"

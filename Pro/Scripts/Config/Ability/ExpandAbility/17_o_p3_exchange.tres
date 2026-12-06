@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3 uid="uid://cqpqq5qneltve"]
+
+[ext_resource type="Script" uid="uid://dvejwrwkqhlb0" path="res://Pro/Scripts/Config/Ability/ExpandAbility/adjust_exchange.gd" id="1_xfgeh"]
+
+[resource]
+script = ExtResource("1_xfgeh")
+add_exchange = Array[int]([21])
+remove_exchange = Array[int]([7])
+id = 17
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

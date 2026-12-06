@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://qk1u8068m7r4"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_2sr18"]
+[ext_resource type="Texture2D" uid="uid://d3acqjv4y0c0h" path="res://Assets/Images/种族学院收入/10.png" id="2_fnmvo"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_jq4kh"]
+[ext_resource type="Texture2D" uid="uid://diau1f1vv3iku" path="res://Assets/Images/种族矿场收入/10.png" id="3_5m15k"]
+[ext_resource type="Texture2D" uid="uid://bbrmeoxguvfdu" path="res://Assets/Images/种族要塞收入/10.png" id="4_eituv"]
+[ext_resource type="Texture2D" uid="uid://c46ry6pdp0l1x" path="res://Assets/Images/种族实验室收入/10.png" id="5_38f8x"]
+[ext_resource type="Texture2D" uid="uid://c1kplor2wcvur" path="res://Assets/Images/种族交易中心收入/10.png" id="7_h13yh"]
+
+[resource]
+script = ExtResource("2_jq4kh")
+id = 6
+description = "精矿建筑面板"
+base_resource = Dictionary[int, int]({
+0: 15,
+1: 4,
+2: 3,
+3: 1,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 2,
+1: 4
+})
+base_income = Dictionary[int, int]({
+1: 1,
+2: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_2sr18")
+planetary_institue_income = Dictionary[int, int]({
+5: 4,
+6: 1
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+0: 2
+})
+miner_income_icon = ExtResource("3_5m15k")
+trading_center_income_icon = ExtResource("7_h13yh")
+research_lab_income_icon = ExtResource("5_38f8x")
+academies_income_icon = ExtResource("2_fnmvo")
+planetary_institue_income_icon = ExtResource("4_eituv")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://b3io3r1btil8m"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_7rcrt"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_qmxtm"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_6kl1g"]
+[ext_resource type="Resource" uid="uid://dt3a5y2su3mcg" path="res://Pro/Scripts/Config/Ability/TriggerAbility/41_new_sector_deepspace_ok.tres" id="3_jaqc8"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_qmxtm")
+unlock_ability = ExtResource("3_jaqc8")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_6kl1g")
+id = 14
+description = "女王要塞"
+effect_config = Array[ExtResource("1_7rcrt")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

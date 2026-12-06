@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="FederationConfig" format=3 uid="uid://bhtgxstnl656b"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_jbxpr"]
+[ext_resource type="Script" uid="uid://blak54pvs128s" path="res://Pro/Scripts/Config/Effect/resource_gain_config.gd" id="2_5an4c"]
+[ext_resource type="Script" uid="uid://dix1ddiiiye2c" path="res://Pro/Scripts/Config/Effect/special_miner_config.gd" id="3_nvhtg"]
+[ext_resource type="Texture2D" uid="uid://c0apeenc3rdtt" path="res://Assets/Images/联邦标记/36.png" id="4_37kdb"]
+[ext_resource type="Script" uid="uid://buw3w6oqf7s5b" path="res://Pro/Scripts/Config/Federation/federation_config.gd" id="4_gpris"]
+[ext_resource type="Texture2D" uid="uid://b8okt4wij7yli" path="res://Assets/Images/联邦标记/35.png" id="5_lrc7t"]
+
+[sub_resource type="Resource" id="Resource_ag7gw"]
+script = ExtResource("2_5an4c")
+resource_gain = Dictionary[int, int]({
+4: 4
+})
+metadata/_custom_type_script = "uid://blak54pvs128s"
+
+[sub_resource type="Resource" id="Resource_fpykr"]
+script = ExtResource("3_nvhtg")
+range_increase = 99
+miner_free = true
+metadata/_custom_type_script = "uid://dix1ddiiiye2c"
+
+[resource]
+script = ExtResource("4_gpris")
+id = 12
+federation_type = 13
+name = "4vp anyrange m"
+is_available = true
+effect_config = Array[ExtResource("1_jbxpr")]([SubResource("Resource_ag7gw"), SubResource("Resource_fpykr")])
+amount = 1
+federation_area = 1
+icon = ExtResource("4_37kdb")
+icon_back = ExtResource("5_lrc7t")
+metadata/_custom_type_script = "uid://buw3w6oqf7s5b"

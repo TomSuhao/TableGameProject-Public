@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b854xf6e7icqm"]
+
+[ext_resource type="Script" uid="uid://c6ae305prgfqg" path="res://Pro/Scripts/Tools/number_picker.gd" id="1_3i33n"]
+
+[node name="NumberPicker" type="HBoxContainer" unique_id=229865127]
+custom_minimum_size = Vector2(0, 30)
+offset_right = 8.0
+offset_bottom = 30.0
+script = ExtResource("1_3i33n")
+
+[node name="minus" type="Button" parent="." unique_id=652560603]
+layout_mode = 2
+text = "-"
+
+[node name="num" type="Label" parent="." unique_id=887143311]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="plus" type="Button" parent="." unique_id=1737805617]
+layout_mode = 2
+text = "+"
+
+[connection signal="button_down" from="minus" to="." method="_on_minus_button_down"]
+[connection signal="button_down" from="plus" to="." method="_on_plus_button_down"]

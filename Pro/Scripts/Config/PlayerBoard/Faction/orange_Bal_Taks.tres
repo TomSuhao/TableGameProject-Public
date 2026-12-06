@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://b5fmsdcaoy7rp"]
+
+[ext_resource type="Resource" uid="uid://dy52k0s18s38m" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/orange_Bal_Taks.tres" id="1_mfri8"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_7qwq6"]
+[ext_resource type="Resource" uid="uid://d0wotpetm3dcg" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/orange_Bal_Taks.tres" id="3_7qwq6"]
+[ext_resource type="Resource" uid="uid://uifxdwrtrndf" path="res://Pro/Scripts/Config/Ability/ExpandAbility/3_gaia.tres" id="3_s5fhl"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_mgftp"]
+[ext_resource type="Resource" uid="uid://13an5qy6k73m" path="res://Pro/Scripts/Config/Ability/ExpandAbility/7_gg_q_exchange.tres" id="4_odgar"]
+[ext_resource type="Resource" uid="uid://brp6abw6usjff" path="res://Pro/Scripts/Config/Ability/OverrideAbility/33_navi_forbidden.tres" id="5_mgftp"]
+[ext_resource type="Resource" uid="uid://bau2ijccq7uoq" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/orange.tres" id="5_odgar"]
+[ext_resource type="Texture2D" uid="uid://bi3uxjyhoeia6" path="res://Assets/Images/种族头像/9.png" id="6_odgar"]
+
+[resource]
+script = ExtResource("4_mgftp")
+id = 7
+name = "火人"
+description = "火人种族"
+faction_type = 7
+planetary_institue = ExtResource("3_7qwq6")
+terraforming_board = ExtResource("5_odgar")
+building_board = ExtResource("1_mfri8")
+facton_ability = Array[ExtResource("2_7qwq6")]([ExtResource("3_s5fhl"), ExtResource("4_odgar"), ExtResource("5_mgftp")])
+icon = ExtResource("6_odgar")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

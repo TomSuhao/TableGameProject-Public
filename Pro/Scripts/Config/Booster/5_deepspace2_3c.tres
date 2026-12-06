@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="BoosterConfig" format=3 uid="uid://eubuw1224ydt"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_e4pcn"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_1dbjj"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="3_wd1qf"]
+[ext_resource type="Script" uid="uid://5hrgwodampoa" path="res://Pro/Scripts/Config/Booster/booster_config.gd" id="4_nltsh"]
+[ext_resource type="Texture2D" uid="uid://xew2k4y7f0u4" path="res://Assets/Images/助推板/httpssteamusercontentaakamaihdnetugc2323362510596617388068F9E028048337E03ACC0F6A0AFA76711F31FC4.png" id="4_spixw"]
+
+[sub_resource type="Resource" id="Resource_1xahc"]
+script = ExtResource("2_1dbjj")
+condition = 13
+resource_type = 4
+count_value = 2
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[sub_resource type="Resource" id="Resource_rru0h"]
+script = ExtResource("3_wd1qf")
+income = Dictionary[int, int]({
+0: 3
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[resource]
+script = ExtResource("4_nltsh")
+id = 5
+name = "deepspace2_3c"
+booster_type = 5
+effect_config = Array[ExtResource("1_e4pcn")]([SubResource("Resource_1xahc"), SubResource("Resource_rru0h")])
+icon = ExtResource("4_spixw")
+metadata/_custom_type_script = "uid://5hrgwodampoa"

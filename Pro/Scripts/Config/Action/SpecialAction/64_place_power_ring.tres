@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://ch056u5xcvu76"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_ic3px"]
+[ext_resource type="Script" uid="uid://c1dj6pmu8lvkc" path="res://Pro/Scripts/Config/Effect/special_action_config.gd" id="2_y36y1"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_8vfp3"]
+[ext_resource type="Texture2D" uid="uid://b817q6v8qvgy3" path="res://Assets/Images/个人行动/14.png" id="3_y36y1"]
+
+[sub_resource type="Resource" id="Resource_g4vso"]
+script = ExtResource("2_y36y1")
+special_action_type = 4
+metadata/_custom_type_script = "uid://c1dj6pmu8lvkc"
+
+[resource]
+script = ExtResource("3_8vfp3")
+id = 64
+action_type = 34
+name = "place ring"
+action_area = 4
+effect_config = Array[ExtResource("1_ic3px")]([SubResource("Resource_g4vso")])
+icon = ExtResource("3_y36y1")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

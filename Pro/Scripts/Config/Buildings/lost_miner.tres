@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BuildingConfig" format=3 uid="uid://clcf2x72ws3ke"]
+
+[ext_resource type="Texture2D" uid="uid://c68k5i1yv4ipe" path="res://Assets/Images/建筑/4.png" id="1_bhkma"]
+[ext_resource type="Script" uid="uid://gjawgru3eqr7" path="res://Pro/Scripts/Config/Buildings/building_config.gd" id="2_yjwoj"]
+
+[resource]
+script = ExtResource("2_yjwoj")
+building_type = 6
+name = "失落矿场"
+power = 1
+amount = 1
+icon = ExtResource("1_bhkma")
+map_size = Vector2(50, 50)
+metadata/_custom_type_script = "uid://gjawgru3eqr7"

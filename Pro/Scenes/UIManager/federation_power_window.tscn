@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ddg65rodlsqhk"]
+
+[ext_resource type="Script" uid="uid://dfexatc34e34u" path="res://Pro/Scripts/UIManager/federation_power_window.gd" id="1_e58j3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qksc1"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="FederationPowerWindow" type="Control" unique_id=271578627]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -75.0
+offset_right = 300.0
+offset_bottom = 75.0
+grow_vertical = 2
+script = ExtResource("1_e58j3")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582583792]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=954214727]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qksc1")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1388117423]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer" unique_id=1263594659]
+layout_mode = 2
+text = "能量： 7 / 7"
+horizontal_alignment = 1
+vertical_alignment = 1

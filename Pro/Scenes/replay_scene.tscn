@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://by5pncpk3elsx"]
+
+[ext_resource type="Script" uid="uid://dvy8aomhf3dxh" path="res://Pro/Scripts/ReplayManager/replay_scene.gd" id="1_pbws2"]
+[ext_resource type="PackedScene" uid="uid://dgw8f4ayjkbmx" path="res://Pro/Scenes/map_ui.tscn" id="2_esmw0"]
+[ext_resource type="PackedScene" uid="uid://d1thwiabch2o0" path="res://Pro/Scenes/UIManager/ui_manager.tscn" id="4_44t3o"]
+[ext_resource type="PackedScene" uid="uid://b30rdre3iwkwn" path="res://Pro/Scenes/UIManager/Mobile/mobile_ui_manager.tscn" id="5_vwiw5"]
+[ext_resource type="PackedScene" uid="uid://dji01yqqh5uhf" path="res://Pro/Scenes/UIManager/Pad/pad_ui_manager.tscn" id="6_sb7yp"]
+[ext_resource type="Script" uid="uid://dojaxu3j5j7ty" path="res://Pro/Scripts/ReplayManager/replay_manager.gd" id="7_21erd"]
+[ext_resource type="Script" uid="uid://clevsxferg2kq" path="res://Pro/Scripts/UIManager/map_camera.gd" id="7_34iau"]
+[ext_resource type="PackedScene" uid="uid://da7bq6c1588pp" path="res://Pro/Scenes/UIManager/replay_bottom_ui.tscn" id="8_esmw0"]
+
+[node name="ReplayScene" type="Node" unique_id=1507481816]
+script = ExtResource("1_pbws2")
+
+[node name="MapUI" parent="." unique_id=1074779456 instance=ExtResource("2_esmw0")]
+
+[node name="UIManager" parent="." unique_id=2082939179 node_paths=PackedStringArray("map_ui") instance=ExtResource("4_44t3o")]
+map_ui = NodePath("../MapUI")
+
+[node name="Replay_bottom_UI" parent="UIManager" unique_id=1276876655 instance=ExtResource("8_esmw0")]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = -50.0
+
+[node name="UIManager2" parent="." unique_id=1327698549 node_paths=PackedStringArray("map_ui") instance=ExtResource("5_vwiw5")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="UIManager3" parent="." unique_id=1682621045 node_paths=PackedStringArray("map_ui") instance=ExtResource("6_sb7yp")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=793208004]
+position = Vector2(960.0001, 540)
+script = ExtResource("7_34iau")
+
+[node name="ReplayManager" type="Node" parent="." unique_id=1252454902]
+script = ExtResource("7_21erd")
+metadata/_custom_type_script = "uid://dojaxu3j5j7ty"
+
+[connection signal="map_clicked" from="MapUI" to="UIManager" method="_on_map_ui_map_clicked"]
+[connection signal="map_clicked" from="MapUI" to="UIManager2" method="_on_map_ui_map_clicked"]
+[connection signal="map_clicked" from="MapUI" to="UIManager3" method="_on_map_ui_map_clicked"]

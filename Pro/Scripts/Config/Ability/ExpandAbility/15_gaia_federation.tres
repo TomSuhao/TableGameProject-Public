@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://cjch5dsg061bx"]
+
+[ext_resource type="Script" uid="uid://ce2l4xl0nt3is" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_spaceship.gd" id="1_l80nl"]
+
+[resource]
+script = ExtResource("1_l80nl")
+id = 15
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

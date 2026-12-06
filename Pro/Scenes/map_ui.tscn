@@ -1,0 +1,401 @@
+[gd_scene format=4 uid="uid://dgw8f4ayjkbmx"]
+
+[ext_resource type="Script" uid="uid://dtbiej2x0oa3m" path="res://Pro/Scripts/UIManager/map_ui.gd" id="1_ign3o"]
+[ext_resource type="Texture2D" uid="uid://dyng7sej3pjii" path="res://Assets/Atlas/base_atlas.png" id="2_teucd"]
+[ext_resource type="Texture2D" uid="uid://cncw6h0g1of1h" path="res://Assets/Atlas/deep_space_atlas.png" id="3_iru4p"]
+[ext_resource type="Texture2D" uid="uid://dgmqyo1y8u7k1" path="res://Assets/Atlas/sector_atlas.png" id="4_a70rm"]
+[ext_resource type="Texture2D" uid="uid://dp2lvcfjvlxlo" path="res://Assets/Images/舰队/10.png" id="5_xcvra"]
+[ext_resource type="Texture2D" uid="uid://df6s2xwskev7n" path="res://Assets/Images/舰队/11.png" id="6_ee1s3"]
+[ext_resource type="Texture2D" uid="uid://ddbv4e62ek36" path="res://Assets/Images/舰队/12.png" id="7_8yp10"]
+[ext_resource type="Texture2D" uid="uid://x76a0tlorufi" path="res://Assets/Images/舰队/13.png" id="8_hohwe"]
+[ext_resource type="Texture2D" uid="uid://bj6n5cxspq88n" path="res://Assets/Images/星球/9.png" id="9_8yp10"]
+[ext_resource type="Texture2D" uid="uid://uwbyhga2p40r" path="res://Assets/Images/星球/4.png" id="10_hohwe"]
+[ext_resource type="Shader" uid="uid://b4faj0yaavheh" path="res://Pro/Shader/building_glow.gdshader" id="11_len3g"]
+[ext_resource type="Texture2D" uid="uid://8ad6l0l48c2m" path="res://Assets/Images/建筑/5.png" id="11_nwr0a"]
+[ext_resource type="Texture2D" uid="uid://b2i0cdb6fkla0" path="res://Assets/Images/建筑/3.png" id="12_len3g"]
+[ext_resource type="Texture2D" uid="uid://w6gp3xgy5vpi" path="res://Assets/Images/特殊/station.png" id="13_1wpd7"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_len3g"]
+tile_data = PackedInt32Array(131072, 458776, 0, 1, 589848, 0, 65537, 524312, 0, 131073, 22, 0, 196609, 655384, 0, 262145, 720920, 0, 2, 24, 0, 65538, 22, 0, 131074, 22, 0, 196610, 22, 0, 262146, 65560, 0, 3, 262168, 0, 65539, 22, 0, 131075, 22, 0, 196611, 22, 0, 262147, 393240, 0, 65540, 196632, 0, 131076, 131096, 0, 196612, 327704, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_w2sfu"]
+tile_data = PackedInt32Array(65537, 327703, 0, 1, 23, 0, 65538, 196631, 0)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_c8icn"]
+tile_data = PackedInt32Array(0, 262167, 0, 1, 131095, 0, 65537, 65559, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fcupp"]
+texture = ExtResource("2_teucd")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/next_alternative_id = 3
+2:0/0 = 0
+2:0/2 = 2
+2:0/2/modulate = Color(0.6455512, 2.5629624e-06, 4.813075e-07, 1)
+3:0/next_alternative_id = 3
+3:0/0 = 0
+3:0/1 = 1
+3:0/1/modulate = Color(0.33288068, 0.3328807, 0.3328806, 1)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iqs3h"]
+texture = ExtResource("3_iru4p")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ajj31"]
+texture = ExtResource("4_a70rm")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_5hr42"]
+tile_shape = 3
+tile_layout = 1
+tile_size = Vector2i(102, 118)
+sources/22 = SubResource("TileSetAtlasSource_fcupp")
+sources/23 = SubResource("TileSetAtlasSource_iqs3h")
+sources/24 = SubResource("TileSetAtlasSource_ajj31")
+tile_proxies/coords_level = [[0, Vector2i(0, 0)], [22, Vector2i(0, 0)], [1, Vector2i(0, 0)], [22, Vector2i(1, 0)], [2, Vector2i(0, 0)], [22, Vector2i(2, 0)], [3, Vector2i(0, 0)], [22, Vector2i(3, 0)], [4, Vector2i(0, 0)], [24, Vector2i(0, 0)], [5, Vector2i(0, 0)], [23, Vector2i(0, 0)], [6, Vector2i(0, 0)], [24, Vector2i(1, 0)], [7, Vector2i(0, 0)], [23, Vector2i(1, 0)], [8, Vector2i(0, 0)], [24, Vector2i(2, 0)], [9, Vector2i(0, 0)], [24, Vector2i(3, 0)], [10, Vector2i(0, 0)], [24, Vector2i(4, 0)], [11, Vector2i(0, 0)], [23, Vector2i(2, 0)], [12, Vector2i(0, 0)], [24, Vector2i(5, 0)], [13, Vector2i(0, 0)], [24, Vector2i(6, 0)], [14, Vector2i(0, 0)], [23, Vector2i(3, 0)], [15, Vector2i(0, 0)], [24, Vector2i(7, 0)], [16, Vector2i(0, 0)], [24, Vector2i(8, 0)], [17, Vector2i(0, 0)], [24, Vector2i(9, 0)], [18, Vector2i(0, 0)], [23, Vector2i(4, 0)], [19, Vector2i(0, 0)], [24, Vector2i(10, 0)], [20, Vector2i(0, 0)], [24, Vector2i(11, 0)], [21, Vector2i(0, 0)], [23, Vector2i(5, 0)]]
+pattern_0 = SubResource("TileMapPattern_len3g")
+pattern_1 = SubResource("TileMapPattern_w2sfu")
+pattern_2 = SubResource("TileMapPattern_c8icn")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_len3g"]
+shader = ExtResource("11_len3g")
+shader_parameter/glow_color = Color(1, 1, 1, 1)
+shader_parameter/glow_width = 15.0
+shader_parameter/glow_intensity = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2oxuf"]
+
+[node name="Map_manager" type="Node2D" unique_id=1074779456]
+position = Vector2(803, 543)
+scale = Vector2(0.6, 0.6)
+script = ExtResource("1_ign3o")
+
+[node name="Space" type="TileMapLayer" parent="." unique_id=442703775]
+scale = Vector2(0.9999998, 0.9999998)
+tile_map_data = PackedByteArray("AAAAAP//FgAAAAAAAAD/////FgAAAAAAAAD///7/FgAAAAAAAAAAAP7/FgAAAAAAAAABAP//FgAAAAAAAAAAAAAAFgAAAAAAAAD//wAAFgAAAAAAAAAAAP3/GAAAAAAAAAABAP3/GAAEAAAAAAABAP7/GAADAAAAAAACAP//GAACAAAAAAABAAAAGAAFAAAAAAABAAEAGAAGAAAAAAAAAAEAGAABAAAAAAD//wEAGAALAAAAAAD+/wAAGAAKAAAAAAD+////GAAHAAAAAAD+//7/GAAIAAAAAAD///3/GAAJAAAAAAABAPr/GAAIAAAAAAABAPv/GAAHAAAAAAABAPz/GAAKAAAAAAACAPn/GAAJAAAAAAACAPr/FgAAAAAAAAACAPv/FgAAAAAAAAACAPz/FgAAAAAAAAACAP3/GAALAAAAAAADAPn/GAAAAAAAAAADAPr/FgAAAAAAAAADAPv/FgAAAAAAAAADAPz/FgAAAAAAAAADAP3/GAABAAAAAAAEAPn/GAAEAAAAAAAEAPr/GAADAAAAAAAEAPv/FgAAAAAAAAAEAPz/GAAFAAAAAAAEAP3/GAAGAAAAAAAFAPv/GAACAAAAAAD9//n/GAAIAAAAAAD8//r/GAAHAAAAAAD9//v/GAAKAAAAAAD9//j/GAAJAAAAAAD+//n/FgAAAAAAAAD9//r/FgAAAAAAAAD+//v/FgAAAAAAAAD9//z/GAALAAAAAAD+//j/GAAAAAAAAAD///n/FgAAAAAAAAD+//r/FgAAAAAAAAD///v/FgAAAAAAAAD+//z/GAABAAAAAAD///j/GAAEAAAAAAAAAPn/GAADAAAAAAD///r/FgAAAAAAAAAAAPv/GAAFAAAAAAD///z/GAAGAAAAAAAAAPr/GAACAAAAAAD6//3/GAAIAAAAAAD5//7/GAAHAAAAAAD6//z/GAAJAAAAAAD7//3/FgAAAAAAAAD6//7/FgAAAAAAAAD7////FgAAAAAAAAD7//z/GAAAAAAAAAD8//3/FgAAAAAAAAD7//7/FgAAAAAAAAD8////FgAAAAAAAAD7/wAAGAABAAAAAAD8//z/GAAEAAAAAAD9//3/GAADAAAAAAD8//7/FgAAAAAAAAD9////GAAFAAAAAAD8/wAAGAAGAAAAAAD9//7/GAACAAAAAAD7/wIAGAAIAAAAAAD7/wMAGAAHAAAAAAD7/wQAGAAKAAAAAAD8/wEAGAAJAAAAAAD8/wMAFgAAAAAAAAD8/wQAFgAAAAAAAAD9/wMAFgAAAAAAAAD9/wQAFgAAAAAAAAD9/wUAGAABAAAAAAD+/wEAGAAEAAAAAAD+/wIAGAADAAAAAAD+/wMAFgAAAAAAAAD+/wQAGAAFAAAAAAD+/wUAGAAGAAAAAAD//wMAGAACAAAAAAAAAAMAGAAIAAAAAAD//wQAGAAHAAAAAAAAAAUAGAAKAAAAAAAAAAIAGAAJAAAAAAABAAMAFgAAAAAAAAAAAAQAFgAAAAAAAAABAAUAFgAAAAAAAAAAAAYAGAALAAAAAAABAAIAGAAAAAAAAAACAAMAFgAAAAAAAAABAAQAFgAAAAAAAAACAAUAFgAAAAAAAAABAAYAGAABAAAAAAACAAIAGAAEAAAAAAADAAMAGAADAAAAAAACAAQAFgAAAAAAAAADAAUAGAAFAAAAAAACAAYAGAAGAAAAAAADAAQAGAACAAAAAAADAP//GAAIAAAAAAACAAAAGAAHAAAAAAADAAEAGAAKAAAAAAADAP7/GAAJAAAAAAAEAP//FgAAAAAAAAADAAAAFgAAAAAAAAAEAAEAFgAAAAAAAAADAAIAGAALAAAAAAAEAP7/GAAAAAAAAAAFAP//FgAAAAAAAAAEAAAAFgAAAAAAAAAFAAEAFgAAAAAAAAAEAAIAGAABAAAAAAAFAP7/GAAEAAAAAAAGAP//GAADAAAAAAAFAAAAFgAAAAAAAAAGAAEAGAAFAAAAAAAFAAIAGAAGAAAAAAAGAAAAGAACAAAAAAAEAAQAGAAIAAAAAAAEAAUAGAAHAAAAAAAEAAYAGAAKAAAAAAAFAAMAGAAJAAAAAAAFAAQAFgAAAAAAAAAFAAUAFgAAAAAAAAAFAAYAFgAAAAAAAAAFAAcAGAALAAAAAAAGAAMAGAAAAAAAAAAGAAQAFgAAAAAAAAAGAAUAFgAAAAAAAAAGAAYAFgAAAAAAAAAGAAcAGAABAAAAAAAHAAMAGAAEAAAAAAAHAAQAGAADAAAAAAAHAAUAFgAAAAAAAAAHAAYAGAAFAAAAAAAHAAcAGAAGAAAAAAAIAAUAGAACAAAAAAAHAAAAGAAIAAAAAAAHAAEAGAAHAAAAAAAHAAIAGAAKAAAAAAAIAP//GAAJAAAAAAAIAAAAFgAAAAAAAAAIAAEAFgAAAAAAAAAIAAIAFgAAAAAAAAAIAAMAGAALAAAAAAAJAP//GAAAAAAAAAAJAAAAFgAAAAAAAAAJAAEAFgAAAAAAAAAJAAIAFgAAAAAAAAAJAAMAGAABAAAAAAAKAP//GAAEAAAAAAAKAAAAGAADAAAAAAAKAAEAFgAAAAAAAAAKAAIAGAAFAAAAAAAKAAMAGAAGAAAAAAALAAEAGAACAAAAAAAGAPv/GAAIAAAAAAAFAPz/GAAHAAAAAAAGAP3/GAAKAAAAAAAGAPr/GAAJAAAAAAAHAPv/FgAAAAAAAAAGAPz/FgAAAAAAAAAHAP3/FgAAAAAAAAAGAP7/GAALAAAAAAAHAPr/GAAAAAAAAAAIAPv/FgAAAAAAAAAHAPz/FgAAAAAAAAAIAP3/FgAAAAAAAAAHAP7/GAABAAAAAAAIAPr/GAAEAAAAAAAJAPv/GAADAAAAAAAIAPz/FgAAAAAAAAAJAP3/GAAFAAAAAAAIAP7/GAAGAAAAAAAJAPz/GAACAAAAAAD//wIAFgABAAAAAAD9/wAAFgABAAAAAAD+//3/FgABAAAAAAAAAPz/FgABAAAAAAACAP7/FgABAAAAAAACAAEAFgABAAAAAAAEAAMAFgABAAAAAAAGAAIAFgABAAAAAAAHAP//FgABAAAAAAAFAP3/FgABAAAAAAD//wUAFwAAAAAAAAD+/wYAFwAFAAAAAAD//wYAFwADAAAAAAADAAYAFwAAAAAAAAADAAcAFwAFAAAAAAAEAAcAFwADAAAAAAAKAP3/FwAAAAAAAAAJAP7/FwAFAAAAAAAKAP7/FwADAAAAAAD7//r/FwAAAAAAAAD8//v/FwADAAAAAAD6/wEAFwAEAAAAAAD6/wIAFwABAAAAAAD7/wEAFwACAAAAAAAIAAQAFwAEAAAAAAAJAAUAFwABAAAAAAAJAAQAFwACAAAAAAAAAPj/FwAEAAAAAAABAPn/FwABAAAAAAABAPj/FwACAAAAAAAFAPn/FwAEAAAAAAAFAPr/FwABAAAAAAAGAPn/FwACAAAAAAD9/wEAGAAAAAAAAAD8/wIAFgAAAAAAAAD9/wIAFgAAAAAAAAD7//v/FwAFAAAAAAD8/wUAGAALAAAAAAD6////GAAKAAAAAAD6/wAAGAALAAAAAAA=")
+tile_set = SubResource("TileSet_5hr42")
+
+[node name="Hover" type="TileMapLayer" parent="." unique_id=719448391]
+scale = Vector2(0.9999998, 0.9999998)
+tile_set = SubResource("TileSet_5hr42")
+
+[node name="Highlight" type="TileMapLayer" parent="." unique_id=2046230923]
+scale = Vector2(0.9999998, 0.9999998)
+tile_set = SubResource("TileSet_5hr42")
+
+[node name="Focus" type="TileMapLayer" parent="." unique_id=11492233]
+scale = Vector2(0.9999998, 0.9999998)
+tile_set = SubResource("TileSet_5hr42")
+
+[node name="Sector" type="Control" parent="." unique_id=1032694146]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Sector1" type="Label" parent="Sector" unique_id=591211305]
+layout_mode = 0
+offset_left = -32.61922
+offset_top = 26.428476
+offset_right = 33.38078
+offset_bottom = 92.428474
+theme_override_font_sizes/font_size = 30
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector2" type="Label" parent="Sector" unique_id=1625778845]
+layout_mode = 0
+offset_left = -32.61922
+offset_top = 26.428476
+offset_right = 33.38078
+offset_bottom = 92.428474
+theme_override_font_sizes/font_size = 30
+text = "02"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector3" type="Label" parent="Sector" unique_id=1281626748]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "03"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector4" type="Label" parent="Sector" unique_id=856788522]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "04"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector5" type="Label" parent="Sector" unique_id=117940507]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "05"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector6" type="Label" parent="Sector" unique_id=1309493820]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "06"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector7" type="Label" parent="Sector" unique_id=1824812941]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "07"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector8" type="Label" parent="Sector" unique_id=1416117601]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "08"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector9" type="Label" parent="Sector" unique_id=320738790]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "09"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sector10" type="Label" parent="Sector" unique_id=1946071853]
+layout_mode = 0
+offset_left = -78.33333
+offset_top = -34.999992
+offset_right = -12.333328
+offset_bottom = 31.000008
+theme_override_font_sizes/font_size = 30
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spaceship" type="Control" parent="." unique_id=2105356406]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Spaceship1" type="TextureRect" parent="Spaceship" unique_id=1888129387]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 0
+offset_left = -43.333332
+offset_top = -158.33333
+offset_right = 46.666668
+offset_bottom = -68.33333
+texture = ExtResource("5_xcvra")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spaceship2" type="TextureRect" parent="Spaceship" unique_id=301471279]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 0
+offset_left = -136.66666
+offset_top = -141.66664
+offset_right = -70.66666
+offset_bottom = -75.66664
+texture = ExtResource("6_ee1s3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spaceship3" type="TextureRect" parent="Spaceship" unique_id=1550318875]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 0
+offset_left = -193.33333
+offset_top = -63.33331
+offset_right = -127.33333
+offset_bottom = 2.6666908
+texture = ExtResource("7_8yp10")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spaceship4" type="TextureRect" parent="Spaceship" unique_id=646350569]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 0
+offset_left = -136.66666
+offset_top = 26.666681
+offset_right = -70.66666
+offset_bottom = 92.66668
+texture = ExtResource("8_hohwe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Planet" type="Control" parent="." unique_id=388278690]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="TextureRect" type="TextureRect" parent="Planet" unique_id=1774904532]
+visible = false
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 0
+offset_left = 170.0
+offset_top = 23.333334
+offset_right = 235.0
+offset_bottom = 88.333336
+texture = ExtResource("9_8yp10")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Planet" unique_id=1399941744]
+visible = false
+custom_minimum_size = Vector2(85, 85)
+layout_mode = 0
+offset_left = 263.3333
+offset_top = 19.999998
+offset_right = 348.3333
+offset_bottom = 105.0
+texture = ExtResource("10_hohwe")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Building" type="Control" parent="." unique_id=471582334]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="TextureRect2" type="TextureRect" parent="Building" unique_id=1719796714]
+visible = false
+modulate = Color(1, 1, 0, 1)
+material = SubResource("ShaderMaterial_len3g")
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 0
+offset_left = 314.99997
+offset_top = -78.33333
+offset_right = 394.99997
+offset_bottom = 1.6666718
+texture = ExtResource("12_len3g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect" type="TextureRect" parent="Building" unique_id=1198397489]
+visible = false
+material = SubResource("ShaderMaterial_2oxuf")
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 0
+offset_left = 229.99997
+offset_top = -55.0
+offset_right = 279.99997
+offset_bottom = -4.9999924
+texture = ExtResource("11_nwr0a")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Satellite" type="Control" parent="." unique_id=1450685345]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="Satellite" unique_id=61550999]
+visible = false
+layout_mode = 0
+offset_left = 121.666664
+offset_top = -61.66666
+offset_right = 181.66666
+offset_bottom = -1.6666603
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 2
+
+[node name="ColorRect" type="ColorRect" parent="Satellite/GridContainer" unique_id=571307656]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Satellite/GridContainer" unique_id=1733917986]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="Satellite/GridContainer" unique_id=1556387132]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="Satellite/GridContainer" unique_id=152896531]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="Satellite" unique_id=1963703921]
+visible = false
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 0
+offset_left = 371.6667
+offset_top = 25.000015
+offset_right = 441.6667
+offset_bottom = 95.000015
+texture = ExtResource("13_1wpd7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Token" type="Control" parent="." unique_id=547121589]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Coords" type="Control" parent="." unique_id=1719098418]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Coords" unique_id=1058630940]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 0
+offset_left = 81.666664
+offset_top = 36.666668
+offset_right = 121.666664
+offset_bottom = 76.66667
+text = "(1,1)"
+horizontal_alignment = 1
+vertical_alignment = 1

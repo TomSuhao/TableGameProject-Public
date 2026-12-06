@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://7jdj6g8yhl5e"]
+
+[ext_resource type="Resource" uid="uid://d18dvpwc030yr" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/pink_Darkanians.tres" id="1_hcbkq"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_thlob"]
+[ext_resource type="Resource" uid="uid://blxb40yu02ryd" path="res://Pro/Scripts/Config/Ability/ExpandAbility/1_navi.tres" id="3_qw0n8"]
+[ext_resource type="Resource" uid="uid://b3io3r1btil8m" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/pink_Darkanians.tres" id="3_thlob"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_0ylne"]
+[ext_resource type="Resource" uid="uid://conis8q34foy6" path="res://Pro/Scripts/Config/Ability/ExpandAbility/4_eco.tres" id="4_xvvw8"]
+[ext_resource type="Texture2D" uid="uid://bscyampr2y2gt" path="res://Assets/Images/种族头像/15.png" id="5_0ylne"]
+[ext_resource type="Resource" uid="uid://ujxu11n3elay" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/pink_Darkanians.tres" id="5_qw0n8"]
+
+[resource]
+script = ExtResource("4_0ylne")
+id = 14
+name = "女王"
+description = "女王种族"
+faction_type = 14
+planetary_institue = ExtResource("3_thlob")
+terraforming_board = ExtResource("5_qw0n8")
+building_board = ExtResource("1_hcbkq")
+facton_ability = Array[ExtResource("2_thlob")]([ExtResource("3_qw0n8"), ExtResource("4_xvvw8")])
+icon = ExtResource("5_0ylne")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

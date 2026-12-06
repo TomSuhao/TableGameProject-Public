@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://crmmdf6me0ym2"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_rxkdh"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="2_rxkdh"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_bm41s"]
+
+[sub_resource type="Resource" id="Resource_pi7sp"]
+script = ExtResource("2_rxkdh")
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("3_bm41s")
+id = 13
+action_type = 13
+is_qic_action = true
+name = "gain tech tile 3q"
+action_area = 1
+cost = Dictionary[int, int]({
+3: 3
+})
+effect_config = Array[ExtResource("1_rxkdh")]([SubResource("Resource_pi7sp")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

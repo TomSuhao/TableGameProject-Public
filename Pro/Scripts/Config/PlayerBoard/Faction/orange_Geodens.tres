@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://8rguigkvt3ac"]
+
+[ext_resource type="Resource" uid="uid://qk1u8068m7r4" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/orange_Geodens.tres" id="1_chcal"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_rwcrg"]
+[ext_resource type="Resource" uid="uid://st32xytkbjxi" path="res://Pro/Scripts/Config/Ability/ExpandAbility/0_terra.tres" id="3_6ykqe"]
+[ext_resource type="Resource" uid="uid://b4aql6nmlba35" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/orange_Geodens.tres" id="3_rwcrg"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_1mb2e"]
+[ext_resource type="Texture2D" uid="uid://cq2jgubh0otxw" path="res://Assets/Images/种族头像/10.png" id="4_6ykqe"]
+[ext_resource type="Resource" uid="uid://bau2ijccq7uoq" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/orange.tres" id="5_6ykqe"]
+
+[resource]
+script = ExtResource("4_1mb2e")
+id = 6
+name = "精矿"
+description = "精矿种族"
+faction_type = 6
+planetary_institue = ExtResource("3_rwcrg")
+terraforming_board = ExtResource("5_6ykqe")
+building_board = ExtResource("1_chcal")
+facton_ability = Array[ExtResource("2_rwcrg")]([ExtResource("3_6ykqe")])
+icon = ExtResource("4_6ykqe")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

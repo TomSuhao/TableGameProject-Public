@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://cxbc3y4464568"]
+
+[ext_resource type="Script" uid="uid://i6tdc1ijcpdm" path="res://Pro/Scripts/Config/Ability/OverrideAbility/gain_qic_forbidden.gd" id="1_tnrvr"]
+
+[resource]
+script = ExtResource("1_tnrvr")
+id = 32
+metadata/_custom_type_script = "uid://dq264hkijfmsd"

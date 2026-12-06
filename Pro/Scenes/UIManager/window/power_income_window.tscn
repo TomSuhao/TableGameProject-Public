@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://cblbtq6k3n4as"]
+
+[ext_resource type="Script" uid="uid://klbgbpfgqe3" path="res://Pro/Scripts/UIManager/RequestWindow/power_income_window.gd" id="1_fcj8x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qksc1"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="PowerIncomeWindow" type="Control" unique_id=271578627]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -75.0
+offset_right = 300.0
+offset_bottom = 75.0
+grow_vertical = 2
+script = ExtResource("1_fcj8x")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582583792]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=954214727]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qksc1")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1388117423]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=526189967]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="origin" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1843997184]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="order" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=881301465]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="Button" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=445884924]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 10
+
+[node name="Button_yes" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Button" unique_id=634573095]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+text = "Yes"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Button/Button_yes" to="." method="_on_button_yes_button_down"]

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://3dwf7oovms30"]
+
+[ext_resource type="Resource" uid="uid://bh1eykagdfgx0" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/brown_Taklons.tres" id="1_briot"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_epm6f"]
+[ext_resource type="Resource" uid="uid://cqd0vsm32yruq" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/brown_Taklons.tres" id="3_epm6f"]
+[ext_resource type="Resource" uid="uid://brfm20bdcmulc" path="res://Pro/Scripts/Config/Ability/ModifyAbility/20_brain_stone.tres" id="3_g07xx"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_cgipe"]
+[ext_resource type="Texture2D" uid="uid://bj3lhoktjp7bj" path="res://Assets/Images/种族头像/0.png" id="4_g07xx"]
+[ext_resource type="Resource" uid="uid://5afurhcqciog" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/brown.tres" id="5_51m16"]
+
+[resource]
+script = ExtResource("4_cgipe")
+id = 11
+name = "利爪"
+description = "利爪种族"
+faction_type = 11
+planetary_institue = ExtResource("3_epm6f")
+terraforming_board = ExtResource("5_51m16")
+building_board = ExtResource("1_briot")
+facton_ability = Array[ExtResource("2_epm6f")]([ExtResource("3_g07xx")])
+icon = ExtResource("4_g07xx")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

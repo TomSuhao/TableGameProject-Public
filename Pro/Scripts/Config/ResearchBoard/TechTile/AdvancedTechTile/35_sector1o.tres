@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://vnp3ydgg2sb0"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_effnm"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_dw3qd"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_8khi1"]
+[ext_resource type="Texture2D" uid="uid://pouly4hbgnpv" path="res://Assets/Images/高级科技板/ScreenShot_2026-05-07_192651_253.png" id="3_dw3qd"]
+
+[sub_resource type="Resource" id="Resource_e2lq4"]
+script = ExtResource("2_dw3qd")
+condition = 14
+resource_type = 4
+count_value = 1
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_8khi1")
+id = 35
+name = "sector pass 1"
+tech_tile_type = 31
+tech_tile_area = 2
+effect_config = Array[ExtResource("1_effnm")]([SubResource("Resource_e2lq4")])
+icon = ExtResource("3_dw3qd")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

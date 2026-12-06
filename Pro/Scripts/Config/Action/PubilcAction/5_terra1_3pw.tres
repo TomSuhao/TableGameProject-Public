@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://cgfirpuvgact7"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_gyikl"]
+[ext_resource type="Script" uid="uid://f5bc5jmljqmd" path="res://Pro/Scripts/Config/Effect/action_enhance_config.gd" id="2_jo0pb"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_que3f"]
+
+[sub_resource type="Resource" id="Resource_pos41"]
+script = ExtResource("2_jo0pb")
+action_enhance = Dictionary[int, int]({
+0: 1
+})
+metadata/_custom_type_script = "uid://f5bc5jmljqmd"
+
+[resource]
+script = ExtResource("3_que3f")
+id = 5
+action_type = 5
+name = "terra1 3p↓"
+cost = Dictionary[int, int]({
+4: 3
+})
+effect_config = Array[ExtResource("1_gyikl")]([SubResource("Resource_pos41")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

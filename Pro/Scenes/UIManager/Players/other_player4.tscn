@@ -1,0 +1,1048 @@
+[gd_scene format=3 uid="uid://dhniynxcocmtg"]
+
+[ext_resource type="Script" uid="uid://bca2foy8xdrri" path="res://Pro/Scripts/UIManager/player_ui.gd" id="1_dym0d"]
+[ext_resource type="Texture2D" uid="uid://dfr5gxuqm5e1g" path="res://Assets/Images/助推板/4.png" id="2_dym0d"]
+[ext_resource type="Texture2D" uid="uid://cybbidvjx0rl4" path="res://Assets/Images/行动/fold.png" id="3_bh1pn"]
+[ext_resource type="Texture2D" uid="uid://1856g5md2mmm" path="res://Assets/Images/种族要塞收入/0.png" id="4_hprjp"]
+[ext_resource type="Texture2D" uid="uid://bn8wukrmyham1" path="res://Assets/Images/个人行动/16.png" id="4_ug6if"]
+[ext_resource type="Texture2D" uid="uid://dx6fbtuqr77vn" path="res://Assets/Images/联邦标记/12.png" id="5_6lom6"]
+[ext_resource type="Texture2D" uid="uid://dok1m0ole0njx" path="res://Assets/Images/种族学院收入/0.png" id="5_ug6if"]
+[ext_resource type="Texture2D" uid="uid://w65edlmer33b" path="res://Assets/Images/高级科技板/8.png" id="6_antq3"]
+[ext_resource type="Texture2D" uid="uid://cpatjqjs8y1yl" path="res://Assets/Images/特殊/httpssteamusercontentaakamaihdnetugc23233625105970797645E22B914E7E49D5F366532719E9408A307518C72.png" id="6_qerw2"]
+[ext_resource type="Texture2D" uid="uid://bq2ts2byy2rtu" path="res://Assets/Images/种族盖亚机/0.png" id="6_riu5r"]
+[ext_resource type="Texture2D" uid="uid://8ad6l0l48c2m" path="res://Assets/Images/建筑/5.png" id="7_qerw2"]
+[ext_resource type="Texture2D" uid="uid://boaiytavajkxs" path="res://Assets/Images/种族交易中心收入/0.png" id="8_dy45m"]
+[ext_resource type="Texture2D" uid="uid://d0w88kn12y4lw" path="res://Assets/Images/种族实验室收入/0.png" id="9_8jq2k"]
+[ext_resource type="Texture2D" uid="uid://t5l2cw832c04" path="res://Assets/Images/种族矿场收入/0.png" id="10_fayg7"]
+[ext_resource type="Texture2D" uid="uid://ktn3ttl7mafs" path="res://Assets/Images/资源/6.png" id="10_g1ix8"]
+[ext_resource type="Texture2D" uid="uid://bjt40s6mgm5bl" path="res://Assets/Images/资源/3.png" id="11_nn7n4"]
+[ext_resource type="Texture2D" uid="uid://bfiek4jdskb5d" path="res://Assets/Images/资源/5.png" id="12_hprjp"]
+[ext_resource type="Texture2D" uid="uid://bncs6q5migivr" path="res://Assets/Images/资源/4.png" id="13_ug6if"]
+[ext_resource type="Texture2D" uid="uid://bn23eajnrnumn" path="res://Assets/Images/种族头像/4.png" id="14_nn7n4"]
+[ext_resource type="Texture2D" uid="uid://dsmhcm53wbkn8" path="res://Assets/Images/资源/17.png" id="17_j2juq"]
+[ext_resource type="PackedScene" uid="uid://8kjhlx5p5il5" path="res://Pro/Scenes/Tools/vp_gain_texture.tscn" id="17_qerw2"]
+[ext_resource type="Texture2D" uid="uid://cetrr3huo7wfw" path="res://Assets/Images/资源/16.png" id="18_43ed0"]
+[ext_resource type="Texture2D" uid="uid://ddcytnbrxpnq7" path="res://Assets/Images/资源/15.png" id="19_db7mb"]
+[ext_resource type="PackedScene" uid="uid://drxdssct45jjx" path="res://Pro/Scenes/Tools/power_charge_button.tscn" id="20_6lom6"]
+[ext_resource type="Texture2D" uid="uid://b7h7wdfjredmh" path="res://Assets/Images/资源/18.png" id="21_43ed0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6lom6"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.8001019, 0.8001019, 0.8001019, 0)
+
+[node name="Other_player4" type="Control" unique_id=612315885 node_paths=PackedStringArray("tech_tile_1", "tech_tile_2", "tech_tile_3", "booster", "booster_fold", "faction_action", "faction_fold", "faction_terra", "artifacts", "federations")]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_dym0d")
+tech_tile_1 = NodePath("MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1")
+tech_tile_2 = NodePath("MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2")
+tech_tile_3 = NodePath("MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3")
+booster = NodePath("MarginContainer/Player1/tech_panel/booster/booster")
+booster_fold = NodePath("MarginContainer/Player1/tech_panel/booster/booster/booster_fold")
+faction_action = NodePath("MarginContainer/Player1/tech_panel/booster/faction_action")
+faction_fold = NodePath("MarginContainer/Player1/tech_panel/booster/faction_action/faction_fold")
+faction_terra = NodePath("MarginContainer/Player1/tech_panel/booster/faction_action/faction_terra")
+artifacts = NodePath("MarginContainer/Player1/tech_panel/artifacts/VBoxContainer")
+federations = NodePath("MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/federation")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=911582300]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -454.0
+offset_top = -464.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/margin_bottom = 60
+
+[node name="Player1" type="VBoxContainer" parent="MarginContainer" unique_id=1382006407]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="tech_panel" type="HBoxContainer" parent="MarginContainer/Player1" unique_id=899102340]
+custom_minimum_size = Vector2(450, 200)
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="booster" type="Panel" parent="MarginContainer/Player1/tech_panel" unique_id=783387266]
+custom_minimum_size = Vector2(50, 150)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="booster" type="Button" parent="MarginContainer/Player1/tech_panel/booster" unique_id=47055009]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 8.0
+grow_horizontal = 2
+icon = ExtResource("2_dym0d")
+icon_alignment = 1
+expand_icon = true
+
+[node name="booster_fold" type="TextureRect" parent="MarginContainer/Player1/tech_panel/booster/booster" unique_id=1717878005]
+custom_minimum_size = Vector2(35, 88)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -17.5
+offset_right = 17.5
+offset_bottom = 35.0
+grow_horizontal = 2
+texture = ExtResource("3_bh1pn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="faction_action" type="Button" parent="MarginContainer/Player1/tech_panel/booster" unique_id=181574493]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = ExtResource("4_ug6if")
+expand_icon = true
+
+[node name="faction_fold" type="TextureRect" parent="MarginContainer/Player1/tech_panel/booster/faction_action" unique_id=283514314]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_bh1pn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="faction_terra" type="HBoxContainer" parent="MarginContainer/Player1/tech_panel/booster/faction_action" unique_id=2124775518]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -7.5
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Player1/tech_panel/booster/faction_action/faction_terra" unique_id=1844864294]
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Player1/tech_panel/booster/faction_action/faction_terra" unique_id=426651073]
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Player1/tech_panel/booster/faction_action/faction_terra" unique_id=476786530]
+custom_minimum_size = Vector2(15, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="artifacts" type="Panel" parent="MarginContainer/Player1/tech_panel" unique_id=1824221869]
+custom_minimum_size = Vector2(50, 150)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Player1/tech_panel/artifacts" unique_id=489064351]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="Label" parent="MarginContainer/Player1/tech_panel/artifacts/VBoxContainer" unique_id=1485149399]
+custom_minimum_size = Vector2(40, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "3o3k"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect2" type="Label" parent="MarginContainer/Player1/tech_panel/artifacts/VBoxContainer" unique_id=919034753]
+custom_minimum_size = Vector2(40, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "d3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect3" type="Label" parent="MarginContainer/Player1/tech_panel/artifacts/VBoxContainer" unique_id=1978134244]
+custom_minimum_size = Vector2(40, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+text = "2p3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tech_tile" type="Panel" parent="MarginContainer/Player1/tech_panel" unique_id=1924333250]
+custom_minimum_size = Vector2(342, 150)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Player1/tech_panel/tech_tile" unique_id=301732566]
+custom_minimum_size = Vector2(342, 200)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 1
+
+[node name="federation" type="HBoxContainer" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer" unique_id=1540325250]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 5
+
+[node name="ColorRect" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/federation" unique_id=432205220]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+icon = ExtResource("5_6lom6")
+expand_icon = true
+
+[node name="ColorRect2" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/federation" unique_id=845441222]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "12vp"
+
+[node name="ColorRect3" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/federation" unique_id=1477011094]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "8vp1q"
+
+[node name="ColorRect4" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/federation" unique_id=1398648630]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "4vp2o2q"
+
+[node name="tech_tile1" type="HBoxContainer" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer" unique_id=1855575912]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 7
+
+[node name="ColorRect" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1" unique_id=1080393033]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_vertical = 4
+icon = ExtResource("6_antq3")
+expand_icon = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1/ColorRect" unique_id=150389006]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 15.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_bh1pn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ColorRect2" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1" unique_id=879010877]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "kc"
+
+[node name="ColorRect3" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1" unique_id=631633377]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "opw"
+
+[node name="ColorRect4" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1" unique_id=1065312105]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "4pw"
+
+[node name="ColorRect5" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile1" unique_id=1273846601]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "build"
+
+[node name="tech_tile2" type="HBoxContainer" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer" unique_id=1322662881]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 7
+
+[node name="ColorRect" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2" unique_id=580951109]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "oq"
+
+[node name="ColorRect2" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2" unique_id=1839119431]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "type_k"
+
+[node name="ColorRect3" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2" unique_id=2100311986]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "7vp"
+
+[node name="ColorRect4" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2" unique_id=368913086]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "o3k"
+
+[node name="ColorRect5" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile2" unique_id=1766961717]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "t2m"
+
+[node name="tech_tile3" type="HBoxContainer" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer" unique_id=1171164703]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 7
+
+[node name="ColorRect" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3" unique_id=58897569]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "oq"
+
+[node name="ColorRect2" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3" unique_id=768126308]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "type_k"
+
+[node name="ColorRect3" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3" unique_id=774679058]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "7vp"
+
+[node name="ColorRect4" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3" unique_id=1751454981]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "o3k"
+
+[node name="ColorRect5" type="Button" parent="MarginContainer/Player1/tech_panel/tech_tile/VBoxContainer/tech_tile3" unique_id=228011894]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "t2m"
+
+[node name="player_panel" type="HBoxContainer" parent="MarginContainer/Player1" unique_id=534032001]
+custom_minimum_size = Vector2(450, 200)
+layout_mode = 2
+
+[node name="building_panel" type="Panel" parent="MarginContainer/Player1/player_panel" unique_id=622435272]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Player1/player_panel/building_panel" unique_id=2049098001]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer" unique_id=1702776377]
+layout_mode = 2
+
+[node name="3power" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer" unique_id=1474992232]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="planetary_institue" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power" unique_id=1027767262]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("4_hprjp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="special_action" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/planetary_institue" unique_id=2062196732]
+visible = false
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -70.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("6_qerw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="planetary_container" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/planetary_institue" unique_id=444214573]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(140, 50)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -25.0
+offset_bottom = 25.0
+grow_horizontal = 0
+grow_vertical = 2
+expand_icon = true
+
+[node name="sh_fold" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/planetary_institue/planetary_container" unique_id=15183436]
+custom_minimum_size = Vector2(80, 60)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("3_bh1pn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="academies" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power" unique_id=225242065]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+texture = ExtResource("5_ug6if")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="academies_container" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/academies" unique_id=1766887906]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -82.0
+offset_top = -20.5
+offset_bottom = 20.5
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 25
+alignment = 2
+
+[node name="Button" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/academies/academies_container" unique_id=258691539]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(42, 60)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button2" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/academies/academies_container" unique_id=392146346]
+self_modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(42, 60)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="ac_fold" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/academies/academies_container/Button2" unique_id=730527039]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("3_bh1pn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="gaia" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power" unique_id=694225463]
+custom_minimum_size = Vector2(18, 30)
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("6_riu5r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="gaia_container" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/gaia" unique_id=729350813]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -7.5
+offset_right = 7.5
+offset_bottom = 53.0
+grow_horizontal = 2
+theme_override_constants/separation = 3
+
+[node name="Button" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/gaia/gaia_container" unique_id=1777604555]
+custom_minimum_size = Vector2(16, 18)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+texture = ExtResource("7_qerw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button2" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/gaia/gaia_container" unique_id=1329495401]
+custom_minimum_size = Vector2(16, 18)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+texture = ExtResource("7_qerw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button3" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/3power/gaia/gaia_container" unique_id=306282190]
+custom_minimum_size = Vector2(16, 18)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+texture = ExtResource("7_qerw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="2power" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer" unique_id=195735694]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="trading_center" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power" unique_id=401861899]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("8_dy45m")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="trading_center_container" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/trading_center" unique_id=733754023]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -127.0
+offset_top = -20.5
+offset_bottom = 20.5
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 9
+alignment = 2
+
+[node name="Button" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/trading_center/trading_center_container" unique_id=1441547631]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(25, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button2" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/trading_center/trading_center_container" unique_id=1176645005]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(25, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button3" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/trading_center/trading_center_container" unique_id=550383355]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(25, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button4" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/trading_center/trading_center_container" unique_id=822742140]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(25, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="research_lab" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power" unique_id=819383770]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("9_8jq2k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="research_lab_container" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/research_lab" unique_id=484609931]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -127.0
+offset_top = -20.5
+offset_bottom = 20.5
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="Button" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/research_lab/research_lab_container" unique_id=1571223445]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(37, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button2" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/research_lab/research_lab_container" unique_id=399713960]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(37, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button3" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/2power/research_lab/research_lab_container" unique_id=1223153290]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(37, 41)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="miner" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer" unique_id=712110817]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="miner" type="TextureRect" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner" unique_id=1724961213]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("10_fayg7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="miner_container" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner" unique_id=952089835]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -257.0
+offset_top = -17.5
+offset_bottom = 17.5
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 9
+alignment = 2
+
+[node name="Button" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=1637451940]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+flat = true
+
+[node name="Button2" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=12462261]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+flat = true
+
+[node name="Button3" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=1798070976]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="Button4" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=1403025045]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="Button5" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=943964394]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="Button6" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=389518950]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="Button7" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=764292339]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="Button8" type="Button" parent="MarginContainer/Player1/player_panel/building_panel/MarginContainer/VBoxContainer/miner/miner/miner_container" unique_id=2024043099]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(27, 35)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[node name="resource_panel" type="Panel" parent="MarginContainer/Player1/player_panel" unique_id=1507316621]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel" unique_id=1843749839]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="row1" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer" unique_id=1199513046]
+layout_mode = 2
+
+[node name="resource" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1" unique_id=116951389]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+
+[node name="C" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource" unique_id=945937960]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "C :  15+0"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource/C" unique_id=1333182696]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+grow_vertical = 2
+texture = ExtResource("10_g1ix8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="O" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource" unique_id=2121423275]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "O :  7+3"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource/O" unique_id=409797796]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+grow_vertical = 2
+texture = ExtResource("11_nn7n4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="K" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource" unique_id=1418748650]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "K :  4+1"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource/K" unique_id=789482238]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+grow_vertical = 2
+texture = ExtResource("12_hprjp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Q" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource" unique_id=727158166]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "Q :  1+0"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/resource/Q" unique_id=990777256]
+custom_minimum_size = Vector2(23, 23)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -11.5
+offset_right = 23.0
+offset_bottom = 11.5
+grow_vertical = 2
+texture = ExtResource("13_ug6if")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="power" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1" unique_id=1142234621]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="P3" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power" unique_id=1919864966]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "   :  0 + 2"
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P3" unique_id=1688527540]
+modulate = Color(1, 0, 1, 1)
+show_behind_parent = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P3" unique_id=1869255053]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -5.0
+offset_right = 10.0
+offset_bottom = 5.0
+grow_vertical = 2
+texture = ExtResource("17_j2juq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="P2" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power" unique_id=297951881]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "   :  4"
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P2" unique_id=1228139962]
+modulate = Color(1, 0, 1, 1)
+show_behind_parent = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P2" unique_id=96411470]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -5.0
+offset_right = 10.0
+offset_bottom = 5.0
+grow_vertical = 2
+texture = ExtResource("18_43ed0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="P1" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power" unique_id=761317278]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+text = "   :  2 +4"
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P1" unique_id=620080444]
+modulate = Color(1, 0, 1, 1)
+show_behind_parent = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/P1" unique_id=2074226833]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -5.0
+offset_right = 10.0
+offset_bottom = 5.0
+grow_vertical = 2
+texture = ExtResource("19_db7mb")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PW" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power" unique_id=1549068347]
+custom_minimum_size = Vector2(70, 25)
+layout_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="PowerCharge" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row1/power/PW" unique_id=39949302 instance=ExtResource("20_6lom6")]
+layout_mode = 1
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="row2" type="HBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer" unique_id=1901275865]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2" unique_id=515952984]
+layout_mode = 2
+
+[node name="PG" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/VBoxContainer" unique_id=1088762556]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "   :  0"
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/VBoxContainer/PG" unique_id=11417534]
+modulate = Color(1, 0, 1, 1)
+show_behind_parent = true
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/VBoxContainer/PG" unique_id=840701193]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+grow_vertical = 2
+texture = ExtResource("21_43ed0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VP" type="Label" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/VBoxContainer" unique_id=1209409384]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="VPGain" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/VBoxContainer/VP" unique_id=1720933739 instance=ExtResource("17_qerw2")]
+layout_mode = 1
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="Player" type="Button" parent="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2" unique_id=1320666557]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 12
+theme_override_styles/normal = SubResource("StyleBoxFlat_6lom6")
+text = "1234"
+icon = ExtResource("14_nn7n4")
+text_overrun_behavior = 3
+icon_alignment = 1
+vertical_icon_alignment = 2
+expand_icon = true
+
+[connection signal="button_down" from="MarginContainer/Player1/player_panel/resource_panel/VBoxContainer/row2/Player" to="." method="_on_player_button_down"]

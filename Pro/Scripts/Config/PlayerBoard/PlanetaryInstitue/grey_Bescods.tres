@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://bhenq2d67gdl5"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_r4bav"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_s8wlg"]
+[ext_resource type="Resource" uid="uid://cq7qabjvo7ccb" path="res://Pro/Scripts/Config/Ability/ModifyAbility/23_home_power_enhance.tres" id="3_4a6eu"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_cdm45"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_s8wlg")
+unlock_ability = ExtResource("3_4a6eu")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_cdm45")
+id = 13
+description = "机器要塞"
+effect_config = Array[ExtResource("1_r4bav")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

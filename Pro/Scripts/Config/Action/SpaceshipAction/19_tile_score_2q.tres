@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://ckuw306lylck0"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_01ltf"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_hhypd"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_b7m5m"]
+
+[sub_resource type="Resource" id="Resource_al0tn"]
+script = ExtResource("2_hhypd")
+condition = 20
+way = 2
+resource_type = 4
+count_value = 1
+base_value = 2
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_b7m5m")
+id = 19
+action_type = 7
+name = "tile score 2q"
+action_area = 1
+cost = Dictionary[int, int]({
+3: 2
+})
+effect_config = Array[ExtResource("1_01ltf")]([SubResource("Resource_al0tn")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

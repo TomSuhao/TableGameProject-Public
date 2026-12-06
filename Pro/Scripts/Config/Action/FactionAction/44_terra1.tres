@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://fqccwcfehrsb"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_edrn4"]
+[ext_resource type="Script" uid="uid://f5bc5jmljqmd" path="res://Pro/Scripts/Config/Effect/action_enhance_config.gd" id="2_edrn4"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_akbrj"]
+[ext_resource type="Texture2D" uid="uid://cpf50eixrsvwo" path="res://Assets/Images/特殊/httpssteamusercontentaakamaihdnetugc23233625105970823832B94B5CCD75525D6E63440DFA42D700951E9DAFD.png" id="3_gjqks"]
+
+[sub_resource type="Resource" id="Resource_gjqks"]
+script = ExtResource("2_edrn4")
+action_enhance = Dictionary[int, int]({
+0: 1
+})
+metadata/_custom_type_script = "uid://f5bc5jmljqmd"
+
+[resource]
+script = ExtResource("3_akbrj")
+id = 44
+action_type = 37
+name = "terra1"
+action_area = 5
+effect_config = Array[ExtResource("1_edrn4")]([SubResource("Resource_gjqks")])
+icon = ExtResource("3_gjqks")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

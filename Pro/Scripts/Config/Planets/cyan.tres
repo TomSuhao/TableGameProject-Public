@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlanetConfig" format=3 uid="uid://cbqm0w8biw3of"]
+
+[ext_resource type="Texture2D" uid="uid://chkfk8f47b7v4" path="res://Assets/Images/星球/10.png" id="1_dexvu"]
+[ext_resource type="Script" uid="uid://g2mtpxdvg5te" path="res://Pro/Scripts/Config/Planets/planet_config.gd" id="2_hxm6m"]
+
+[resource]
+script = ExtResource("2_hxm6m")
+nanme = "青星"
+planet_type = 7
+icon = ExtResource("1_dexvu")
+map_size = Vector2(90, 90)
+color = Color(0, 1, 1, 1)
+metadata/_custom_type_script = "uid://g2mtpxdvg5te"

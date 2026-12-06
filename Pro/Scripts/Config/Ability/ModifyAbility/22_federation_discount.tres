@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://cycvlxsn8m3vo"]
+
+[ext_resource type="Script" uid="uid://cpbkv8mstnldl" path="res://Pro/Scripts/Config/Ability/ModifyAbility/federation_discount.gd" id="1_tixu4"]
+
+[resource]
+script = ExtResource("1_tixu4")
+discount_value = 1
+id = 22

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ResearchLevelConfig" format=3 uid="uid://cyrypdwim6v6d"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_ahgl1"]
+[ext_resource type="Script" uid="uid://d0bdu2tvl3brw" path="res://Pro/Scripts/Config/Effect/state_effect_config.gd" id="2_fedrf"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="3_ahgl1"]
+[ext_resource type="Script" uid="uid://dcmmu0mwnmltq" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/research_level_config.gd" id="4_vlyv1"]
+
+[sub_resource type="Resource" id="Resource_agl12"]
+script = ExtResource("2_fedrf")
+state_type = Dictionary[int, int]({
+0: 1
+})
+metadata/_custom_type_script = "uid://d0bdu2tvl3brw"
+
+[sub_resource type="Resource" id="Resource_fedrf"]
+script = ExtResource("3_ahgl1")
+special_award = 1
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("4_vlyv1")
+id = 5
+effect_config = Array[ExtResource("1_ahgl1")]([SubResource("Resource_agl12"), SubResource("Resource_fedrf")])
+metadata/_custom_type_script = "uid://dcmmu0mwnmltq"

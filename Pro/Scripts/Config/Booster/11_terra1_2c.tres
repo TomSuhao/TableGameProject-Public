@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BoosterConfig" format=3 uid="uid://ccqd6m446eeah"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_5eapi"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="2_1kdrj"]
+[ext_resource type="Resource" uid="uid://cbrklacfctsgp" path="res://Pro/Scripts/Config/Action/BoosterAction/30_terra1.tres" id="3_coffa"]
+[ext_resource type="Script" uid="uid://oiilkqrgsihf" path="res://Pro/Scripts/Config/Effect/action_gain_config.gd" id="4_ij4rp"]
+[ext_resource type="Texture2D" uid="uid://dgup26hqaece1" path="res://Assets/Images/助推板/7.png" id="5_1kdrj"]
+[ext_resource type="Script" uid="uid://5hrgwodampoa" path="res://Pro/Scripts/Config/Booster/booster_config.gd" id="5_c5r5v"]
+
+[sub_resource type="Resource" id="Resource_ky3fd"]
+script = ExtResource("2_1kdrj")
+income = Dictionary[int, int]({
+0: 2
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[sub_resource type="Resource" id="Resource_myyf7"]
+script = ExtResource("4_ij4rp")
+action_gain = ExtResource("3_coffa")
+metadata/_custom_type_script = "uid://oiilkqrgsihf"
+
+[resource]
+script = ExtResource("5_c5r5v")
+id = 11
+name = "terra1_2c"
+booster_type = 11
+effect_config = Array[ExtResource("1_5eapi")]([SubResource("Resource_ky3fd"), SubResource("Resource_myyf7")])
+icon = ExtResource("5_1kdrj")
+metadata/_custom_type_script = "uid://5hrgwodampoa"

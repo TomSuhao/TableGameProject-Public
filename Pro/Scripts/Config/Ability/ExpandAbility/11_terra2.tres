@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SetUpLevel" format=3 uid="uid://cati5d78hlkjj"]
+
+[ext_resource type="Resource" uid="uid://bepgopgq7nrya" path="res://Pro/Scripts/Config/Action/FactionAction/40_terra2.tres" id="1_t0qb8"]
+[ext_resource type="Script" uid="uid://dmwvusoewa1p6" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_action.gd" id="2_snag3"]
+
+[resource]
+script = ExtResource("2_snag3")
+action = ExtResource("1_t0qb8")
+id = 11
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

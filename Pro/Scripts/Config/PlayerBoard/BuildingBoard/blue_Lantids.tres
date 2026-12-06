@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://bkyh43pc50e48"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_thymo"]
+[ext_resource type="Texture2D" uid="uid://bqwi0lkk78bx7" path="res://Assets/Images/种族学院收入/16.png" id="2_4g52b"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_i666w"]
+[ext_resource type="Texture2D" uid="uid://dq6dx3hc2v2ao" path="res://Assets/Images/种族矿场收入/6.png" id="3_eetul"]
+[ext_resource type="Texture2D" uid="uid://d18ipjdx42yxj" path="res://Assets/Images/种族要塞收入/6.png" id="4_5fbb7"]
+[ext_resource type="Texture2D" uid="uid://cmgw6wo1m76jq" path="res://Assets/Images/种族实验室收入/16.png" id="5_qfy70"]
+[ext_resource type="Texture2D" uid="uid://cpdg5yhpwj8uk" path="res://Assets/Images/种族交易中心收入/6.png" id="7_pgoed"]
+
+[resource]
+script = ExtResource("2_i666w")
+id = 3
+description = "海豚建筑面板"
+base_resource = Dictionary[int, int]({
+0: 13,
+1: 4,
+2: 3,
+3: 1,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 4,
+1: 0
+})
+base_income = Dictionary[int, int]({
+1: 1,
+2: 1,
+6: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_thymo")
+planetary_institue_income = Dictionary[int, int]({
+5: 4
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+0: 2
+})
+miner_income_icon = ExtResource("3_eetul")
+trading_center_income_icon = ExtResource("7_pgoed")
+research_lab_income_icon = ExtResource("5_qfy70")
+academies_income_icon = ExtResource("2_4g52b")
+planetary_institue_income_icon = ExtResource("4_5fbb7")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

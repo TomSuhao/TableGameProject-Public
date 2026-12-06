@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://chnq5sg05mgmq"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_0doq3"]
+[ext_resource type="Script" uid="uid://c1dj6pmu8lvkc" path="res://Pro/Scripts/Config/Effect/special_action_config.gd" id="2_alkwk"]
+[ext_resource type="Texture2D" uid="uid://btv60s53cr20j" path="res://Assets/Images/个人行动/13.png" id="3_alkwk"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_obryu"]
+
+[sub_resource type="Resource" id="Resource_g4vso"]
+script = ExtResource("2_alkwk")
+special_action_type = 3
+metadata/_custom_type_script = "uid://c1dj6pmu8lvkc"
+
+[resource]
+script = ExtResource("3_obryu")
+id = 63
+action_type = 33
+name = "advance lowest level"
+action_area = 5
+effect_config = Array[ExtResource("1_0doq3")]([SubResource("Resource_g4vso")])
+icon = ExtResource("3_alkwk")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

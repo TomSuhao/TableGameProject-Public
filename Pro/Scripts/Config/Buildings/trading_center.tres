@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BuildingConfig" format=3 uid="uid://bdd6evna13qr0"]
+
+[ext_resource type="Texture2D" uid="uid://b2i0cdb6fkla0" path="res://Assets/Images/建筑/3.png" id="1_30ntm"]
+[ext_resource type="Script" uid="uid://gjawgru3eqr7" path="res://Pro/Scripts/Config/Buildings/building_config.gd" id="2_4yjrx"]
+
+[resource]
+script = ExtResource("2_4yjrx")
+building_type = 1
+name = "交易中心"
+power = 2
+amount = 4
+cost = Dictionary[int, int]({
+0: 6,
+1: 2
+})
+icon = ExtResource("1_30ntm")
+map_size = Vector2(70, 70)
+metadata/_custom_type_script = "uid://gjawgru3eqr7"

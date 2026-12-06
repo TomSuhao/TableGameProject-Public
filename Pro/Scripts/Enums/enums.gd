@@ -1,0 +1,349 @@
+class_name Enums
+
+#===========地图瓦片枚举=============
+enum TileType{
+	SPACE,
+	PLANET,
+	SPACESHIP
+}
+enum PlanetType{
+	BLUE,
+	RED,
+	ORANGE,
+	YELLOW,
+	BROWN,
+	GREY,
+	WHITE,
+	CYAN,
+	PINK,
+	PURPLE,
+	GREEN,
+	BLACK,
+}
+enum BuildingType{
+	MINER,
+	TRADING_CENTER,
+	RESEARCH_LAB,
+	PLANETARY_INSTITUE,
+	ACADEMIES_LEFT,
+	GAIAFORMER,
+	LOSTMINER,
+	ACADEMIES_RIGHT,
+}
+enum SpaceshipType{
+	GAIA_FEDERATION,
+	ERIDANI_EMPIRE,
+	VOKRON_DIRECTORATE,
+	NAUTILAKS
+}
+#==========资源枚举=============
+enum ResourceType{
+	CREDITS,
+	ORE,
+	KNOWLEDGE,
+	QIC,
+	POWER,
+	VP,
+}
+enum PowerArea{
+	POWER1,
+	POWER2,
+	POWER3,
+	POWER_GAIA,
+}
+
+enum IncomeType{
+	GAIN_CREDITS,
+	GAIN_ORE,
+	GAIN_KNOWLEDGE,
+	GAIN_QIC,
+	GAIN_VP,
+	CHARGE_POWER,
+	GAIN_POWER1,
+	GAIN_POWER3,
+	GAIN_POWER_GAIA,
+	}
+enum SpecialCostType{
+	DESTORY_GAIA,
+	GAIA_POWER,
+	GAIA_POWER2,
+	GAIA_POWER3,
+	DISCARD_POWER,
+	DISCARD_POWER2,
+	DISCARD_POWER_GAIA,
+	GAIA_GAIA,
+}
+enum SpecialGainType{
+	GAIN_TECH_TILE,
+	GAIN_FEDERATION,
+	SCORE_FEDERATION,
+	GAIAFORMER,
+}
+#===========行动枚举=============
+enum ActionArea{
+	PUBLIC,
+	SPACESHIP,
+	TECH_TILE,
+	BOOSTER,
+	BUILDING,
+	FACTION
+}
+enum ActionType{
+	#----公共行动----
+	K3_7PW,
+	TERRA2_5PW,
+	O2_4PW,
+	C7_4PW,
+	K2_4PW,
+	TERRA1_3PW,
+	P2_3PW,
+	#----舰队行动----
+	TILE_SCORE_2Q,
+	FAST_GAIA_2PW,
+	TERRA1_3C,
+	TYPE_SCORE_2Q,
+	ADVANCE_3PW2K,
+	PINK_MINER_6C,
+	GAIN_TECH_TILE_3Q,
+	TRADING_CENTER_3PW1O,
+	C2Q_2K,
+	SCORE_FEDERATION_3Q,
+	RESEARCH_LAB_3PW2O,
+	RANGE3_1K,
+	#--科技板行动--
+	PW4,
+	O3,
+	K3,
+	C5Q,
+	#--助推器行动---
+	TERRA1,
+	FAST_GAIA,
+	RANGE3,
+	#---种族能力行动----
+	TERRA2,
+	RANGE2,
+	#--建筑行动----
+	Q,
+	C4,
+	#--种族特殊行动---
+	PLACE_STATION,#蜂人能力
+	SWAP_PLANETARY_INSTITUE,#大使能力
+	DOWNGRADE,#章鱼能力
+	ADVANCE_LOWEST_LEVEL,#机器人能力
+	PLACE_POWER_RING,#主角能力
+	#---智械建筑行动----
+	TINKER_Q,
+	TINKER_4PW,
+	TINKER_TERRA1,
+	TINKER_2Q,
+	TINKER_3K,
+	TINKER_TERRA3,
+	#--种族特殊行动--
+	PINK_GAIA
+}
+
+#===========科技枚举=============
+enum ResearchType{
+	TERRAFORMING,
+	NAVIGATION,
+	ARTIFICIAL_INTELLIGENCE,
+	GAIA_PROJECT,
+	ECONOMY,
+	SCIENCE
+}
+
+enum TechTileArea{
+	PUBLIC_STANDARD_TECH,
+	SPACESHIP_STANDARD_TECH,
+	ADVANCED_TECH,
+}
+
+enum TechTileType{
+	C4,
+	KC,
+	OPW,
+	OQ,
+	TYPE_K,
+	BIG_BUILDING,
+	PW4,
+	MG3,
+	VP7,
+	OK3,
+	NAVI1,
+	TERRA2_M,
+	O3,
+	K3,
+	C5Q,
+	TYPE1,
+	RL3,
+	PINK2,
+	FEDE3,
+	DEEPSPACE2,
+	ADVANCE2,
+	QIC_ATION4,
+	TC3,
+	TERRA2,
+	M3,
+	GREEN2,
+	FEDE5,
+	BIG_BUILDING6,
+	M2,
+	SECTOR2,
+	DEEPSPACE4,
+	SECTOR1O,
+	TC4,
+}
+
+enum AdditionTechBoardType{
+	ENTER_SPACESHIP,
+	SCORING
+}
+#==========种族能力=========
+enum TerraformingType{
+	HOME,
+	SAME,
+	PLAYER,
+}
+##特殊行动能力
+enum SpecialActionType{
+	PLACE_STATION,#蜂人能力
+	SWAP_PLANETARY_INSTITUE,#大使能力
+	DOWNGRADE,#章鱼能力
+	ADVANCE_LOWEST_LEVEL,#机器人能力
+	PLACE_POWER_RING,#主角能力
+	PINK_GAIA,#人类特殊能力
+}
+enum FactionType{
+	NEVLAS,##超星
+	ITARS,##伊塔
+	TERRANS,##人类
+	LANTIDS,##海豚
+	HADSCH_HALLAS,##火鸡
+	IVITS,##蜂人
+	GEODENS,##精矿
+	BAL_TAKS,##火人
+	XENOS,##异空
+	GLEENS,##格伦
+	AMBAS,##大使
+	TAKLONS,##利爪
+	FIRAKS,##章鱼
+	BESCODS,##机器人
+	DARKANIANS,##女王
+	TINKEROIDS,##智械
+	MOWEYDS,##主角
+	SPACE_GIANTS,##巨人
+	NONE,##无角色状态
+}
+#=============助推板枚举===========
+enum BoosterType{
+	BIG_BUILDING4_4PW,
+	RESEARCH_LAB3_K,
+	TRADING_CENTER2_O,
+	MINER1_O,
+	GAIA3_O,
+	DEEPSPACE2_3C,
+	GREEN1_4C,
+	TYPE1_O,
+	C2_Q,
+	P2_O,
+	O_K,
+	TERRA1_2C,
+	FAST_GAIA_2PW,
+	RANGE3_2PW
+}
+#============圣物枚举=============
+enum ArtifactType{
+	C5O2,
+	C3O3,
+	K3Q,
+	SCORE_FEDERATION,
+	OK,
+	P2,
+	DEEPSPACE3,
+	TYPE1,
+	GAIA_LEVEL3,
+	SCI_LEVEL3,
+	LEVEL_ABOVE3,
+	MINER_ON_PINK,
+	MINER_ON_CYAN,
+}
+#==============城邦片枚举=============
+enum FederationArea{
+	PUBILC,
+	SPACESHIP,
+	FACTION,
+}
+enum FederationType{
+	VP12_FALSE,
+	VP8_2P1,
+	VP8_Q,
+	VP7_2O,
+	VP7_6C,
+	VP6_2K,
+	GAIN_TECH_TILE,
+	VP4_2O1Q,
+	VP4_4K,
+	VP7_2P3,
+	VP8_8C,
+	VP12_TRUE,
+	TERRA3_M,
+	VP4_ANYRANGE_M,
+	C2OK,
+}
+#============计分枚举====================
+enum ScoringType{
+	BEGIN_SCORE,
+	FINAL_SCORE,
+	ROUND_SCORE,
+	RESEARCH_LEVEL,
+	REMAINING_RESOURCE,
+	ROUND_BOOSTER,
+	FEDERATION,
+	ARTIFACT,
+	STANDARD_TECH,
+	ADVANCED_TECH,
+	QIC_ACTION,
+	TECH_LEVEL_GAIN,
+	FACTION_ABILITY,
+	CYAN_COLONIZED,
+	PASSIVE_POWER_CHARGE,
+	ENTER_SPACESHIP,
+}
+enum RoundScoringType{
+	MINER_2,
+	MINER_GREEN_3,
+	MINER_GREEN_4,
+	TRADING_CENTER_3,
+	TRADING_CENTER_4,
+	RESEARCH_LAB_4,
+	BIG_BUILDING_5,
+	BIG_BUILDING2_5,
+	FEDERATION_5,
+	ADVANCE_2,
+	TERRA_2,
+	NEW_TYPE_3,
+	NEW_SECTOR_DEEPSPACE_3
+}
+enum FinalScoringType{
+	SECTOR,
+	PINK,
+	GREEN,
+	DEEPSPACE,
+	TYPE,
+	SATELLITE,
+	BUILDING,
+	BUILDING_IN_FEDERATION,
+	BIG_BUILDING_DISTANCE
+}
+#------子行动来源枚举---------
+enum PendingSourceType{
+	NONE,
+	ACTION,
+	RESEARCH_LEVEL,
+	TECH_TILE,
+	FEDERATION,
+	BUILDING,
+	ARTIFACT,
+	PASS,
+	FACTION,
+}

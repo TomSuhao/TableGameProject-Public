@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://cxifimbtnf8dj"]
+
+[ext_resource type="Script" uid="uid://d0t8ranxlwd5w" path="res://Pro/Scripts/Config/Ability/OverrideAbility/federation_connected.gd" id="1_8j5ik"]
+
+[resource]
+script = ExtResource("1_8j5ik")
+id = 34
+metadata/_custom_type_script = "uid://dq264hkijfmsd"

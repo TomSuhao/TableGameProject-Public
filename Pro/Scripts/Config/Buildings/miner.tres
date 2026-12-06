@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildingConfig" format=3 uid="uid://c0kt2aqv8rt0d"]
+
+[ext_resource type="Texture2D" uid="uid://c68k5i1yv4ipe" path="res://Assets/Images/建筑/4.png" id="1_7ohuc"]
+[ext_resource type="Script" uid="uid://gjawgru3eqr7" path="res://Pro/Scripts/Config/Buildings/building_config.gd" id="2_y83xg"]
+
+[resource]
+script = ExtResource("2_y83xg")
+name = "矿场"
+power = 1
+amount = 8
+cost = Dictionary[int, int]({
+0: 2,
+1: 1
+})
+icon = ExtResource("1_7ohuc")
+map_size = Vector2(50, 50)
+metadata/_custom_type_script = "uid://gjawgru3eqr7"

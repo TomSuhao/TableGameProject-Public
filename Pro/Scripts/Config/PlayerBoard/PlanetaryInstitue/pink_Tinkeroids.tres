@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://bw3qrb6he1u30"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_rr7t6"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_67siq"]
+[ext_resource type="Resource" uid="uid://bwu8hqpudo71o" path="res://Pro/Scripts/Config/Ability/TriggerAbility/49_begin_choose_action.tres" id="3_37a3a"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_fkotv"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_67siq")
+unlock_ability = ExtResource("3_37a3a")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_fkotv")
+id = 15
+description = "智械要塞"
+effect_config = Array[ExtResource("1_rr7t6")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

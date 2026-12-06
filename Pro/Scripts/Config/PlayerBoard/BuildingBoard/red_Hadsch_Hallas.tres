@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://bvu0vspt5f2nq"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_s6d2r"]
+[ext_resource type="Texture2D" uid="uid://y3qmpnvragym" path="res://Assets/Images/种族学院收入/4.png" id="2_ckf0y"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_fnt3n"]
+[ext_resource type="Texture2D" uid="uid://b3wxf8offyfjf" path="res://Assets/Images/种族矿场收入/4.png" id="3_m8tso"]
+[ext_resource type="Texture2D" uid="uid://bb2jahcypkqwj" path="res://Assets/Images/种族要塞收入/4.png" id="4_4rvb1"]
+[ext_resource type="Texture2D" uid="uid://qbg6pdkfvncj" path="res://Assets/Images/种族实验室收入/4.png" id="5_c5cdg"]
+[ext_resource type="Texture2D" uid="uid://bisdr4k6dux1p" path="res://Assets/Images/种族交易中心收入/4.png" id="7_03asv"]
+
+[resource]
+script = ExtResource("2_fnt3n")
+id = 4
+description = "火鸡建筑面板"
+base_resource = Dictionary[int, int]({
+0: 15,
+1: 4,
+2: 3,
+3: 1,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 2,
+1: 4
+})
+base_income = Dictionary[int, int]({
+0: 3,
+1: 1,
+2: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_s6d2r")
+planetary_institue_income = Dictionary[int, int]({
+5: 4,
+6: 1
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+0: 2
+})
+miner_income_icon = ExtResource("3_m8tso")
+trading_center_income_icon = ExtResource("7_03asv")
+research_lab_income_icon = ExtResource("5_c5cdg")
+academies_income_icon = ExtResource("2_ckf0y")
+planetary_institue_income_icon = ExtResource("4_4rvb1")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

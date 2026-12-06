@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://b3tivh8kmi44h"]
+
+[ext_resource type="Script" uid="uid://chej81hrtyr3u" path="res://Pro/Scripts/Config/Ability/OverrideAbility/federation_cost.gd" id="1_e3hkj"]
+
+[resource]
+script = ExtResource("1_e3hkj")
+cost = 3
+id = 36

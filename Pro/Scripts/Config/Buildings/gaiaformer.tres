@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BuildingConfig" format=3 uid="uid://48wapmwld0v8"]
+
+[ext_resource type="Texture2D" uid="uid://8ad6l0l48c2m" path="res://Assets/Images/建筑/5.png" id="1_0w4p6"]
+[ext_resource type="Script" uid="uid://gjawgru3eqr7" path="res://Pro/Scripts/Config/Buildings/building_config.gd" id="2_b14bw"]
+
+[resource]
+script = ExtResource("2_b14bw")
+building_type = 5
+name = "盖亚机"
+amount = 3
+icon = ExtResource("1_0w4p6")
+map_size = Vector2(50, 50)
+metadata/_custom_type_script = "uid://gjawgru3eqr7"

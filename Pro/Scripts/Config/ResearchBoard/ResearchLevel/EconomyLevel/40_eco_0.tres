@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ResearchLevelConfig" load_steps=3 format=3 uid="uid://c2rkvn8uoen6u"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_xhoso"]
+[ext_resource type="Script" uid="uid://dcmmu0mwnmltq" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/research_level_config.gd" id="2_xjpkw"]
+
+[resource]
+script = ExtResource("2_xjpkw")
+id = 40
+research_type = 4
+metadata/_custom_type_script = "uid://dcmmu0mwnmltq"

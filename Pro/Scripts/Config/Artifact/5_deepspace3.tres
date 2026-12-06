@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://fp215uttgh3g"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_wy1o0"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_s4j5h"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_7in0g"]
+[ext_resource type="Texture2D" uid="uid://cwoxys5vranan" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc25080154996604702963146E70E007A71DEAFE19BC41D30B3FB417B44FF.png" id="3_s4j5h"]
+
+[sub_resource type="Resource" id="Resource_aop4t"]
+script = ExtResource("2_s4j5h")
+condition = 13
+way = 2
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_7in0g")
+id = 5
+artifact_type = 6
+name = "deepspace 3"
+effect_config = Array[ExtResource("1_wy1o0")]([SubResource("Resource_aop4t")])
+icon = ExtResource("3_s4j5h")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

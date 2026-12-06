@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://frys0jx11840"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_kyou3"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="2_kyou3"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_v6i0b"]
+
+[sub_resource type="Resource" id="Resource_hykwj"]
+script = ExtResource("2_kyou3")
+special_award = 1
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("3_v6i0b")
+id = 9
+description = "格伦要塞"
+effect_config = Array[ExtResource("1_kyou3")]([SubResource("Resource_hykwj")])
+federation_type = 14
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

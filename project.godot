@@ -1,0 +1,62 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Gaia Project Pro"
+run/main_scene="uid://b66l6ola1eqwu"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[autoload]
+
+ConfigLoader="*res://Pro/Scripts/AutoLoad/config_loader.gd"
+Events="*res://Pro/Scripts/AutoLoad/events.gd"
+MultiplayerManager="*res://Pro/Scripts/NetWorkManager/multiplayer_manager.gd"
+SessionData="*uid://dah552ms5rmhx"
+SaveManager="*uid://byepo21ddjfes"
+SceneManager="*uid://cjwn4i5bjie45"
+SteamManager="*uid://cjpc553nsyxvs"
+TelemetryManager="*uid://djulixrn18mag"
+ServerManager="*uid://deaixlmiucsiy"
+ChatManager="*res://Pro/Scripts/Chat/chat_manager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/minimize_html_build/plugin.cfg")
+
+[gui]
+
+theme/custom_font="uid://dxnvqu0fvgmqr"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=2
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+
+[steam]
+
+initialization/app_id=0
+initialization/initialize_on_startup=false
+initialization/embed_callbacks=false
+multiplayer_peer/max_channels=4

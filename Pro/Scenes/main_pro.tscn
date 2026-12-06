@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://ccua2o42knglu"]
+
+[ext_resource type="Script" uid="uid://tvxlhco6j7pm" path="res://Pro/Scripts/main_pro.gd" id="1_1e1tt"]
+[ext_resource type="PackedScene" uid="uid://x02oi8qrbjld" path="res://Pro/Scenes/GameController/game_controller.tscn" id="2_thak0"]
+[ext_resource type="PackedScene" uid="uid://d1thwiabch2o0" path="res://Pro/Scenes/UIManager/ui_manager.tscn" id="3_inncj"]
+[ext_resource type="PackedScene" uid="uid://dgw8f4ayjkbmx" path="res://Pro/Scenes/map_ui.tscn" id="4_k1gqs"]
+[ext_resource type="Script" uid="uid://clevsxferg2kq" path="res://Pro/Scripts/UIManager/map_camera.gd" id="5_thak0"]
+[ext_resource type="PackedScene" uid="uid://b30rdre3iwkwn" path="res://Pro/Scenes/UIManager/Mobile/mobile_ui_manager.tscn" id="6_thak0"]
+[ext_resource type="PackedScene" uid="uid://dji01yqqh5uhf" path="res://Pro/Scenes/UIManager/Pad/pad_ui_manager.tscn" id="6_uycjx"]
+[ext_resource type="PackedScene" uid="uid://drfwlg2uixh7o" path="res://Pro/Scenes/UIManager/Mobile/mobile_portrait_ui_manager.tscn" id="8_0crwb"]
+[ext_resource type="PackedScene" path="res://Pro/Scenes/Chat/chat_panel.tscn" id="9_chat"]
+
+[node name="Main" type="Node" unique_id=1507481816]
+script = ExtResource("1_1e1tt")
+
+[node name="MapUI" parent="." unique_id=1074779456 instance=ExtResource("4_k1gqs")]
+
+[node name="GameController" parent="." unique_id=711734609 instance=ExtResource("2_thak0")]
+
+[node name="UIManager" parent="." unique_id=2082939179 node_paths=PackedStringArray("map_ui") instance=ExtResource("3_inncj")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="UIManager2" parent="." unique_id=1327698549 node_paths=PackedStringArray("map_ui") instance=ExtResource("6_thak0")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="UIManager3" parent="." unique_id=1682621045 node_paths=PackedStringArray("map_ui") instance=ExtResource("6_uycjx")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="Camera2D2" type="Camera2D" parent="." unique_id=793208004]
+position = Vector2(960.0001, 540)
+script = ExtResource("5_thak0")
+
+[node name="UIManager4" parent="." unique_id=211069364 node_paths=PackedStringArray("map_ui") instance=ExtResource("8_0crwb")]
+visible = false
+map_ui = NodePath("../MapUI")
+
+[node name="ChatPanel" parent="." instance=ExtResource("9_chat")]
+expected_channel = 1
+
+[connection signal="map_clicked" from="MapUI" to="UIManager" method="_on_map_ui_map_clicked"]
+[connection signal="map_clicked" from="MapUI" to="UIManager2" method="_on_map_ui_map_clicked"]
+[connection signal="map_clicked" from="MapUI" to="UIManager3" method="_on_map_ui_map_clicked"]
+[connection signal="map_clicked" from="MapUI" to="UIManager4" method="_on_map_ui_map_clicked"]
+[connection signal="local_agent_created" from="GameController" to="." method="_on_game_controller_local_agent_created"]

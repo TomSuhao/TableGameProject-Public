@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DeepspaceConfig" load_steps=2 format=3 uid="uid://df88haquw8pml"]
+
+[ext_resource type="Script" uid="uid://cr2hpjw2bn75t" path="res://Pro/Scripts/Config/MapBoard/Deepspaces/deepspace_config.gd" id="1_63n8f"]
+
+[resource]
+script = ExtResource("1_63n8f")
+planets_1 = Dictionary[Vector2i, int]({
+Vector2i(1, -2): 9
+})
+planets_2 = Dictionary[Vector2i, int]({
+Vector2i(1, 1): 8
+})
+number = 6
+metadata/_custom_type_script = "uid://cr2hpjw2bn75t"

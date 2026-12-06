@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="SpaceshipBoardConfig" format=3 uid="uid://6yqpfylh5fjq"]
+
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="1_bkpjk"]
+[ext_resource type="Script" uid="uid://cjfk7o3p2ajd8" path="res://Pro/Scripts/Config/Spaceship/spaceship_board_config.gd" id="2_ehvos"]
+[ext_resource type="Resource" uid="uid://0jamvtklxusb" path="res://Pro/Scripts/Config/Action/SpaceshipAction/21_type_score_2q.tres" id="2_yxmxr"]
+[ext_resource type="Resource" uid="uid://bi2jmoo3d0chl" path="res://Pro/Scripts/Config/Action/SpaceshipAction/11_advance_2k3pw.tres" id="3_yxuqa"]
+[ext_resource type="Resource" uid="uid://bcv1png0km6e1" path="res://Pro/Scripts/Config/Action/SpaceshipAction/14_pinkm_6c.tres" id="4_fsj0m"]
+[ext_resource type="Resource" uid="uid://ckuw306lylck0" path="res://Pro/Scripts/Config/Action/SpaceshipAction/19_tile_score_2q.tres" id="5_3hlcu"]
+[ext_resource type="Resource" uid="uid://dwobj22ut257x" path="res://Pro/Scripts/Config/Action/SpaceshipAction/12-fast_gaia_2pw.tres" id="6_cga8y"]
+[ext_resource type="Resource" uid="uid://c3h7kleuru53j" path="res://Pro/Scripts/Config/Action/SpaceshipAction/18_terra1_3c.tres" id="7_8gc7v"]
+[ext_resource type="Resource" uid="uid://c1s6lrxru2ql8" path="res://Pro/Scripts/Config/Action/SpaceshipAction/17_score_federation_3q.tres" id="8_1ejs6"]
+[ext_resource type="Resource" uid="uid://bunsf4xnkry4s" path="res://Pro/Scripts/Config/Action/SpaceshipAction/16_research_lab_2o3pw.tres" id="9_knmhf"]
+[ext_resource type="Resource" uid="uid://cnecxn6qukjgk" path="res://Pro/Scripts/Config/Action/SpaceshipAction/15_rang3_1k.tres" id="10_34e10"]
+[ext_resource type="Resource" uid="uid://crmmdf6me0ym2" path="res://Pro/Scripts/Config/Action/SpaceshipAction/13_gain_tech_tile_3q.tres" id="12_1fg0e"]
+[ext_resource type="Resource" uid="uid://c7s2igd8dcuov" path="res://Pro/Scripts/Config/Action/SpaceshipAction/20_trading_center_1o3pw.tres" id="13_n5etb"]
+[ext_resource type="Resource" uid="uid://bft63nt5elwd2" path="res://Pro/Scripts/Config/Action/SpaceshipAction/10_2c1q_2k.tres" id="14_l86iw"]
+
+[resource]
+script = ExtResource("2_ehvos")
+description = "标准舰队面板"
+spaceship_name = Array[String](["永恒盖亚号", "拓邦一号", "VK理事会", "鹦鹉螺号"])
+reach_award = Array[Dictionary]([{
+5: 0
+}, {
+5: 2
+}, {
+5: 2
+}, {
+5: 3
+}])
+gaia_federation_action = Array[ExtResource("1_bkpjk")]([ExtResource("5_3hlcu"), ExtResource("6_cga8y"), ExtResource("7_8gc7v")])
+eridani_empire_action = Array[ExtResource("1_bkpjk")]([ExtResource("2_yxmxr"), ExtResource("3_yxuqa"), ExtResource("4_fsj0m")])
+vokron_directorate_action = Array[ExtResource("1_bkpjk")]([ExtResource("12_1fg0e"), ExtResource("13_n5etb"), ExtResource("14_l86iw")])
+nautilaks_action = Array[ExtResource("1_bkpjk")]([ExtResource("8_1ejs6"), ExtResource("9_knmhf"), ExtResource("10_34e10")])
+artifacts_slot = 4
+metadata/_custom_type_script = "uid://cjfk7o3p2ajd8"

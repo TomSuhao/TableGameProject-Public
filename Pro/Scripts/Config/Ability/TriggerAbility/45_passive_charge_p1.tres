@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3 uid="uid://bsdn1o1nkqiha"]
+
+[ext_resource type="Script" uid="uid://454ukaxhcugt" path="res://Pro/Scripts/Config/Ability/TriggerAbility/passive_charge_p1.gd" id="1_4fwag"]
+
+[resource]
+script = ExtResource("1_4fwag")
+gain = Dictionary[int, int]({
+6: 1
+})
+id = 45
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

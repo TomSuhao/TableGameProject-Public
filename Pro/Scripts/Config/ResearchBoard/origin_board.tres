@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="ResearchBoardConfig" format=3 uid="uid://dh60qehak4eni"]
+
+[ext_resource type="Script" uid="uid://dcmmu0mwnmltq" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/research_level_config.gd" id="1_hnmix"]
+[ext_resource type="Resource" uid="uid://c2rkvn8uoen6u" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/40_eco_0.tres" id="2_biit6"]
+[ext_resource type="Script" uid="uid://cdnpd3o6g0osa" path="res://Pro/Scripts/Config/ResearchBoard/research_board_config.gd" id="2_hnmix"]
+[ext_resource type="Resource" uid="uid://cslshet6061kb" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/41_eco_1.tres" id="3_icldr"]
+[ext_resource type="Resource" uid="uid://61fjxcenbav4" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/42_eco_2.tres" id="4_7lnbq"]
+[ext_resource type="Resource" uid="uid://cnwbrlnb04jun" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/43_eco_3.tres" id="5_gnmp4"]
+[ext_resource type="Resource" uid="uid://dfu1v6s3pxrij" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/44_eco_4.tres" id="6_2v8qt"]
+[ext_resource type="Resource" uid="uid://cne8ghlpvf372" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/EconomyLevel/45_eco_5.tres" id="7_1wc7p"]
+[ext_resource type="Resource" uid="uid://dfi68306e2k3w" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/30_gaia_0.tres" id="8_unbbq"]
+[ext_resource type="Resource" uid="uid://b1m2y6dk5y1e0" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/31_gaia_1.tres" id="9_qgx3g"]
+[ext_resource type="Resource" uid="uid://b6b5fgpnmcpxh" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/32_gaia_2.tres" id="10_7qihl"]
+[ext_resource type="Resource" uid="uid://b1hkdahjd5yku" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/33_gaia_3.tres" id="11_xdhqt"]
+[ext_resource type="Resource" uid="uid://dac3gug2j5yxi" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/34_gaia_4.tres" id="12_m4o6r"]
+[ext_resource type="Resource" uid="uid://6o8751dwum7" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/GaiaLevel/35_gaia_5.tres" id="13_cuafa"]
+[ext_resource type="Resource" uid="uid://d4nbno7wqckpq" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/10_navi_0.tres" id="14_t86ic"]
+[ext_resource type="Resource" uid="uid://bgu3up65ut8t" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/11_navi_1.tres" id="15_hm12b"]
+[ext_resource type="Resource" uid="uid://bvxg75fnhmlr6" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/12_navi_2.tres" id="16_flcib"]
+[ext_resource type="Resource" uid="uid://4nno8svnmys" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/13_navi_3.tres" id="17_421x7"]
+[ext_resource type="Resource" uid="uid://bmwfy0c7ktjf3" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/14_navi_4.tres" id="18_6pyfj"]
+[ext_resource type="Resource" uid="uid://bjlvl8p67f7kg" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/NavigationLevel/15_navi_5.tres" id="19_qkj7q"]
+[ext_resource type="Resource" uid="uid://bmxqb24vr2cvv" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/20_QIC_0.tres" id="20_1dhab"]
+[ext_resource type="Resource" uid="uid://g6xxr5h0axof" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/21_QIC_1.tres" id="21_cn3dx"]
+[ext_resource type="Resource" uid="uid://6qpwvftv2a0j" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/22_QIC_2.tres" id="22_1cv2r"]
+[ext_resource type="Resource" uid="uid://bf24gtcfyjrhh" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/23_QIC_3.tres" id="23_u3271"]
+[ext_resource type="Resource" uid="uid://cwqm502gp4bnu" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/24_QIC_4.tres" id="24_mjhcq"]
+[ext_resource type="Resource" uid="uid://d0he5x3hr773u" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/QICLevel/25_QIC_5.tres" id="25_f3qrr"]
+[ext_resource type="Resource" uid="uid://bksocoyu5cnx3" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/50_sci_0.tres" id="26_ds6s6"]
+[ext_resource type="Resource" uid="uid://b8fxjfwm0fi06" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/51_sci_1.tres" id="27_c42hk"]
+[ext_resource type="Resource" uid="uid://c06ebcls6sdpk" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/52_sci_2.tres" id="28_r4ai8"]
+[ext_resource type="Resource" uid="uid://my03a5j0cp2o" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/53_sci_3.tres" id="29_knibe"]
+[ext_resource type="Resource" uid="uid://cfboekp11f800" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/54_sci_4.tres" id="30_4qotd"]
+[ext_resource type="Resource" uid="uid://blapjkhdfu6b6" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/ScienceLevel/55_sci_5.tres" id="31_41d7m"]
+[ext_resource type="Resource" uid="uid://eo7pcphdimk4" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/0_terra_0.tres" id="33_6rv38"]
+[ext_resource type="Resource" uid="uid://crqktev6gj2ki" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/1_terra_1.tres" id="34_sqwpv"]
+[ext_resource type="Resource" uid="uid://c1tbdwly0p5bo" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/2_terra_2.tres" id="35_u77nc"]
+[ext_resource type="Resource" uid="uid://b5hoshf3g1ycr" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/3_terra_3.tres" id="36_c3286"]
+[ext_resource type="Resource" uid="uid://d4bhnay10yos8" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/4_terra_4.tres" id="37_rqb6y"]
+[ext_resource type="Resource" uid="uid://cyrypdwim6v6d" path="res://Pro/Scripts/Config/ResearchBoard/ResearchLevel/TerraformingLevel/5_terra_5.tres" id="38_e88xa"]
+
+[resource]
+script = ExtResource("2_hnmix")
+description = "基础面板"
+research_name = Array[String](["改造", "航行", "Q", "盖亚", "经济", "知识"])
+reach_level_3_award = Dictionary[int, int]({
+5: 3
+})
+terreforming_level = Array[ExtResource("1_hnmix")]([ExtResource("33_6rv38"), ExtResource("34_sqwpv"), ExtResource("35_u77nc"), ExtResource("36_c3286"), ExtResource("37_rqb6y"), ExtResource("38_e88xa")])
+navigation_level = Array[ExtResource("1_hnmix")]([ExtResource("14_t86ic"), ExtResource("15_hm12b"), ExtResource("16_flcib"), ExtResource("17_421x7"), ExtResource("18_6pyfj"), ExtResource("19_qkj7q")])
+qic_level = Array[ExtResource("1_hnmix")]([ExtResource("20_1dhab"), ExtResource("21_cn3dx"), ExtResource("22_1cv2r"), ExtResource("23_u3271"), ExtResource("24_mjhcq"), ExtResource("25_f3qrr")])
+gaiaProject_level = Array[ExtResource("1_hnmix")]([ExtResource("8_unbbq"), ExtResource("9_qgx3g"), ExtResource("10_7qihl"), ExtResource("11_xdhqt"), ExtResource("12_m4o6r"), ExtResource("13_cuafa")])
+economy_level = Array[ExtResource("1_hnmix")]([ExtResource("2_biit6"), ExtResource("3_icldr"), ExtResource("4_7lnbq"), ExtResource("5_gnmp4"), ExtResource("6_2v8qt"), ExtResource("7_1wc7p")])
+science_level = Array[ExtResource("1_hnmix")]([ExtResource("26_ds6s6"), ExtResource("27_c42hk"), ExtResource("28_r4ai8"), ExtResource("29_knibe"), ExtResource("30_4qotd"), ExtResource("31_41d7m")])
+metadata/_custom_type_script = "uid://cdnpd3o6g0osa"

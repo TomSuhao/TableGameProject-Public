@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PlanetConfig" format=3 uid="uid://cco2mgsbjgpwr"]
+
+[ext_resource type="Texture2D" uid="uid://bj6n5cxspq88n" path="res://Assets/Images/星球/9.png" id="1_71f4l"]
+[ext_resource type="Script" uid="uid://g2mtpxdvg5te" path="res://Pro/Scripts/Config/Planets/planet_config.gd" id="2_sjnjb"]
+
+[resource]
+script = ExtResource("2_sjnjb")
+nanme = "黑星"
+planet_type = 11
+icon = ExtResource("1_71f4l")
+map_size = Vector2(65, 65)
+metadata/_custom_type_script = "uid://g2mtpxdvg5te"

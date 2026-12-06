@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="RoundScoringConfig" format=3 uid="uid://8n2ilqc2gp16"]
+
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="1_j8i31"]
+[ext_resource type="Script" uid="uid://jrlplm5ysvuv" path="res://Pro/Scripts/Config/Round/RoundScoring/round_scoring_config.gd" id="2_jr4up"]
+[ext_resource type="Texture2D" uid="uid://b0xrfic4eecss" path="res://Assets/Images/回合计分/httpssteamusercontentaakamaihdnetugc2323362510597060405F2A4D028BE05D2C975E36C859780A422AF8DB0D5.png" id="2_qu34k"]
+[ext_resource type="Texture2D" uid="uid://8c2yvgw0nxls" path="res://Assets/Images/回合计分/0.png" id="3_wsm4m"]
+
+[sub_resource type="Resource" id="Resource_fxer4"]
+script = ExtResource("1_j8i31")
+condition = 10
+way = 1
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("2_jr4up")
+id = 11
+round_type = 11
+effect_config = SubResource("Resource_fxer4")
+icon = ExtResource("2_qu34k")
+icon_back = ExtResource("3_wsm4m")
+metadata/_custom_type_script = "uid://jrlplm5ysvuv"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://bg407tx0qhee6"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_scyeu"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_sl07a"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_il318"]
+[ext_resource type="Texture2D" uid="uid://b33q2tv2vq7ee" path="res://Assets/Images/高级科技板/12.png" id="3_sl07a"]
+
+[sub_resource type="Resource" id="Resource_nlfve"]
+script = ExtResource("2_sl07a")
+condition = 8
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_il318")
+id = 27
+name = "federation pass 3"
+tech_tile_type = 18
+tech_tile_area = 2
+effect_config = Array[ExtResource("1_scyeu")]([SubResource("Resource_nlfve")])
+icon = ExtResource("3_sl07a")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

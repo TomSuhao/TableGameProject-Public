@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://plfeso3jcmvx"]
+
+[ext_resource type="Script" uid="uid://bca14ckdjag3y" path="res://Pro/Scripts/Chat/chat_panel.gd" id="1_chat"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_window"]
+bg_color = Color(0.075, 0.082, 0.094, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38, 0.42, 0.48, 0.9)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_button"]
+bg_color = Color(0.075, 0.082, 0.094, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38, 0.42, 0.48, 0.9)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="ChatPanel" type="CanvasLayer" unique_id=1665520813]
+layer = 0
+script = ExtResource("1_chat")
+
+[node name="InterfaceRoot" type="Control" parent="." unique_id=653841094]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ExpandedPanel" type="PanelContainer" parent="InterfaceRoot" unique_id=959355294]
+visible = false
+layout_mode = 0
+offset_left = 1420.0
+offset_top = 660.0
+offset_right = 1860.0
+offset_bottom = 1020.0
+theme_override_styles/panel = SubResource("StyleBox_window")
+
+[node name="Margin" type="MarginContainer" parent="InterfaceRoot/ExpandedPanel" unique_id=2143891025]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="InterfaceRoot/ExpandedPanel/Margin" unique_id=85184494]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="InterfaceRoot/ExpandedPanel/Margin/VBox" unique_id=1428374330]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="InterfaceRoot/ExpandedPanel/Margin/VBox/Header" unique_id=1165908179]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "大厅聊天"
+vertical_alignment = 1
+
+[node name="CloseButton" type="Button" parent="InterfaceRoot/ExpandedPanel/Margin/VBox/Header" unique_id=560928792]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+tooltip_text = "收起聊天"
+theme_override_styles/normal = SubResource("StyleBox_button")
+text = "×"
+
+[node name="MessageLog" type="RichTextLabel" parent="InterfaceRoot/ExpandedPanel/Margin/VBox" unique_id=321761074]
+custom_minimum_size = Vector2(260, 140)
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 2
+theme_override_constants/line_separation = 6
+selection_enabled = true
+
+[node name="NewMessageButton" type="Button" parent="InterfaceRoot/ExpandedPanel/Margin/VBox" unique_id=1773891537]
+visible = false
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "有新消息"
+
+[node name="Feedback" type="Label" parent="InterfaceRoot/ExpandedPanel/Margin/VBox" unique_id=326982238]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.55, 0.45, 1)
+autowrap_mode = 2
+
+[node name="InputRow" type="HBoxContainer" parent="InterfaceRoot/ExpandedPanel/Margin/VBox" unique_id=1220966031]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MessageInput" type="LineEdit" parent="InterfaceRoot/ExpandedPanel/Margin/VBox/InputRow" unique_id=919735394]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "输入消息"
+max_length = 500
+keep_editing_on_text_submit = true
+clear_button_enabled = true
+
+[node name="SendButton" type="Button" parent="InterfaceRoot/ExpandedPanel/Margin/VBox/InputRow" unique_id=686692989]
+custom_minimum_size = Vector2(72, 48)
+layout_mode = 2
+tooltip_text = "发送消息"
+text = "发送"
+
+[node name="CollapsedButton" type="Button" parent="InterfaceRoot" unique_id=1057818155]
+layout_mode = 0
+offset_left = 1540.0
+offset_top = 968.0
+offset_right = 1860.0
+offset_bottom = 1020.0
+tooltip_text = "打开聊天"
+theme_override_styles/normal = SubResource("StyleBox_button")
+text = "聊天"
+alignment = 0
+clip_text = true
+
+[node name="HideCollapsedButton" type="Button" parent="InterfaceRoot" unique_id=1057818157]
+visible = false
+layout_mode = 0
+offset_left = 1868.0
+offset_top = 968.0
+offset_right = 1924.0
+offset_bottom = 1016.0
+tooltip_text = "隐藏房间聊天"
+theme_override_styles/normal = SubResource("StyleBox_button")
+text = "隐藏"
+clip_text = true
+
+[node name="ReopenButton" type="Button" parent="InterfaceRoot" unique_id=1057818156]
+visible = false
+layout_mode = 0
+offset_left = 1540.0
+offset_top = 968.0
+offset_right = 1636.0
+offset_bottom = 1016.0
+tooltip_text = "恢复房间聊天"
+theme_override_styles/normal = SubResource("StyleBox_button")
+text = "聊天"
+clip_text = true

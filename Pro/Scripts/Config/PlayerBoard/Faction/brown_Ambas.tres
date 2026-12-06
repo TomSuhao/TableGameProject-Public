@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://bgcjpd2dfb0xv"]
+
+[ext_resource type="Resource" uid="uid://dlbb444n1f2ys" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/brown_Ambas.tres" id="1_mu50i"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_mhsx3"]
+[ext_resource type="Resource" uid="uid://blxb40yu02ryd" path="res://Pro/Scripts/Config/Ability/ExpandAbility/1_navi.tres" id="3_dh5kr"]
+[ext_resource type="Resource" uid="uid://cpkwv3b4x3n8a" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/brown_Ambas.tres" id="3_mhsx3"]
+[ext_resource type="Texture2D" uid="uid://bdihy6slfpg2i" path="res://Assets/Images/种族头像/13.png" id="4_dh5kr"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_w88wq"]
+[ext_resource type="Resource" uid="uid://5afurhcqciog" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/brown.tres" id="5_dh5kr"]
+
+[resource]
+script = ExtResource("4_w88wq")
+id = 10
+name = "大使"
+description = "大使种族"
+faction_type = 10
+planetary_institue = ExtResource("3_mhsx3")
+terraforming_board = ExtResource("5_dh5kr")
+building_board = ExtResource("1_mu50i")
+facton_ability = Array[ExtResource("2_mhsx3")]([ExtResource("3_dh5kr")])
+icon = ExtResource("4_dh5kr")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://0jamvtklxusb"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_roo8o"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_qynpv"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_uv6l7"]
+
+[sub_resource type="Resource" id="Resource_rb41j"]
+script = ExtResource("2_qynpv")
+condition = 12
+way = 2
+resource_type = 4
+count_value = 1
+base_value = 2
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_uv6l7")
+id = 21
+action_type = 10
+is_qic_action = true
+name = "type_score 2q"
+action_area = 1
+cost = Dictionary[int, int]({
+3: 2
+})
+effect_config = Array[ExtResource("1_roo8o")]([SubResource("Resource_rb41j")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

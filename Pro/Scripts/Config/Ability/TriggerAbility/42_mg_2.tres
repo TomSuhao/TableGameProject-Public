@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3 uid="uid://de82jp4gnpi1q"]
+
+[ext_resource type="Script" uid="uid://lgi0jif4mkuo" path="res://Pro/Scripts/Config/Ability/TriggerAbility/tigger_award.gd" id="1_iput4"]
+
+[resource]
+script = ExtResource("1_iput4")
+condtion = 5
+gain = Dictionary[int, int]({
+4: 2
+})
+id = 42
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

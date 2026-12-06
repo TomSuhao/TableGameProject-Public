@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://c7nff0bu34du6"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_jr64p"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="2_4hvhx"]
+[ext_resource type="Texture2D" uid="uid://dwvd8pnlc2vn3" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc2323362510596655587657262F8E07770FA672190377528E796F43FB4DD.png" id="3_4hvhx"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_8l3c3"]
+
+[sub_resource type="Resource" id="Resource_lvhj7"]
+script = ExtResource("2_4hvhx")
+special_award = 2
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("3_8l3c3")
+id = 11
+artifact_type = 3
+name = "score federation"
+effect_config = Array[ExtResource("1_jr64p")]([SubResource("Resource_lvhj7")])
+icon = ExtResource("3_4hvhx")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

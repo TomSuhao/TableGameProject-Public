@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://blg1imkjhfino"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_m1a51"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_8kx6w"]
+[ext_resource type="Texture2D" uid="uid://cc4nvxcerwfkc" path="res://Assets/Images/高级科技板/httpssteamusercontentaakamaihdnetugc25170195308754410119B02C3595776F95937BAC12D8694D481E4ECF0D4.png" id="3_8kx6w"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_s2lxx"]
+
+[sub_resource type="Resource" id="Resource_ldv2u"]
+script = ExtResource("2_8kx6w")
+condition = 9
+way = 1
+resource_type = 4
+count_value = 2
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_s2lxx")
+id = 39
+name = "terra each 2"
+tech_tile_type = 23
+tech_tile_area = 2
+effect_config = Array[ExtResource("1_m1a51")]([SubResource("Resource_ldv2u")])
+icon = ExtResource("3_8kx6w")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

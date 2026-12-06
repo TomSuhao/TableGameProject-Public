@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://nh8agwx86v8h"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_87t8o"]
+[ext_resource type="Script" uid="uid://c1dj6pmu8lvkc" path="res://Pro/Scripts/Config/Effect/special_action_config.gd" id="2_hj12v"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_5l3lj"]
+[ext_resource type="Texture2D" uid="uid://wfhkgc2bn1kb" path="res://Assets/Images/个人行动/11.png" id="3_hj12v"]
+
+[sub_resource type="Resource" id="Resource_g4vso"]
+script = ExtResource("2_hj12v")
+special_action_type = 1
+metadata/_custom_type_script = "uid://c1dj6pmu8lvkc"
+
+[resource]
+script = ExtResource("3_5l3lj")
+id = 61
+action_type = 31
+name = "swap sh"
+action_area = 4
+effect_config = Array[ExtResource("1_87t8o")]([SubResource("Resource_g4vso")])
+icon = ExtResource("3_hj12v")
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://brsdsicqqovg2"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_p8xc8"]
+[ext_resource type="Resource" uid="uid://ch056u5xcvu76" path="res://Pro/Scripts/Config/Action/SpecialAction/64_place_power_ring.tres" id="2_vbk8u"]
+[ext_resource type="Script" uid="uid://oiilkqrgsihf" path="res://Pro/Scripts/Config/Effect/action_gain_config.gd" id="3_63pah"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_wraye"]
+
+[sub_resource type="Resource" id="Resource_kp6cc"]
+script = ExtResource("3_63pah")
+action_gain = ExtResource("2_vbk8u")
+metadata/_custom_type_script = "uid://oiilkqrgsihf"
+
+[resource]
+script = ExtResource("3_wraye")
+id = 16
+description = "主角要塞"
+effect_config = Array[ExtResource("1_p8xc8")]([SubResource("Resource_kp6cc")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

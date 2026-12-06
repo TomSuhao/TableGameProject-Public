@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FinalScoringConfig" format=3 uid="uid://bbbv4t3kfe3be"]
+
+[ext_resource type="Texture2D" uid="uid://kxqmfojxnofy" path="res://Assets/Images/终局计分/8.png" id="1_nw7x1"]
+[ext_resource type="Script" uid="uid://1dsf28efsl3k" path="res://Pro/Scripts/Config/Round/FinalScoring/final_scoring_config.gd" id="1_upgt5"]
+
+[resource]
+script = ExtResource("1_upgt5")
+id = 1
+final_type = 1
+score_condition = 6
+icon = ExtResource("1_nw7x1")
+metadata/_custom_type_script = "uid://1dsf28efsl3k"

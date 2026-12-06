@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3 uid="uid://bwu8hqpudo71o"]
+
+[ext_resource type="Script" uid="uid://c7ls3qj6fkm4o" path="res://Pro/Scripts/Config/Ability/TriggerAbility/round_begin_choose_action.gd" id="1_7whpt"]
+
+[resource]
+script = ExtResource("1_7whpt")
+actions = Array[int]([35, 36, 37, 38, 39, 40])
+id = 49
+metadata/_custom_type_script = "uid://cu2vl1dxuenpy"

@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://bcmg13e0gjjms"]
+
+[ext_resource type="Script" uid="uid://buku8db33lgfw" path="res://Pro/Scripts/UIManager/RequestWindow/gaia_resouece_window.gd" id="1_ims5r"]
+[ext_resource type="Texture2D" uid="uid://ch8crhvptbhsm" path="res://Assets/Images/特殊/1.png" id="2_5j5t6"]
+[ext_resource type="PackedScene" uid="uid://b854xf6e7icqm" path="res://Pro/Scenes/Tools/number_picker.tscn" id="2_c3lx0"]
+[ext_resource type="Texture2D" uid="uid://b4bjqco48qsb8" path="res://Assets/Images/特殊/0.png" id="3_i0n6q"]
+[ext_resource type="Texture2D" uid="uid://deh52k07jbhb5" path="res://Assets/Images/特殊/2.png" id="4_26qt2"]
+[ext_resource type="Texture2D" uid="uid://bbpqs7ufo7fv" path="res://Assets/Images/特殊/3.png" id="5_8mdoh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qksc1"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="GaiaGainResoueceWindow" type="Control" unique_id=271578627]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -75.0
+offset_right = 300.0
+offset_bottom = 75.0
+grow_vertical = 2
+script = ExtResource("1_ims5r")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582583792]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=954214727]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qksc1")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1388117423]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=526189967]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="resource" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1843997184]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="c" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/resource" unique_id=1355118074]
+custom_minimum_size = Vector2(60, 30)
+layout_mode = 2
+texture = ExtResource("2_5j5t6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="o" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/resource" unique_id=1307673258]
+custom_minimum_size = Vector2(60, 30)
+layout_mode = 2
+texture = ExtResource("3_i0n6q")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="k" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/resource" unique_id=581271242]
+custom_minimum_size = Vector2(60, 30)
+layout_mode = 2
+texture = ExtResource("4_26qt2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="q" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/resource" unique_id=1777225334]
+custom_minimum_size = Vector2(60, 30)
+layout_mode = 2
+texture = ExtResource("5_8mdoh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="num" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=140836745]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+
+[node name="c_num" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/num" unique_id=229865127 instance=ExtResource("2_c3lx0")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="o_num" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/num" unique_id=673400475 instance=ExtResource("2_c3lx0")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="k_num" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/num" unique_id=1678790029 instance=ExtResource("2_c3lx0")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="q_num" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/num" unique_id=68546335 instance=ExtResource("2_c3lx0")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Button" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=445884924]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Button" unique_id=940048141]
+layout_mode = 2
+text = "共计能量: 6"
+
+[node name="Button_yes" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Button" unique_id=634573095]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+text = "Yes"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Button/Button_yes" to="." method="_on_button_yes_button_down"]

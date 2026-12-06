@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://pkne4sflcmsj"]
+
+[ext_resource type="Resource" uid="uid://b2xv4eaeo8i2y" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/pink_Tinkeroids.tres" id="1_kfcds"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_nokyf"]
+[ext_resource type="Resource" uid="uid://bw3qrb6he1u30" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/pink_Tinkeroids.tres" id="3_nokyf"]
+[ext_resource type="Resource" uid="uid://dfuq5ymd4rs8t" path="res://Pro/Scripts/Config/Ability/ExpandAbility/5_sci.tres" id="3_wjhrr"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_bixdu"]
+[ext_resource type="Resource" uid="uid://uifxdwrtrndf" path="res://Pro/Scripts/Config/Ability/ExpandAbility/3_gaia.tres" id="4_wjhrr"]
+[ext_resource type="Texture2D" uid="uid://bawhis80bbrt7" path="res://Assets/Images/种族头像/14.png" id="5_bixdu"]
+[ext_resource type="Resource" uid="uid://b4qfyls441efh" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/pink_Tinkeroids.tres" id="5_wjhrr"]
+
+[resource]
+script = ExtResource("4_bixdu")
+id = 15
+name = "智械"
+description = "智械种族"
+faction_type = 15
+planetary_institue = ExtResource("3_nokyf")
+terraforming_board = ExtResource("5_wjhrr")
+building_board = ExtResource("1_kfcds")
+facton_ability = Array[ExtResource("2_nokyf")]([ExtResource("3_wjhrr"), ExtResource("4_wjhrr")])
+icon = ExtResource("5_bixdu")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

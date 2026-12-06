@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://mqk26r52yoqq"]
+
+[ext_resource type="Script" uid="uid://b66llfhhagr5j" path="res://Pro/Scripts/Config/Ability/OverrideAbility/green_cost.gd" id="1_oljjc"]
+
+[resource]
+script = ExtResource("1_oljjc")
+cost_type = 1
+id = 35

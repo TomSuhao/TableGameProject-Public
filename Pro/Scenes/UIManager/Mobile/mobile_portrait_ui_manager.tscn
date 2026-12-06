@@ -1,0 +1,300 @@
+[gd_scene format=3 uid="uid://drfwlg2uixh7o"]
+
+[ext_resource type="Script" uid="uid://cxufxxj8pi86h" path="res://Pro/Scripts/UIManager/ui_manager.gd" id="1_g5sqo"]
+[ext_resource type="PackedScene" uid="uid://cm2trc071l5t5" path="res://Pro/Scenes/UIManager/mini_round.tscn" id="2_1gi0y"]
+[ext_resource type="PackedScene" uid="uid://d30wfyrrfl8tb" path="res://Pro/Scenes/UIManager/mini_booster.tscn" id="3_umld6"]
+[ext_resource type="PackedScene" uid="uid://c260u1w12t8q5" path="res://Pro/Scenes/UIManager/Mobile/portrait_player_ui.tscn" id="4_g5sqo"]
+[ext_resource type="PackedScene" uid="uid://1vgpbyln8v82" path="res://Pro/Scenes/UIManager/Mobile/mobile_portrait_player_2.tscn" id="5_dy81y"]
+[ext_resource type="PackedScene" uid="uid://c23djch0lfx5u" path="res://Pro/Scenes/UIManager/Mobile/mobile_player_3.tscn" id="6_qg26f"]
+[ext_resource type="PackedScene" uid="uid://ev1nxxt3w18f" path="res://Pro/Scenes/UIManager/Mobile/portrait_top_ui.tscn" id="7_dy81y"]
+[ext_resource type="PackedScene" uid="uid://ujn7fnfrjm5e" path="res://Pro/Scenes/UIManager/Mobile/portrait_bottom_ui.tscn" id="8_dy81y"]
+[ext_resource type="PackedScene" uid="uid://dc5y4xneerd8l" path="res://Pro/Scenes/UIManager/action_ui.tscn" id="10_eea7k"]
+[ext_resource type="PackedScene" uid="uid://byrxfkwhc207t" path="res://Pro/Scenes/UIManager/research_board_ui.tscn" id="11_04yfm"]
+[ext_resource type="PackedScene" uid="uid://boac6i0mbi0pp" path="res://Pro/Scenes/UIManager/round_ui.tscn" id="12_eadwa"]
+[ext_resource type="PackedScene" uid="uid://c3hm4r74y7ep8" path="res://Pro/Scenes/UIManager/score_ui.tscn" id="13_eqnst"]
+[ext_resource type="PackedScene" uid="uid://44tr4ipshn27" path="res://Pro/Scenes/UIManager/faction_board_ui.tscn" id="14_yro8n"]
+[ext_resource type="PackedScene" uid="uid://sxob0aftrq1y" path="res://Pro/Scenes/UIManager/exchange_ui.tscn" id="15_ehxiu"]
+[ext_resource type="PackedScene" uid="uid://ctap37ytber0g" path="res://Pro/Scenes/UIManager/save_ui.tscn" id="16_fdx6n"]
+[ext_resource type="PackedScene" uid="uid://bv7p4p6v3hy5v" path="res://Pro/Scenes/UIManager/setting_ui.tscn" id="17_51xny"]
+[ext_resource type="PackedScene" uid="uid://cj5mkb4xr6tii" path="res://Pro/Scenes/UIManager/record_ui.tscn" id="18_37e5d"]
+[ext_resource type="PackedScene" uid="uid://4f0erim8ymdq" path="res://Pro/Scenes/UIManager/mini_window.tscn" id="19_vhn7g"]
+[ext_resource type="PackedScene" uid="uid://dqgogqfiwjrdd" path="res://Pro/Scenes/UIManager/resource_change_window.tscn" id="20_qyonc"]
+[ext_resource type="PackedScene" uid="uid://ddg65rodlsqhk" path="res://Pro/Scenes/UIManager/federation_power_window.tscn" id="21_r34t6"]
+[ext_resource type="PackedScene" uid="uid://dhll8rsb2pyhh" path="res://Pro/Scenes/UIManager/window/request_window.tscn" id="22_0y84c"]
+
+[node name="UIManager" type="CanvasLayer" unique_id=1327698549 node_paths=PackedStringArray("player_ui", "bottom_ui", "top_ui", "research_board_ui", "action_ui", "round_ui", "score_ui", "faction_board_ui", "exchange_ui", "request_window", "save_ui", "record_ui", "mini_window", "federation_power_window", "mini_record", "mini_round", "mini_booster", "resource_change_window", "setting_ui", "other_player_2", "other_player_3", "other_player_4")]
+script = ExtResource("1_g5sqo")
+player_ui = NodePath("PlayerUI")
+bottom_ui = NodePath("bottom_save_area/BottomUI")
+top_ui = NodePath("top_save_area/TopUI")
+research_board_ui = NodePath("ResearchBoardUI")
+action_ui = NodePath("ActionUI")
+round_ui = NodePath("RoundUI")
+score_ui = NodePath("ScoreUI")
+faction_board_ui = NodePath("FactionBoardUI")
+exchange_ui = NodePath("ExchangeUI")
+request_window = NodePath("Control/MarginContainer/RequestWindow")
+save_ui = NodePath("SaveUI")
+record_ui = NodePath("RecordUI")
+mini_window = NodePath("MiniWindow")
+federation_power_window = NodePath("Control/MarginContainer/FederationPowerWindow")
+mini_record = NodePath("MarginContainer_bottom_left/MiniRecord")
+mini_round = NodePath("MarginContainer_top_left/MiniRound")
+mini_booster = NodePath("MarginContainer_top_right/MiniBooster")
+resource_change_window = NodePath("Control/MarginContainer/ResourceChangeWindow")
+setting_ui = NodePath("SettingUI")
+other_player_2 = NodePath("PlayerUI/Other_player2")
+other_player_3 = NodePath("PlayerUI/Other_player3")
+other_player_4 = NodePath("PlayerUI/Other_player4")
+
+[node name="MarginContainer_bottom_left" type="MarginContainer" parent="." unique_id=334268980]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -350.0
+offset_top = -240.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_bottom = 270
+
+[node name="MiniRecord" type="RichTextLabel" parent="MarginContainer_bottom_left" unique_id=1475423030]
+custom_minimum_size = Vector2(350, 160)
+layout_mode = 2
+theme_override_constants/line_separation = 5
+scroll_active = false
+scroll_following = true
+
+[node name="MarginContainer_top_left" type="MarginContainer" parent="." unique_id=645842961]
+visible = false
+offset_right = 460.0
+offset_bottom = 160.0
+mouse_filter = 2
+theme_override_constants/margin_left = 460
+
+[node name="MiniRound" parent="MarginContainer_top_left" unique_id=1417839877 instance=ExtResource("2_1gi0y")]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MarginContainer_top_right" type="MarginContainer" parent="." unique_id=60789096]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -640.0
+offset_bottom = 220.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/margin_right = 460
+
+[node name="MiniBooster" parent="MarginContainer_top_right" unique_id=1366521540 instance=ExtResource("3_umld6")]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="PlayerUI" parent="." unique_id=955960577 instance=ExtResource("4_g5sqo")]
+
+[node name="Other_player2" parent="PlayerUI" unique_id=723299235 instance=ExtResource("5_dy81y")]
+layout_mode = 0
+offset_top = 228.0
+offset_bottom = 228.0
+scale = Vector2(0.8, 0.8)
+
+[node name="Other_player3" parent="PlayerUI" unique_id=1808195580 instance=ExtResource("6_qg26f")]
+layout_mode = 1
+anchors_preset = 1
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_top = 395.0
+offset_bottom = 395.0
+grow_vertical = 1
+scale = Vector2(0.8, 0.8)
+
+[node name="Other_player4" parent="PlayerUI" unique_id=612315885 instance=ExtResource("5_dy81y")]
+layout_mode = 0
+scale = Vector2(0.8, 0.8)
+
+[node name="top_save_area" type="MarginContainer" parent="." unique_id=1797637049]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 80.0
+grow_horizontal = 2
+size_flags_horizontal = 6
+size_flags_vertical = 0
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="TopUI" parent="top_save_area" unique_id=1276876655 instance=ExtResource("7_dy81y")]
+layout_mode = 2
+size_flags_horizontal = 1
+
+[node name="bottom_save_area" type="MarginContainer" parent="." unique_id=113802809]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_right = 40
+
+[node name="BottomUI" parent="bottom_save_area" unique_id=1293683675 instance=ExtResource("8_dy81y")]
+layout_mode = 2
+size_flags_horizontal = 1
+
+[node name="ActionUI" parent="." unique_id=457968581 instance=ExtResource("10_eea7k")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="ResearchBoardUI" parent="." unique_id=694194681 instance=ExtResource("11_04yfm")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="RoundUI" parent="." unique_id=1596157142 instance=ExtResource("12_eadwa")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="ScoreUI" parent="." unique_id=939274485 instance=ExtResource("13_eqnst")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="FactionBoardUI" parent="." unique_id=1873958108 instance=ExtResource("14_yro8n")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="ExchangeUI" parent="." unique_id=497531461 instance=ExtResource("15_ehxiu")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="SaveUI" parent="." unique_id=351871828 instance=ExtResource("16_fdx6n")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="SettingUI" parent="." unique_id=333014828 instance=ExtResource("17_51xny")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="RecordUI" parent="." unique_id=1014573582 instance=ExtResource("18_37e5d")]
+visible = false
+custom_minimum_size = Vector2(850, 900)
+offset_left = -425.0
+offset_right = 425.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="MiniWindow" parent="." unique_id=1999718596 instance=ExtResource("19_vhn7g")]
+visible = false
+
+[node name="Button" type="Button" parent="." unique_id=1987699902]
+visible = false
+custom_minimum_size = Vector2(30, 30)
+offset_left = 176.0
+offset_top = -1.0
+offset_right = 206.0
+offset_bottom = 30.0
+text = "AI "
+
+[node name="Button2" type="Button" parent="." unique_id=2097158628]
+visible = false
+custom_minimum_size = Vector2(30, 30)
+offset_left = 224.0
+offset_top = -1.0
+offset_right = 254.0
+offset_bottom = 29.0
+text = "C"
+
+[node name="Control" type="Control" parent="." unique_id=539578065]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(1.3, 1.3)
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=848368264]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -196.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_bottom = 200
+
+[node name="ResourceChangeWindow" parent="Control/MarginContainer" unique_id=271578627 instance=ExtResource("20_qyonc")]
+visible = false
+layout_mode = 2
+
+[node name="FederationPowerWindow" parent="Control/MarginContainer" unique_id=1751083996 instance=ExtResource("21_r34t6")]
+visible = false
+layout_mode = 2
+
+[node name="RequestWindow" parent="Control/MarginContainer" unique_id=315402028 instance=ExtResource("22_0y84c")]
+layout_mode = 2
+
+[connection signal="booster_selected" from="MarginContainer_top_right/MiniBooster" to="." method="_on_mini_booster_booster_selected"]
+[connection signal="action_activate" from="PlayerUI" to="." method="_on_player_ui_action_activate"]
+[connection signal="select_federation" from="PlayerUI" to="." method="_on_player_ui_select_federation"]
+[connection signal="select_tech_tile" from="PlayerUI" to="." method="_on_player_ui_select_tech_tile"]
+[connection signal="load" from="top_save_area/TopUI" to="." method="_on_top_ui_load"]
+[connection signal="return_lobby" from="top_save_area/TopUI" to="." method="_on_top_ui_return_lobby"]
+[connection signal="setting" from="top_save_area/TopUI" to="." method="_on_top_ui_setting"]
+[connection signal="build" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_build"]
+[connection signal="confirm" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_confirm"]
+[connection signal="confirm_map" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_confirm_map"]
+[connection signal="enter_spaceship" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_enter_spaceship"]
+[connection signal="federate" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_federate"]
+[connection signal="federation_selected" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_federation_selected"]
+[connection signal="pass_turn" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_pass_turn"]
+[connection signal="place_building" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_place_building"]
+[connection signal="rotate_60" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_rotate_60"]
+[connection signal="special_action" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_special_action"]
+[connection signal="undo" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_undo"]
+[connection signal="window_bottom" from="bottom_save_area/BottomUI" to="." method="_on_bottom_ui_window_bottom"]
+[connection signal="choose_federation" from="ActionUI" to="." method="_on_action_ui_choose_federation"]
+[connection signal="take_action" from="ActionUI" to="." method="_on_action_ui_take_action"]
+[connection signal="take_artifact" from="ActionUI" to="." method="_on_action_ui_take_artifact"]
+[connection signal="tech_tile_select" from="ActionUI" to="." method="_on_action_ui_tech_tile_select"]
+[connection signal="advance" from="ResearchBoardUI" to="." method="_on_research_board_ui_advance"]
+[connection signal="select_tech_tile" from="ResearchBoardUI" to="." method="_on_research_board_ui_select_tech_tile"]
+[connection signal="booster_select" from="RoundUI" to="." method="_on_round_ui_booster_select"]
+[connection signal="choose_faction" from="FactionBoardUI" to="." method="_on_faction_board_ui_choose_faction"]
+[connection signal="exchange" from="ExchangeUI" to="." method="_on_exchange_ui_exchange"]
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="." method="_on_button_2_button_down"]

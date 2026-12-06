@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SetUpLevel" format=3 uid="uid://dfuq5ymd4rs8t"]
+
+[ext_resource type="Script" uid="uid://b08hihcny0rau" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_level.gd" id="1_u2y8a"]
+
+[resource]
+script = ExtResource("1_u2y8a")
+level_type = 5
+id = 5
+metadata/_custom_type_script = "uid://b08hihcny0rau"

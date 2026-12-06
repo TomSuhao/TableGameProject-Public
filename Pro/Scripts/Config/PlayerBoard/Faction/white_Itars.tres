@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://b1pa87yscnmtc"]
+
+[ext_resource type="Resource" uid="uid://j1bka5aoy134" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/white_Itars.tres" id="1_lddy8"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_j8yop"]
+[ext_resource type="Resource" uid="uid://doasx6osk1gny" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/white_Itars.tres" id="3_j8yop"]
+[ext_resource type="Resource" uid="uid://b8byupnhh58u" path="res://Pro/Scripts/Config/Ability/ExpandAbility/8_gp2_p3_exchange.tres" id="3_mffkd"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_2cdov"]
+[ext_resource type="Texture2D" uid="uid://mesces5xnn7h" path="res://Assets/Images/种族头像/8.png" id="4_mffkd"]
+[ext_resource type="Resource" uid="uid://1g62ojv8t8pp" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/white.tres" id="5_g238d"]
+
+[resource]
+script = ExtResource("4_2cdov")
+id = 1
+name = "伊塔"
+description = "伊塔种族
+要塞能力为盖亚区爆豆拿板"
+faction_type = 1
+planetary_institue = ExtResource("3_j8yop")
+terraforming_board = ExtResource("5_g238d")
+building_board = ExtResource("1_lddy8")
+facton_ability = Array[ExtResource("2_j8yop")]([ExtResource("3_mffkd")])
+icon = ExtResource("4_mffkd")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

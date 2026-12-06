@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://d1thwiabch2o0"]
+
+[ext_resource type="Script" uid="uid://cxufxxj8pi86h" path="res://Pro/Scripts/UIManager/ui_manager.gd" id="1_s7vm8"]
+[ext_resource type="PackedScene" uid="uid://cm2trc071l5t5" path="res://Pro/Scenes/UIManager/mini_round.tscn" id="2_0i6vv"]
+[ext_resource type="PackedScene" uid="uid://dpo0p1f6ei36l" path="res://Pro/Scenes/UIManager/Players/player_ui.tscn" id="3_0nqfg"]
+[ext_resource type="PackedScene" uid="uid://d30wfyrrfl8tb" path="res://Pro/Scenes/UIManager/mini_booster.tscn" id="3_jm4rx"]
+[ext_resource type="PackedScene" uid="uid://b173hn06vjl2y" path="res://Pro/Scenes/UIManager/bottom_ui.tscn" id="4_0sycq"]
+[ext_resource type="PackedScene" uid="uid://bi8xde1nctpeo" path="res://Pro/Scenes/UIManager/Players/other_player2.tscn" id="4_rg08w"]
+[ext_resource type="PackedScene" uid="uid://c0klx57ingok2" path="res://Pro/Scenes/UIManager/Players/other_player3.tscn" id="5_duiew"]
+[ext_resource type="PackedScene" uid="uid://byrxfkwhc207t" path="res://Pro/Scenes/UIManager/research_board_ui.tscn" id="5_hotjl"]
+[ext_resource type="PackedScene" uid="uid://lu8tak40d4n4" path="res://Pro/Scenes/UIManager/top_ui.tscn" id="5_xfdlt"]
+[ext_resource type="PackedScene" uid="uid://dc5y4xneerd8l" path="res://Pro/Scenes/UIManager/action_ui.tscn" id="6_0nqfg"]
+[ext_resource type="PackedScene" uid="uid://dhniynxcocmtg" path="res://Pro/Scenes/UIManager/Players/other_player4.tscn" id="6_0oj8s"]
+[ext_resource type="PackedScene" uid="uid://boac6i0mbi0pp" path="res://Pro/Scenes/UIManager/round_ui.tscn" id="7_0sycq"]
+[ext_resource type="PackedScene" uid="uid://c3hm4r74y7ep8" path="res://Pro/Scenes/UIManager/score_ui.tscn" id="8_rvfti"]
+[ext_resource type="PackedScene" uid="uid://44tr4ipshn27" path="res://Pro/Scenes/UIManager/faction_board_ui.tscn" id="9_5gv08"]
+[ext_resource type="PackedScene" uid="uid://sxob0aftrq1y" path="res://Pro/Scenes/UIManager/exchange_ui.tscn" id="10_i3o7s"]
+[ext_resource type="PackedScene" uid="uid://dhll8rsb2pyhh" path="res://Pro/Scenes/UIManager/window/request_window.tscn" id="11_0hjjm"]
+[ext_resource type="PackedScene" uid="uid://ctap37ytber0g" path="res://Pro/Scenes/UIManager/save_ui.tscn" id="13_g2ocf"]
+[ext_resource type="PackedScene" uid="uid://ddg65rodlsqhk" path="res://Pro/Scenes/UIManager/federation_power_window.tscn" id="14_duiew"]
+[ext_resource type="PackedScene" uid="uid://cj5mkb4xr6tii" path="res://Pro/Scenes/UIManager/record_ui.tscn" id="14_f47eg"]
+[ext_resource type="PackedScene" uid="uid://dqgogqfiwjrdd" path="res://Pro/Scenes/UIManager/resource_change_window.tscn" id="16_jm4rx"]
+[ext_resource type="PackedScene" uid="uid://4f0erim8ymdq" path="res://Pro/Scenes/UIManager/mini_window.tscn" id="17_rg08w"]
+[ext_resource type="PackedScene" uid="uid://bv7p4p6v3hy5v" path="res://Pro/Scenes/UIManager/setting_ui.tscn" id="20_osu3m"]
+
+[node name="UIManager" type="CanvasLayer" unique_id=1327698549 node_paths=PackedStringArray("player_ui", "bottom_ui", "top_ui", "research_board_ui", "action_ui", "round_ui", "score_ui", "faction_board_ui", "exchange_ui", "request_window", "save_ui", "record_ui", "mini_window", "federation_power_window", "mini_record", "mini_round", "mini_booster", "resource_change_window", "setting_ui", "other_player_2", "other_player_3", "other_player_4")]
+layer = 1
+script = ExtResource("1_s7vm8")
+player_ui = NodePath("PlayerUI")
+bottom_ui = NodePath("BottomUI")
+top_ui = NodePath("TopUI")
+research_board_ui = NodePath("ResearchBoardUI")
+action_ui = NodePath("ActionUI")
+round_ui = NodePath("RoundUI")
+score_ui = NodePath("ScoreUI")
+faction_board_ui = NodePath("FactionBoardUI")
+exchange_ui = NodePath("ExchangeUI")
+request_window = NodePath("RequestWindow")
+save_ui = NodePath("SaveUI")
+record_ui = NodePath("RecordUI")
+mini_window = NodePath("MiniWindow")
+federation_power_window = NodePath("FederationPowerWindow")
+mini_record = NodePath("MarginContainer_bottom_left/MiniRecord")
+mini_round = NodePath("MarginContainer_top_left/MiniRound")
+mini_booster = NodePath("MarginContainer_top_right/MiniBooster")
+resource_change_window = NodePath("ResourceChangeWindow")
+setting_ui = NodePath("SettingUI")
+other_player_2 = NodePath("PlayerUI/Other_player2")
+other_player_3 = NodePath("PlayerUI/Other_player3")
+other_player_4 = NodePath("PlayerUI/Other_player4")
+
+[node name="MarginContainer_bottom_left" type="MarginContainer" parent="." unique_id=334268980]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -160.0
+offset_right = 250.0
+grow_vertical = 0
+theme_override_constants/margin_left = 460
+theme_override_constants/margin_bottom = 60
+
+[node name="MiniRecord" type="RichTextLabel" parent="MarginContainer_bottom_left" unique_id=1475423030]
+custom_minimum_size = Vector2(300, 160)
+layout_mode = 2
+theme_override_constants/line_separation = 5
+scroll_active = false
+scroll_following = true
+
+[node name="MarginContainer_top_left" type="MarginContainer" parent="." unique_id=645842961]
+offset_right = 460.0
+offset_bottom = 160.0
+theme_override_constants/margin_left = 460
+
+[node name="MiniRound" parent="MarginContainer_top_left" unique_id=1417839877 instance=ExtResource("2_0i6vv")]
+layout_mode = 2
+
+[node name="MarginContainer_top_right" type="MarginContainer" parent="." unique_id=60789096]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -640.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_constants/margin_right = 460
+
+[node name="MiniBooster" parent="MarginContainer_top_right" unique_id=1366521540 instance=ExtResource("3_jm4rx")]
+layout_mode = 2
+
+[node name="MiniWindow" parent="." unique_id=1999718596 instance=ExtResource("17_rg08w")]
+
+[node name="PlayerUI" parent="." unique_id=375388409 instance=ExtResource("3_0nqfg")]
+
+[node name="Other_player2" parent="PlayerUI" unique_id=1085265415 instance=ExtResource("4_rg08w")]
+layout_mode = 1
+
+[node name="Other_player3" parent="PlayerUI" unique_id=1558580182 instance=ExtResource("5_duiew")]
+layout_mode = 1
+
+[node name="Other_player4" parent="PlayerUI" unique_id=612315885 instance=ExtResource("6_0oj8s")]
+layout_mode = 1
+
+[node name="BottomUI" parent="." unique_id=647887912 instance=ExtResource("4_0sycq")]
+
+[node name="TopUI" parent="." unique_id=1276876655 instance=ExtResource("5_xfdlt")]
+offset_bottom = 50.0
+
+[node name="ResearchBoardUI" parent="." unique_id=694194681 instance=ExtResource("5_hotjl")]
+visible = false
+
+[node name="ActionUI" parent="." unique_id=457968581 instance=ExtResource("6_0nqfg")]
+visible = false
+
+[node name="RoundUI" parent="." unique_id=1596157142 instance=ExtResource("7_0sycq")]
+visible = false
+
+[node name="ScoreUI" parent="." unique_id=939274485 instance=ExtResource("8_rvfti")]
+visible = false
+
+[node name="FactionBoardUI" parent="." unique_id=1873958108 instance=ExtResource("9_5gv08")]
+visible = false
+
+[node name="ExchangeUI" parent="." unique_id=497531461 instance=ExtResource("10_i3o7s")]
+visible = false
+
+[node name="ResourceChangeWindow" parent="." unique_id=271578627 instance=ExtResource("16_jm4rx")]
+visible = false
+
+[node name="FederationPowerWindow" parent="." unique_id=1751083996 instance=ExtResource("14_duiew")]
+visible = false
+
+[node name="RequestWindow" parent="." unique_id=315402028 instance=ExtResource("11_0hjjm")]
+visible = false
+
+[node name="SaveUI" parent="." unique_id=351871828 instance=ExtResource("13_g2ocf")]
+visible = false
+
+[node name="SettingUI" parent="." unique_id=333014828 instance=ExtResource("20_osu3m")]
+visible = false
+
+[node name="RecordUI" parent="." unique_id=1014573582 instance=ExtResource("14_f47eg")]
+visible = false
+
+[node name="Button" type="Button" parent="." unique_id=1987699902]
+visible = false
+custom_minimum_size = Vector2(30, 30)
+offset_left = 176.0
+offset_top = -1.0
+offset_right = 206.0
+offset_bottom = 30.0
+text = "AI "
+
+[node name="Button2" type="Button" parent="." unique_id=2097158628]
+visible = false
+custom_minimum_size = Vector2(30, 30)
+offset_left = 224.0
+offset_top = -1.0
+offset_right = 254.0
+offset_bottom = 29.0
+text = "C"
+
+[connection signal="booster_selected" from="MarginContainer_top_right/MiniBooster" to="." method="_on_mini_booster_booster_selected"]
+[connection signal="action_activate" from="PlayerUI" to="." method="_on_player_ui_action_activate"]
+[connection signal="select_federation" from="PlayerUI" to="." method="_on_player_ui_select_federation"]
+[connection signal="select_tech_tile" from="PlayerUI" to="." method="_on_player_ui_select_tech_tile"]
+[connection signal="build" from="BottomUI" to="." method="_on_bottom_ui_build"]
+[connection signal="confirm" from="BottomUI" to="." method="_on_bottom_ui_confirm"]
+[connection signal="confirm_map" from="BottomUI" to="." method="_on_bottom_ui_confirm_map"]
+[connection signal="enter_spaceship" from="BottomUI" to="." method="_on_bottom_ui_enter_spaceship"]
+[connection signal="federate" from="BottomUI" to="." method="_on_bottom_ui_federate"]
+[connection signal="federation_selected" from="BottomUI" to="." method="_on_bottom_ui_federation_selected"]
+[connection signal="pass_turn" from="BottomUI" to="." method="_on_bottom_ui_pass_turn"]
+[connection signal="place_building" from="BottomUI" to="." method="_on_bottom_ui_place_building"]
+[connection signal="rotate_60" from="BottomUI" to="." method="_on_bottom_ui_rotate_60"]
+[connection signal="special_action" from="BottomUI" to="." method="_on_bottom_ui_special_action"]
+[connection signal="undo" from="BottomUI" to="." method="_on_bottom_ui_undo"]
+[connection signal="window_bottom" from="BottomUI" to="." method="_on_bottom_ui_window_bottom"]
+[connection signal="load" from="TopUI" to="." method="_on_top_ui_load"]
+[connection signal="return_lobby" from="TopUI" to="." method="_on_top_ui_return_lobby"]
+[connection signal="setting" from="TopUI" to="." method="_on_top_ui_setting"]
+[connection signal="advance" from="ResearchBoardUI" to="." method="_on_research_board_ui_advance"]
+[connection signal="select_tech_tile" from="ResearchBoardUI" to="." method="_on_research_board_ui_select_tech_tile"]
+[connection signal="choose_federation" from="ActionUI" to="." method="_on_action_ui_choose_federation"]
+[connection signal="take_action" from="ActionUI" to="." method="_on_action_ui_take_action"]
+[connection signal="take_artifact" from="ActionUI" to="." method="_on_action_ui_take_artifact"]
+[connection signal="tech_tile_select" from="ActionUI" to="." method="_on_action_ui_tech_tile_select"]
+[connection signal="booster_select" from="RoundUI" to="." method="_on_round_ui_booster_select"]
+[connection signal="choose_faction" from="FactionBoardUI" to="." method="_on_faction_board_ui_choose_faction"]
+[connection signal="exchange" from="ExchangeUI" to="." method="_on_exchange_ui_exchange"]
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="." method="_on_button_2_button_down"]

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://cpkwv3b4x3n8a"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_a6k05"]
+[ext_resource type="Resource" uid="uid://nh8agwx86v8h" path="res://Pro/Scripts/Config/Action/SpecialAction/61_swap_planetary_institue.tres" id="2_oqaov"]
+[ext_resource type="Script" uid="uid://oiilkqrgsihf" path="res://Pro/Scripts/Config/Effect/action_gain_config.gd" id="3_4gmr8"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_tgjrv"]
+
+[sub_resource type="Resource" id="Resource_lovgq"]
+script = ExtResource("3_4gmr8")
+action_gain = ExtResource("2_oqaov")
+metadata/_custom_type_script = "uid://oiilkqrgsihf"
+
+[resource]
+script = ExtResource("3_tgjrv")
+id = 10
+description = "大使要塞"
+effect_config = Array[ExtResource("1_a6k05")]([SubResource("Resource_lovgq")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

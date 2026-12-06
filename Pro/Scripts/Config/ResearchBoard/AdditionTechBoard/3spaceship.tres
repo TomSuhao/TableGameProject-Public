@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AdditionTechBoardConfig" format=3 uid="uid://bf16lvnntlguv"]
+
+[ext_resource type="Script" uid="uid://bh3u17ouelu1q" path="res://Pro/Scripts/Config/ResearchBoard/AdditionTechBoard/addition_tech_board_config.gd" id="1_3rmmw"]
+[ext_resource type="Texture2D" uid="uid://kc6q40tcrl8u" path="res://Assets/Images/其他/httpssteamusercontentaakamaihdnetugc2517019530875449500FB91F783E550EF89288F432DE2EC82EC63A8D33F.jpg" id="1_s45il"]
+
+[resource]
+script = ExtResource("1_3rmmw")
+name = "Spaceship3"
+value = 3
+icon = ExtResource("1_s45il")
+metadata/_custom_type_script = "uid://bh3u17ouelu1q"

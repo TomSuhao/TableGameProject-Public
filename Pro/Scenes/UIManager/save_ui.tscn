@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://ctap37ytber0g"]
+
+[ext_resource type="Script" uid="uid://b5c46p4v1ai7m" path="res://Pro/Scripts/UIManager/save_ui.gd" id="1_1c1n4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vx00p"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="SaveUI" type="Control" unique_id=351871828]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1c1n4")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1414926882]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1767551039]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vx00p")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=476584664]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="ItemList" type="ItemList" parent="MarginContainer/Panel/MarginContainer" unique_id=439728691]
+layout_mode = 2
+theme_override_constants/v_separation = 10
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=1310074885]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[node name="Button_clear" type="Button" parent="MarginContainer/Panel" unique_id=2113205985]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -8.0
+offset_right = 4.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "清空存档"
+
+[connection signal="item_activated" from="MarginContainer/Panel/MarginContainer/ItemList" to="." method="_on_item_list_item_activated"]
+[connection signal="item_clicked" from="MarginContainer/Panel/MarginContainer/ItemList" to="." method="_on_item_list_item_clicked"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_clear" to="." method="_on_button_clear_button_down"]

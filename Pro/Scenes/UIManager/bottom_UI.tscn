@@ -1,0 +1,229 @@
+[gd_scene format=3 uid="uid://b173hn06vjl2y"]
+
+[ext_resource type="Script" uid="uid://hwfeflb0v3il" path="res://Pro/Scripts/UIManager/bottom_ui.gd" id="1_11lk3"]
+
+[node name="Player_bottom_UI" type="Control" unique_id=1276876655]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 0
+script = ExtResource("1_11lk3")
+
+[node name="Build_Button" type="HBoxContainer" parent="." unique_id=1474859478]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -507.5
+offset_top = -50.0
+offset_right = 507.5
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="Button_Build_miner" type="Button" parent="Build_Button" unique_id=1578555935]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造M"
+
+[node name="Button_Build_trading_center" type="Button" parent="Build_Button" unique_id=919006582]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造TC"
+
+[node name="Button_Build_research_lab" type="Button" parent="Build_Button" unique_id=1441514665]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造RL"
+
+[node name="Button_Build_academines_left" type="Button" parent="Build_Button" unique_id=42214184]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造AC1"
+
+[node name="Button_Build_academines_right" type="Button" parent="Build_Button" unique_id=87522820]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造AC2"
+
+[node name="Button_Build_planetary_institute" type="Button" parent="Build_Button" unique_id=650229120]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造SH"
+
+[node name="Button_enter_spaceship" type="Button" parent="Build_Button" unique_id=527472741]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "进舰"
+
+[node name="Button_Gaia" type="Button" parent="Build_Button" unique_id=1256413856]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "盖亚"
+
+[node name="Button_Pass" type="Button" parent="Build_Button" unique_id=1428100872]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "pass"
+
+[node name="Button_Build_lost_miner" type="Button" parent="Build_Button" unique_id=931174278]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "建造失落"
+
+[node name="Button_special_action" type="Button" parent="Build_Button" unique_id=360890584]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "特殊行动"
+
+[node name="Button_place_building" type="Button" parent="Build_Button" unique_id=410494713]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "放置"
+
+[node name="Button_Federation" type="Button" parent="Build_Button" unique_id=1827497627]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "宣布联邦"
+
+[node name="Button_rotate_60" type="Button" parent="Build_Button" unique_id=343417396]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "旋转地图"
+
+[node name="Button_confirm_map" type="Button" parent="Build_Button" unique_id=1762489753]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "确认地图"
+
+[node name="button_left" type="HBoxContainer" parent="." unique_id=792209140]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_right = 435.0
+grow_vertical = 0
+
+[node name="Button_Round" type="Button" parent="button_left" unique_id=379659832]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "round"
+
+[node name="ButtonResearch" type="Button" parent="button_left" unique_id=420213192]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "科技"
+
+[node name="Button_Actions" type="Button" parent="button_left" unique_id=62342384]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "行动"
+
+[node name="Button_Exchange" type="Button" parent="button_left" unique_id=1425127116]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "快速行动"
+
+[node name="Button_Federations" type="Button" parent="button_left" unique_id=938385150]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "联邦模式"
+
+[node name="button_right" type="HBoxContainer" parent="." unique_id=1234621716]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -332.0
+offset_top = -50.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Button_Reset" type="Button" parent="button_right" unique_id=1157887308]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "撤回"
+
+[node name="Button_Scoring" type="Button" parent="button_right" unique_id=1092539515]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "得分"
+
+[node name="Button_faction" type="Button" parent="button_right" unique_id=1224493326]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "种族"
+
+[node name="Button_Record" type="Button" parent="button_right" unique_id=1866940925]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "日志"
+
+[node name="Button_Confirm" type="Button" parent="button_right" unique_id=575790281]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+text = "确认"
+
+[connection signal="button_down" from="Build_Button/Button_Build_miner" to="." method="_on_button_build_miner_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_trading_center" to="." method="_on_button_build_trading_center_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_research_lab" to="." method="_on_button_build_research_lab_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_academines_left" to="." method="_on_button_build_academines_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_academines_right" to="." method="_on_button_build_academines_right_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_planetary_institute" to="." method="_on_button_build_planetary_institute_button_down"]
+[connection signal="button_down" from="Build_Button/Button_enter_spaceship" to="." method="_on_button_enter_spaceship_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Gaia" to="." method="_on_button_gaia_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Pass" to="." method="_on_button_next_round_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Build_lost_miner" to="." method="_on_button_build_lost_miner_button_down"]
+[connection signal="button_down" from="Build_Button/Button_special_action" to="." method="_on_button_special_action_button_down"]
+[connection signal="button_down" from="Build_Button/Button_place_building" to="." method="_on_button_place_building_button_down"]
+[connection signal="button_down" from="Build_Button/Button_Federation" to="." method="_on_button_federation_button_down"]
+[connection signal="button_down" from="Build_Button/Button_rotate_60" to="." method="_on_button_rotate_60_button_down"]
+[connection signal="button_down" from="Build_Button/Button_confirm_map" to="." method="_on_button_confirm_map_button_down"]
+[connection signal="button_down" from="button_left/Button_Round" to="." method="_on_button_round_button_down"]
+[connection signal="button_down" from="button_left/ButtonResearch" to="." method="_on_button_research_button_down"]
+[connection signal="button_down" from="button_left/Button_Actions" to="." method="_on_button_actions_button_down"]
+[connection signal="button_down" from="button_left/Button_Exchange" to="." method="_on_button_exchange_button_down"]
+[connection signal="button_down" from="button_left/Button_Federations" to="." method="_on_button_federations_button_down"]
+[connection signal="button_down" from="button_right/Button_Reset" to="." method="_on_button_reset_button_down"]
+[connection signal="button_down" from="button_right/Button_Scoring" to="." method="_on_button_scoring_button_down"]
+[connection signal="button_down" from="button_right/Button_faction" to="." method="_on_button_faction_button_down"]
+[connection signal="button_down" from="button_right/Button_Record" to="." method="_on_button_record_button_down"]
+[connection signal="button_down" from="button_right/Button_Confirm" to="." method="_on_button_confirm_button_down"]

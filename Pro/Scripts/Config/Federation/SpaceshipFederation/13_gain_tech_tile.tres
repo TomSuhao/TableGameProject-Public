@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FederationConfig" format=3 uid="uid://dbvk60g3743ys"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_b0jy7"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="2_3s478"]
+[ext_resource type="Texture2D" uid="uid://crnio1rp46iqy" path="res://Assets/Images/联邦标记/22.png" id="3_kx6x4"]
+[ext_resource type="Script" uid="uid://buw3w6oqf7s5b" path="res://Pro/Scripts/Config/Federation/federation_config.gd" id="3_pgg45"]
+[ext_resource type="Texture2D" uid="uid://dc07iqvvnnqkc" path="res://Assets/Images/联邦标记/2.png" id="4_plr7c"]
+
+[sub_resource type="Resource" id="Resource_ej3xy"]
+script = ExtResource("2_3s478")
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("3_pgg45")
+id = 13
+federation_type = 6
+name = "gain tech tile"
+is_available = true
+effect_config = Array[ExtResource("1_b0jy7")]([SubResource("Resource_ej3xy")])
+amount = 1
+federation_area = 1
+icon = ExtResource("3_kx6x4")
+icon_back = ExtResource("4_plr7c")
+metadata/_custom_type_script = "uid://buw3w6oqf7s5b"

@@ -1,0 +1,100 @@
+[gd_scene load_steps=3 format=3 uid="uid://bk0rbn7fcga6e"]
+
+[ext_resource type="Script" uid="uid://cghxld75w28x3" path="res://Pro/Scripts/lobby_controller.gd" id="1_s1tsx"]
+[ext_resource type="PackedScene" uid="uid://ccua2o42knglu" path="res://Pro/Scenes/main_pro.tscn" id="2_kq7dl"]
+
+[node name="Lobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s1tsx")
+player_fied_scene = ExtResource("2_kq7dl")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -156.0
+offset_right = 227.0
+offset_bottom = 156.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="player_name" type="LineEdit" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+placeholder_text = "player_name"
+
+[node name="ip_adress" type="LineEdit" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "127.0.0.1"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="host" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(40, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "host"
+
+[node name="join" type="Button" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(40, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "join
+"
+
+[node name="start" type="Button" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "online start"
+
+[node name="leave" type="Button" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "leave
+"
+
+[node name="local_start" type="Button" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "local start"
+
+[node name="Panel" type="Panel" parent="HBoxContainer"]
+custom_minimum_size = Vector2(300, 250)
+layout_mode = 2
+
+[node name="Room" type="VBoxContainer" parent="HBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -106.5
+offset_right = 106.5
+offset_bottom = 207.0
+grow_horizontal = 2
+
+[node name="Label" type="Label" parent="HBoxContainer/Panel/Room"]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+text = "Room"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/HBoxContainer/host" to="." method="_on_host_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/HBoxContainer/join" to="." method="_on_join_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/start" to="." method="_on_start_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/leave" to="." method="_on_leave_button_down"]
+[connection signal="button_down" from="HBoxContainer/VBoxContainer/local_start" to="." method="_on_local_start_button_down"]

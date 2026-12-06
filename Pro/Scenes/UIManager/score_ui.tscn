@@ -1,0 +1,413 @@
+[gd_scene format=3 uid="uid://c3hm4r74y7ep8"]
+
+[ext_resource type="Script" uid="uid://drafckhb66jfv" path="res://Pro/Scripts/UIManager/score_ui.gd" id="1_aivva"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vx00p"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="ScoreUI" type="Control" unique_id=1028729143]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_aivva")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=890330498]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=194939413]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vx00p")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1143379279]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=1350350637]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="title" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=410465750]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 2
+
+[node name="player" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=1060876403]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+
+[node name="begin" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=1612270507]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "基础"
+
+[node name="final" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=697428733]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "终局"
+
+[node name="round" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=58075805]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "回合"
+
+[node name="research" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=591511712]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "科技等级"
+
+[node name="resource" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=952655114]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "资源"
+
+[node name="booster" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=168578943]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "助推板"
+
+[node name="federation" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=2115280219]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "联邦"
+
+[node name="artifact" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=1922016727]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "圣物"
+
+[node name="standard" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=300808754]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "基础科技板"
+
+[node name="advanced" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=598470922]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "高级科技板"
+
+[node name="qic" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=273203765]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "Q行动"
+
+[node name="tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=627509058]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "科技收入"
+
+[node name="faction" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=441802238]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "种族"
+
+[node name="cyan" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=1303463500]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "青星"
+
+[node name="passive" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=2088034598]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "吸魔"
+
+[node name="spaceship" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=251954171]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "进舰"
+
+[node name="total" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/title" unique_id=1416026548]
+custom_minimum_size = Vector2(100, 45)
+layout_mode = 2
+text = "总分"
+
+[node name="player1" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1148480581]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_constants/separation = 2
+
+[node name="player2" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=242404331]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_constants/separation = 2
+
+[node name="player" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=1871212866]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+
+[node name="begin" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=1950794750]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "基础"
+
+[node name="final" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=395289177]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "终局"
+
+[node name="round" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=314259423]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "回合"
+
+[node name="research" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=429783196]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技等级"
+
+[node name="artifact" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=1316501181]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "资源"
+
+[node name="standard" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=910009703]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "联邦"
+
+[node name="advanced" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=846666535]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "圣物"
+
+[node name="qic" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=794977695]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Q行动"
+
+[node name="tech" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=208980421]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技收入"
+
+[node name="faction" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=172638226]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "种族"
+
+[node name="cyan" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=146081657]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "青星"
+
+[node name="passive" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=1661322020]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "吸魔"
+
+[node name="spaceship" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=2044245156]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "进舰"
+
+[node name="total" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player2" unique_id=2034757780]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "总分"
+
+[node name="player3" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1277077552]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_constants/separation = 2
+
+[node name="player" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1424572191]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+
+[node name="begin" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=387380776]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "基础"
+
+[node name="final" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=552825161]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "终局"
+
+[node name="round" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1933454707]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "回合"
+
+[node name="research" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1964289916]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技等级"
+
+[node name="artifact" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1375155314]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "资源"
+
+[node name="standard" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1261232737]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "联邦"
+
+[node name="advanced" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=181943327]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "圣物"
+
+[node name="qic" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=332633196]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Q行动"
+
+[node name="tech" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1787289491]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技收入"
+
+[node name="faction" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=342019147]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "种族"
+
+[node name="cyan" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=491846204]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "青星"
+
+[node name="passive" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1829511033]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "吸魔"
+
+[node name="spaceship" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=510862072]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "进舰"
+
+[node name="total" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player3" unique_id=1887772688]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "总分"
+
+[node name="player4" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=310200939]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_constants/separation = 2
+
+[node name="player" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=1292873687]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+
+[node name="begin" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=207393182]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "基础"
+
+[node name="final" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=564572458]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "终局"
+
+[node name="round" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=1350719109]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "回合"
+
+[node name="research" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=2094708566]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技等级"
+
+[node name="artifact" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=414216770]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "资源"
+
+[node name="standard" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=102513799]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "联邦"
+
+[node name="advanced" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=729697721]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "圣物"
+
+[node name="qic" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=183883133]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "Q行动"
+
+[node name="tech" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=678715444]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "科技收入"
+
+[node name="faction" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=575670992]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "种族"
+
+[node name="cyan" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=1252084024]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "青星"
+
+[node name="passive" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=589587484]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "吸魔"
+
+[node name="spaceship" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=1870769364]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "进舰"
+
+[node name="total" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/player4" unique_id=1926656888]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+text = "总分"
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=751695321]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

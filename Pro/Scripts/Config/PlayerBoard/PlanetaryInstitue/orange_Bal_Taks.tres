@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://d0wotpetm3dcg"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_g3jk0"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_e8wuq"]
+[ext_resource type="Resource" uid="uid://bu2bhsh2p7vkg" path="res://Pro/Scripts/Config/Ability/ExpandAbility/13_navi_forbidden_remove.tres" id="3_82qqu"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_mh36g"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_e8wuq")
+unlock_ability = ExtResource("3_82qqu")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_mh36g")
+id = 7
+description = "火人要塞"
+effect_config = Array[ExtResource("1_g3jk0")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

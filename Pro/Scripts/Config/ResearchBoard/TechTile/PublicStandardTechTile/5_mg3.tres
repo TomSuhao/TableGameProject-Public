@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://cmfe6kfsdhcc3"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_sju61"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_f0kv7"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_5ht3n"]
+[ext_resource type="Texture2D" uid="uid://0pwjv4yvsy64" path="res://Assets/Images/标准科技板/6.png" id="3_f0kv7"]
+
+[sub_resource type="Resource" id="Resource_w5q1o"]
+script = ExtResource("2_f0kv7")
+condition = 5
+way = 1
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_5ht3n")
+id = 5
+name = "mg3"
+tech_tile_type = 7
+effect_config = Array[ExtResource("1_sju61")]([SubResource("Resource_w5q1o")])
+icon = ExtResource("3_f0kv7")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

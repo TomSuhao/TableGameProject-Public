@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://n2g5uavrt8ut"]
+
+[ext_resource type="Resource" uid="uid://bh1eykagdfgx0" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/brown_Taklons.tres" id="1_fi0r1"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="1_pnp15"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="2_vmj3f"]
+[ext_resource type="Resource" uid="uid://c3dltydrfyjqp" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/cyan_Space_Giants.tres" id="3_7j1lr"]
+[ext_resource type="Resource" uid="uid://1g62ojv8t8pp" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/white.tres" id="5_ejy8m"]
+
+[resource]
+script = ExtResource("2_vmj3f")
+id = -1
+name = "种族"
+description = "无种族状态"
+faction_type = 18
+planetary_institue = ExtResource("3_7j1lr")
+terraforming_board = ExtResource("5_ejy8m")
+building_board = ExtResource("1_fi0r1")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

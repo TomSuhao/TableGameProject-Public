@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://cm5f2nsqybnxm"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_asrxg"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_grqo3"]
+[ext_resource type="Texture2D" uid="uid://bqq4v2knw5y8h" path="res://Assets/Images/高级科技板/httpssteamusercontentaakamaihdnetugc2517019530875447098D860E333BDD44E02A1B1BB0719CA38670361D5AC.png" id="3_grqo3"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_wfxig"]
+
+[sub_resource type="Resource" id="Resource_n1en1"]
+script = ExtResource("2_grqo3")
+condition = 3
+way = 2
+resource_type = 4
+count_value = 6
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_wfxig")
+id = 24
+name = "big_building 6"
+tech_tile_type = 27
+tech_tile_area = 2
+effect_config = Array[ExtResource("1_asrxg")]([SubResource("Resource_n1en1")])
+icon = ExtResource("3_grqo3")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://brfm20bdcmulc"]
+
+[ext_resource type="Script" uid="uid://c2mx74e824rwm" path="res://Pro/Scripts/Config/Ability/ModifyAbility/brain_stone.gd" id="1_siffe"]
+
+[resource]
+script = ExtResource("1_siffe")
+power_value = 3
+id = 20

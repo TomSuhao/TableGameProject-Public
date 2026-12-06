@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SectorConfig" load_steps=2 format=3 uid="uid://cbqx6pjik3emk"]
+
+[ext_resource type="Script" uid="uid://yr00qk6vp4y4" path="res://Pro/Scripts/Config/MapBoard/Sectors/sector_config.gd" id="1_njroe"]
+
+[resource]
+script = ExtResource("1_njroe")
+planets = Dictionary[Vector2i, int]({
+Vector2i(-2, 2): 5,
+Vector2i(-1, 0): 10,
+Vector2i(0, -2): 9,
+Vector2i(0, 1): 10,
+Vector2i(1, -1): 1,
+Vector2i(2, -1): 4
+})
+number = 6
+metadata/_custom_type_script = "uid://yr00qk6vp4y4"

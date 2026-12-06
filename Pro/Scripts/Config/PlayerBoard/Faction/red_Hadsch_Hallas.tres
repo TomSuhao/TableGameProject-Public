@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://c1kbqj685joc"]
+
+[ext_resource type="Resource" uid="uid://bvu0vspt5f2nq" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/red_Hadsch_Hallas.tres" id="1_12vev"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_trm2c"]
+[ext_resource type="Resource" uid="uid://cxr6ylmds3fsx" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/red.tres" id="3_fu7ya"]
+[ext_resource type="Resource" uid="uid://conis8q34foy6" path="res://Pro/Scripts/Config/Ability/ExpandAbility/4_eco.tres" id="3_rk5lm"]
+[ext_resource type="Resource" uid="uid://c6a7gjbadvqmi" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/red_Hadsch_Hallas.tres" id="3_trm2c"]
+[ext_resource type="Texture2D" uid="uid://bn23eajnrnumn" path="res://Assets/Images/种族头像/4.png" id="4_rk5lm"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_wxbqr"]
+
+[resource]
+script = ExtResource("4_wxbqr")
+id = 4
+name = "火鸡"
+description = "火鸡种族"
+faction_type = 4
+planetary_institue = ExtResource("3_trm2c")
+terraforming_board = ExtResource("3_fu7ya")
+building_board = ExtResource("1_12vev")
+facton_ability = Array[ExtResource("2_trm2c")]([ExtResource("3_rk5lm")])
+icon = ExtResource("4_rk5lm")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

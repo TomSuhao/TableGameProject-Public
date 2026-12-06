@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://b3xxj1k1w7nq"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_7dvn2"]
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="2_fknxh"]
+[ext_resource type="Texture2D" uid="uid://bk1v1ugpgld4l" path="res://Assets/Images/高级科技板/httpssteamusercontentaakamaihdnetugc2517019530875446326728AE79154B47DB9B68FE21FA60FFFC65E540053.png" id="3_fknxh"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_yjqgs"]
+
+[sub_resource type="Resource" id="Resource_5v1ai"]
+script = ExtResource("2_fknxh")
+condition = 13
+way = 2
+resource_type = 4
+count_value = 4
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("3_yjqgs")
+id = 26
+name = "deepspace 4"
+tech_tile_type = 30
+tech_tile_area = 2
+effect_config = Array[ExtResource("1_7dvn2")]([SubResource("Resource_5v1ai")])
+icon = ExtResource("3_fknxh")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

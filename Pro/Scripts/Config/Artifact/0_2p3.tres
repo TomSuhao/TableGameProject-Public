@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://csva172cy11oh"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_ga25o"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="2_31tes"]
+[ext_resource type="Texture2D" uid="uid://phtucuymg1nm" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc250801549964385502544055335240057B18BA8164AF6DA35014EE6EBA4.png" id="3_31tes"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_ferf0"]
+
+[sub_resource type="Resource" id="Resource_3l0hq"]
+script = ExtResource("2_31tes")
+income = Dictionary[int, int]({
+7: 2
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[resource]
+script = ExtResource("3_ferf0")
+artifact_type = 5
+name = "+2p3"
+effect_config = Array[ExtResource("1_ga25o")]([SubResource("Resource_3l0hq")])
+icon = ExtResource("3_31tes")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

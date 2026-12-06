@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="BoosterConfig" format=3 uid="uid://8jpbj6ntcnje"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_ryw6k"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="2_fvc13"]
+[ext_resource type="Texture2D" uid="uid://du17g2qrl54bm" path="res://Assets/Images/助推板/3.png" id="3_oyi2o"]
+[ext_resource type="Script" uid="uid://5hrgwodampoa" path="res://Pro/Scripts/Config/Booster/booster_config.gd" id="3_qj3ui"]
+
+[sub_resource type="Resource" id="Resource_ky3fd"]
+script = ExtResource("2_fvc13")
+income = Dictionary[int, int]({
+1: 1,
+2: 1
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[resource]
+script = ExtResource("3_qj3ui")
+id = 10
+name = "o_k"
+booster_type = 10
+effect_config = Array[ExtResource("1_ryw6k")]([SubResource("Resource_ky3fd")])
+icon = ExtResource("3_oyi2o")
+metadata/_custom_type_script = "uid://5hrgwodampoa"

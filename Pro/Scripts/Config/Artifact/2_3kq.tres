@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArtifactConfig" format=3 uid="uid://dkosv2xglrceb"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_fyijs"]
+[ext_resource type="Script" uid="uid://blak54pvs128s" path="res://Pro/Scripts/Config/Effect/resource_gain_config.gd" id="2_e8rar"]
+[ext_resource type="Texture2D" uid="uid://qe16a1ofq2jy" path="res://Assets/Images/圣物/httpssteamusercontentaakamaihdnetugc2323362510596640574120BEBD9578E5D810D3787BD70363CC5379BD198.png" id="3_e8rar"]
+[ext_resource type="Script" uid="uid://cwd4oe0a87v6s" path="res://Pro/Scripts/Config/Artifact/artifact_config.gd" id="3_kalho"]
+
+[sub_resource type="Resource" id="Resource_gtum3"]
+script = ExtResource("2_e8rar")
+resource_gain = Dictionary[int, int]({
+2: 3,
+3: 1
+})
+metadata/_custom_type_script = "uid://blak54pvs128s"
+
+[resource]
+script = ExtResource("3_kalho")
+id = 2
+artifact_type = 2
+name = "3k1q"
+effect_config = Array[ExtResource("1_fyijs")]([SubResource("Resource_gtum3")])
+icon = ExtResource("3_e8rar")
+metadata/_custom_type_script = "uid://cwd4oe0a87v6s"

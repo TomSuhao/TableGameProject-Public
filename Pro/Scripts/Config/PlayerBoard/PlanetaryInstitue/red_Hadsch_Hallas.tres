@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://c6a7gjbadvqmi"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_7qtiu"]
+[ext_resource type="Script" uid="uid://5vfe74f8v7et" path="res://Pro/Scripts/Config/Effect/unlock_ability_config.gd" id="2_hit74"]
+[ext_resource type="Resource" uid="uid://bwkg1ykrtcc61" path="res://Pro/Scripts/Config/Ability/ExpandAbility/6_credit_exchange.tres" id="3_3afiv"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="3_7qtiu"]
+
+[sub_resource type="Resource" id="Resource_wlfhd"]
+script = ExtResource("2_hit74")
+unlock_ability = ExtResource("3_3afiv")
+metadata/_custom_type_script = "uid://5vfe74f8v7et"
+
+[resource]
+script = ExtResource("3_7qtiu")
+id = 4
+description = "火鸡要塞"
+effect_config = Array[ExtResource("1_7qtiu")]([SubResource("Resource_wlfhd")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"

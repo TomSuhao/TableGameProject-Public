@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://d18dvpwc030yr"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_mtckr"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_alm46"]
+[ext_resource type="Texture2D" uid="uid://s72xmfsclscs" path="res://Assets/Images/种族学院收入/15.png" id="2_fd1ql"]
+[ext_resource type="Texture2D" uid="uid://fss6trx4q0c" path="res://Assets/Images/种族矿场收入/15.png" id="3_0oyss"]
+[ext_resource type="Texture2D" uid="uid://mfvcgcpm3tjc" path="res://Assets/Images/种族要塞收入/ScreenShot_2026-05-10_023726_044.png" id="4_fd1ql"]
+[ext_resource type="Texture2D" uid="uid://b3wrdx4g5in8f" path="res://Assets/Images/种族实验室收入/15.png" id="5_ug11d"]
+[ext_resource type="Texture2D" uid="uid://d1nd15yxeot74" path="res://Assets/Images/种族交易中心收入/15.png" id="7_xktrf"]
+
+[resource]
+script = ExtResource("2_alm46")
+id = 14
+description = "女王建筑面板"
+base_resource = Dictionary[int, int]({
+0: 15,
+1: 7,
+2: 3,
+3: 1,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 4,
+1: 2
+})
+base_income = Dictionary[int, int]({
+1: 1,
+2: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_mtckr")
+planetary_institue_income = Dictionary[int, int]({
+5: 4,
+6: 1
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+0: 1
+})
+miner_income_icon = ExtResource("3_0oyss")
+trading_center_income_icon = ExtResource("7_xktrf")
+research_lab_income_icon = ExtResource("5_ug11d")
+academies_income_icon = ExtResource("2_fd1ql")
+planetary_institue_income_icon = ExtResource("4_fd1ql")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

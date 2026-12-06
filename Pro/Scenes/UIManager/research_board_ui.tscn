@@ -1,0 +1,1922 @@
+[gd_scene format=3 uid="uid://byrxfkwhc207t"]
+
+[ext_resource type="Script" uid="uid://bstk2xhauqw7u" path="res://Pro/Scripts/UIManager/research_board_ui.gd" id="1_scobe"]
+[ext_resource type="Texture2D" uid="uid://kc6q40tcrl8u" path="res://Assets/Images/其他/httpssteamusercontentaakamaihdnetugc2517019530875449500FB91F783E550EF89288F432DE2EC82EC63A8D33F.jpg" id="2_1n3sm"]
+[ext_resource type="Texture2D" uid="uid://ck3l7rclmg7ox" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019048568178C92D5B584D1FA7672F01A3A673C420DB673.jpg" id="2_nwptf"]
+[ext_resource type="Texture2D" uid="uid://dwqtxp5r84p81" path="res://Assets/Images/联邦标记/30.png" id="4_7my4y"]
+[ext_resource type="Texture2D" uid="uid://delspo675u6s2" path="res://Assets/Images/高级科技板/-1.png" id="4_iwjw2"]
+[ext_resource type="Texture2D" uid="uid://d3ecyh4hk2u78" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301902778BF3BFA376BF8A5960EB861FDAD6E544F5A5A542.jpg" id="4_vd2jx"]
+[ext_resource type="Texture2D" uid="uid://dw116s3bmaouo" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301901373F0071F01EA4C63DB7F05944127079F33B4208CD.jpg" id="5_tomkj"]
+[ext_resource type="Texture2D" uid="uid://6xpyxqaoem3" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030189823CAF38C3C01756B18C575C868CA0EFE6B027C8567.jpg" id="6_cnssa"]
+[ext_resource type="Texture2D" uid="uid://r0icd2kix14i" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030189631C7588DA6E376EB250487960034CC4989436DE2C9.jpg" id="7_oljd2"]
+[ext_resource type="Texture2D" uid="uid://dkrri7ybdjij" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803018949108AD069FB62FFB2B85B9463F886C0E50496D2C68.jpg" id="8_28xh4"]
+[ext_resource type="Texture2D" uid="uid://rqs2m4fc71j8" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030191384D90876D2E180D6C9EBA0370B53D9C5F34E2B28CA.jpg" id="9_k3nj4"]
+[ext_resource type="Texture2D" uid="uid://dxvrpy82ideme" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019122607322D1B2D5D1350F96E3973643CF84EEDEA2905.jpg" id="11_32o5r"]
+[ext_resource type="Texture2D" uid="uid://4y0unnmcwjma" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301910633D1F63047E82D45E7CEC58D2B7AA36B282D00E5C.jpg" id="12_4lnwg"]
+[ext_resource type="Texture2D" uid="uid://bj6n5cxspq88n" path="res://Assets/Images/星球/9.png" id="12_s1uol"]
+[ext_resource type="Texture2D" uid="uid://dbkf25v7j6t70" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301909160858A7361E79C69F90D71807F86AFCFABB7BCCA7.jpg" id="13_mog6g"]
+[ext_resource type="Texture2D" uid="uid://qp6gewxvokmp" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301907767BB8601837F21BF96ED63B5212FFCB269282A476.jpg" id="14_5u4vw"]
+[ext_resource type="Texture2D" uid="uid://bnwxa3njw0233" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019062824AD748D9442F320F04CB0757393DD187D7CEE34.jpg" id="15_tlp7d"]
+[ext_resource type="Texture2D" uid="uid://b6mu5d5dyiqng" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019213125F87D94CCD717912F6621185EDB895EB2E05D70.jpg" id="16_iwjw2"]
+[ext_resource type="Texture2D" uid="uid://c8tdeh3ruanrc" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301919858B11ACB8CF776EDB8617D6450A470CF07AF43EE7.jpg" id="17_2d2wu"]
+[ext_resource type="Texture2D" uid="uid://c7u6ihclmfp5f" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030191679CDF03F97C3FAFA397EA24E6191A69206237832F2.jpg" id="18_bygxh"]
+[ext_resource type="Texture2D" uid="uid://da74or3wl41" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030191540E37E40976C791382049BACB1344B932AB64682D1.jpg" id="19_x64hl"]
+[ext_resource type="Texture2D" uid="uid://hjxdm33uw1qi" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030192966D34669886BF4754E8CAEE8CEEF87ACDD3C0B9121.jpg" id="20_pj3mg"]
+[ext_resource type="Texture2D" uid="uid://bue781kis0h0c" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030192832CA6652C3F5D847E2D6D4C61748563E3D928B3D27.jpg" id="21_iv535"]
+[ext_resource type="Texture2D" uid="uid://cmf4jk5no6wpa" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301927060AD097417C030FB3F28016258A739424D0316221.jpg" id="22_aof4l"]
+[ext_resource type="Texture2D" uid="uid://b3o8ptwcktoql" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030192573B6B3E3F4A090DAAE35CC99A9B9A6252127FE892B.jpg" id="23_ec6v3"]
+[ext_resource type="Texture2D" uid="uid://cjhdessijx2v0" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019243213284DBBE16BEAD93286AAC2E9814AA4A7B7174A.jpg" id="24_c63r3"]
+[ext_resource type="Texture2D" uid="uid://g5b6spbk8cfj" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301922901F043EF01B47F5E2357D376FBDD44B522BC9994C.jpg" id="25_18jeh"]
+[ext_resource type="Texture2D" uid="uid://b7r81qf202sqj" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193840D7266F68EA9AFAC39C3836A18A085135BFDC0777.jpg" id="26_w3vt4"]
+[ext_resource type="Texture2D" uid="uid://b8sne444lvm1x" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193692D4029EEA4C57E9DF9864B09B7B2647020D586FE0.jpg" id="27_7p0x0"]
+[ext_resource type="Texture2D" uid="uid://dn8vdmfrxju2j" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193548AFFF50DE23BFB4294578B6B6399483FE65A24CF8.jpg" id="28_bap56"]
+[ext_resource type="Texture2D" uid="uid://ddllwpu3gsm8" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193408B848960708072CCF04C56F6C5EB0DE22887DAB87.jpg" id="29_mhh0w"]
+[ext_resource type="Texture2D" uid="uid://7wj107sytlgo" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193222FC8067665819A455D2755E97BAFB2BA91396BD61.jpg" id="30_7my4y"]
+[ext_resource type="Texture2D" uid="uid://dcp1h3wrvtoan" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193089937078A5372AFD30A333355174FA153239152DB4.jpg" id="31_e5lxr"]
+[ext_resource type="Texture2D" uid="uid://fs41wlocoe72" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc83363871803019470478AB380A9CB1502117F3DB8477AF5D2BE92FD078.jpg" id="32_1n3sm"]
+[ext_resource type="Texture2D" uid="uid://c04qwhvatse1j" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030194574211DA254EA4991B6D0E7752FE73F79982309A3F9.jpg" id="33_s1uol"]
+[ext_resource type="Texture2D" uid="uid://bq3y2io7hdm40" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301944366E9D3C0FF07DB0F637C5FAD427AC78F94C162760.jpg" id="34_xc510"]
+[ext_resource type="Texture2D" uid="uid://bx46127c24lxp" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc8336387180301942837E322EFC17F50DDD42FBF50879823F8B21CD70C8.jpg" id="35_t2sgx"]
+[ext_resource type="Texture2D" uid="uid://fl3v1nl2wry7" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030194136BA8E7A7C65C1C8466437F3DE6E9B6F2EC51C7739.jpg" id="36_lsbm8"]
+[ext_resource type="Texture2D" uid="uid://pnuggxobee3n" path="res://Assets/Images/科技面板/httpssteamusercontentaakamaihdnetugc833638718030193989583ED471D1EB0D6F97F31CFEE1B68B28E74FBD6E.jpg" id="37_ymkn4"]
+[ext_resource type="Texture2D" uid="uid://bl311s63hc5xv" path="res://Assets/Images/标准科技板/4.png" id="39_bap56"]
+[ext_resource type="Texture2D" uid="uid://04uyj72lr1w7" path="res://Assets/Images/标准科技板/2.png" id="40_mhh0w"]
+[ext_resource type="Texture2D" uid="uid://dsjxvh2xbbppy" path="res://Assets/Images/标准科技板/1.png" id="41_7my4y"]
+[ext_resource type="Texture2D" uid="uid://ck3kdge47ffgu" path="res://Assets/Images/标准科技板/0.png" id="42_e5lxr"]
+[ext_resource type="Texture2D" uid="uid://bx73lemkk0ita" path="res://Assets/Images/标准科技板/5.png" id="43_1n3sm"]
+[ext_resource type="Texture2D" uid="uid://cdaq403eo5fi6" path="res://Assets/Images/标准科技板/3.png" id="44_s1uol"]
+[ext_resource type="Texture2D" uid="uid://83a6g51cmv23" path="res://Assets/Images/标准科技板/7.png" id="45_xc510"]
+[ext_resource type="Texture2D" uid="uid://0pwjv4yvsy64" path="res://Assets/Images/标准科技板/6.png" id="46_t2sgx"]
+[ext_resource type="Texture2D" uid="uid://nxnxedgngxw5" path="res://Assets/Images/标准科技板/-1.png" id="47_lsbm8"]
+[ext_resource type="Texture2D" uid="uid://cfhxq3nmol2gg" path="res://Assets/Images/标准科技板/11.png" id="48_ymkn4"]
+[ext_resource type="Texture2D" uid="uid://jedte5n0kwmq" path="res://Assets/Images/标准科技板/10.png" id="49_02tvh"]
+[ext_resource type="Texture2D" uid="uid://dp2lvcfjvlxlo" path="res://Assets/Images/舰队/10.png" id="49_s1uol"]
+[ext_resource type="Texture2D" uid="uid://b64fp40iqn7we" path="res://Assets/Images/标准科技板/12.png" id="50_mxsl7"]
+[ext_resource type="Texture2D" uid="uid://df6s2xwskev7n" path="res://Assets/Images/舰队/11.png" id="51_xc510"]
+[ext_resource type="Texture2D" uid="uid://ddbv4e62ek36" path="res://Assets/Images/舰队/12.png" id="53_t2sgx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4xmog"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e21cw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1n3sm"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+
+[node name="Research_board_manager" type="Control" unique_id=70025917]
+custom_minimum_size = Vector2(1000, 900)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -450.0
+offset_right = 500.0
+offset_bottom = 450.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_scobe")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=578720599]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=726990634]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_4xmog")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1412511027]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 60
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=298515]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="Research_board" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1825698685]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = -1
+
+[node name="level" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=2008478966]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="additon_tech_tile" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/level" unique_id=1756531037]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+texture = ExtResource("2_1n3sm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/level/additon_tech_tile" unique_id=722230536]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -45.0
+offset_top = -70.0
+offset_right = 45.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Terraforming" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=403986922]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 0
+
+[node name="Terra5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=1597238582]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("2_nwptf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="terra_federation" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra5" unique_id=53831422]
+custom_minimum_size = Vector2(55, 60)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -30.0
+offset_right = 55.0
+offset_bottom = 30.0
+grow_vertical = 2
+icon = ExtResource("4_7my4y")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra5" unique_id=2094712763]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=292641207]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/TextureRect" unique_id=1836606989]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -50.0
+offset_right = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Terra4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=724656751]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("4_vd2jx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra4" unique_id=532525150]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="Terra3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=1663150161]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("5_tomkj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra3" unique_id=1273906083]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=944455034]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Terra2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=181755154]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("6_cnssa")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra2" unique_id=416672803]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="Terra1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=404710749]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("7_oljd2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra1" unique_id=708823714]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra1/GridContainer" unique_id=1758533609]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra1/GridContainer" unique_id=844690508]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra1/GridContainer" unique_id=726891888]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra1/GridContainer" unique_id=2041233731]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Terra0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming" unique_id=1017930932]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("8_28xh4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Terraforming/Terra0" unique_id=245229166]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="Navigation" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=290437913]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Navi5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=595518731]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("9_k3nj4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="black" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi5" unique_id=91561045]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+texture = ExtResource("12_s1uol")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi5" unique_id=346232785]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=1776623108]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/TextureRect" unique_id=1467803667]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -50.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Navi4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=386941277]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("11_32o5r")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi4" unique_id=2014114687]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="Navi3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=160871795]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("12_4lnwg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi3" unique_id=1572709523]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi3/GridContainer" unique_id=819203854]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi3/GridContainer" unique_id=546183508]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi3/GridContainer" unique_id=1621895736]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi3/GridContainer" unique_id=2095421828]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=918341289]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Navi2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=1413800271]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("13_mog6g")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi2" unique_id=765171634]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi2/GridContainer" unique_id=1012741890]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi2/GridContainer" unique_id=379747489]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi2/GridContainer" unique_id=424706568]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi2/GridContainer" unique_id=915860147]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Navi1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=1777043721]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("14_5u4vw")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi1" unique_id=194546846]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi1/GridContainer" unique_id=1114336045]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi1/GridContainer" unique_id=14108033]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi1/GridContainer" unique_id=1479971934]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi1/GridContainer" unique_id=1068094510]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Navi0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation" unique_id=1759221234]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("15_tlp7d")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0" unique_id=262605069]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0/GridContainer" unique_id=534445029]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0/GridContainer/ColorRect" unique_id=948551677]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1n3sm")
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0/GridContainer" unique_id=1918714914]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0/GridContainer" unique_id=1991632523]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Navigation/Navi0/GridContainer" unique_id=1886894298]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="QIC" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=621431430]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Q5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=99000392]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("16_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q5" unique_id=210987997]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q5/GridContainer" unique_id=226486489]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q5/GridContainer" unique_id=1403369025]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q5/GridContainer" unique_id=1676011224]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q5/GridContainer" unique_id=1212309817]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=1164005844]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/TextureRect" unique_id=30150427]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -50.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Q4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=813391105]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("17_2d2wu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q4" unique_id=1476235216]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q4/GridContainer" unique_id=1515167048]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q4/GridContainer" unique_id=1650519253]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q4/GridContainer" unique_id=802160936]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q4/GridContainer" unique_id=1821485092]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Q3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=919629898]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("17_2d2wu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q3" unique_id=1947795482]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q3/GridContainer" unique_id=1766209581]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q3/GridContainer" unique_id=998132564]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q3/GridContainer" unique_id=1792821514]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q3/GridContainer" unique_id=1218278067]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=1581503407]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Q2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=2132133529]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("18_bygxh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q2" unique_id=750098200]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q2/GridContainer" unique_id=923906235]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q2/GridContainer" unique_id=102042550]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q2/GridContainer" unique_id=1961886077]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q2/GridContainer" unique_id=1202167515]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Q1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=881442674]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("18_bygxh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q1" unique_id=1855503214]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q1/GridContainer" unique_id=1534268851]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q1/GridContainer" unique_id=1633294662]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q1/GridContainer" unique_id=312158573]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q1/GridContainer" unique_id=1335991688]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Q0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC" unique_id=1562682160]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("19_x64hl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q0" unique_id=1300181331]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q0/GridContainer" unique_id=487528014]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q0/GridContainer" unique_id=283246197]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q0/GridContainer" unique_id=677883276]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/QIC/Q0/GridContainer" unique_id=121413021]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Gaia" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=2131013018]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Gaia5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=306527394]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("20_pj3mg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia5" unique_id=1280326129]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia5/GridContainer" unique_id=566367266]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia5/GridContainer" unique_id=1482231248]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia5/GridContainer" unique_id=2012014332]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia5/GridContainer" unique_id=780749786]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=132089941]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/TextureRect" unique_id=683450961]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -50.0
+offset_right = 4.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Gaia4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=17103297]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("21_iv535")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia4" unique_id=1533468610]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia4/GridContainer" unique_id=68529346]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia4/GridContainer" unique_id=963475804]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia4/GridContainer" unique_id=1554321537]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia4/GridContainer" unique_id=1407124025]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Gaia3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=1318916957]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("22_aof4l")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia3" unique_id=1143537697]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia3/GridContainer" unique_id=150672108]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia3/GridContainer" unique_id=952580418]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia3/GridContainer" unique_id=1933583509]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia3/GridContainer" unique_id=288236753]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=459333644]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Gaia2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=617726212]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("23_ec6v3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia2" unique_id=4837608]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia2/GridContainer" unique_id=334279913]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia2/GridContainer" unique_id=859082172]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia2/GridContainer" unique_id=1059725924]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia2/GridContainer" unique_id=85429628]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Gaia1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=946416880]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("24_c63r3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia1" unique_id=1355885297]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia1/GridContainer" unique_id=152275768]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia1/GridContainer" unique_id=1859272713]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia1/GridContainer" unique_id=906456004]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia1/GridContainer" unique_id=1185047906]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Gaia0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia" unique_id=1973317809]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("25_18jeh")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia0" unique_id=174740027]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia0/GridContainer" unique_id=79921533]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia0/GridContainer" unique_id=1722238330]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia0/GridContainer" unique_id=833229449]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Gaia/Gaia0/GridContainer" unique_id=1648570629]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Economy" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=827027994]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Economy5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1708772143]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("26_w3vt4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy5" unique_id=752173847]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy5/GridContainer" unique_id=1967830565]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy5/GridContainer" unique_id=1299761002]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy5/GridContainer" unique_id=1341438254]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy5/GridContainer" unique_id=523642023]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1840787820]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/TextureRect" unique_id=1704898553]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -50.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Economy4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1174484516]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("27_7p0x0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy4" unique_id=1767233605]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy4/GridContainer" unique_id=349658078]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy4/GridContainer" unique_id=394282075]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy4/GridContainer" unique_id=1665346012]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy4/GridContainer" unique_id=228204473]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Economy3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1278455601]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("28_bap56")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy3" unique_id=27843921]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy3/GridContainer" unique_id=1968340724]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy3/GridContainer" unique_id=1580486174]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy3/GridContainer" unique_id=1651850682]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy3/GridContainer" unique_id=1226727549]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=99495653]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Economy2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1655993506]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("29_mhh0w")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy2" unique_id=1206993881]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy2/GridContainer" unique_id=96051536]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy2/GridContainer" unique_id=2077058109]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy2/GridContainer" unique_id=1110703810]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy2/GridContainer" unique_id=657296805]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Economy1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=1316808302]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("30_7my4y")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy1" unique_id=1746009276]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy1/GridContainer" unique_id=1737129200]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy1/GridContainer" unique_id=901522206]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy1/GridContainer" unique_id=1671207425]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy1/GridContainer" unique_id=1065593289]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Economy0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy" unique_id=576301758]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("31_e5lxr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy0" unique_id=434900131]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy0/GridContainer" unique_id=1306017624]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy0/GridContainer" unique_id=1950900110]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy0/GridContainer" unique_id=404647068]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Economy/Economy0/GridContainer" unique_id=1324457953]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Science" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board" unique_id=278496573]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="Science5" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=494567182]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("32_1n3sm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science5" unique_id=951592136]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science5/GridContainer" unique_id=1427246098]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science5/GridContainer" unique_id=1852558589]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science5/GridContainer" unique_id=1865448938]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science5/GridContainer" unique_id=1754706122]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=1535655285]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+texture = ExtResource("4_iwjw2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="button_high_tech" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/TextureRect" unique_id=1626855133]
+custom_minimum_size = Vector2(70, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -35.0
+offset_top = -50.0
+offset_right = 35.0
+grow_horizontal = 2
+grow_vertical = 0
+icon = SubResource("CompressedTexture2D_e21cw")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Science4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=651652171]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("33_s1uol")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science4" unique_id=2118965386]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science4/GridContainer" unique_id=1533437958]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science4/GridContainer" unique_id=360323137]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science4/GridContainer" unique_id=1518040370]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science4/GridContainer" unique_id=987222636]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Science3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=588875415]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("34_xc510")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science3" unique_id=1952784722]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science3/GridContainer" unique_id=1078972980]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science3/GridContainer" unique_id=2016787171]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science3/GridContainer" unique_id=1882696380]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science3/GridContainer" unique_id=331090038]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="level_bar" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=567329270]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Science2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=491801181]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("35_t2sgx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science2" unique_id=67681152]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science2/GridContainer" unique_id=568178540]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science2/GridContainer" unique_id=638193286]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science2/GridContainer" unique_id=2105830277]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science2/GridContainer" unique_id=1783942608]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Science1" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=318157092]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("36_lsbm8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science1" unique_id=405455019]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science1/GridContainer" unique_id=683085334]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science1/GridContainer" unique_id=1945648434]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science1/GridContainer" unique_id=82054045]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science1/GridContainer" unique_id=1464426916]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Science0" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science" unique_id=1741746035]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+texture = ExtResource("37_ymkn4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science0" unique_id=261480979]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -10.0
+offset_right = 5.0
+grow_horizontal = 2
+grow_vertical = 0
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science0/GridContainer" unique_id=1966097864]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science0/GridContainer" unique_id=960205312]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science0/GridContainer" unique_id=594225163]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Research_board/Science/Science0/GridContainer" unique_id=23739923]
+visible = false
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+
+[node name="Advance_Button" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=2077465534]
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=234645044]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="Button_advance_terraforming" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=976628056]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Terra "
+
+[node name="Button_advance_navigation" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=70890786]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Navi  "
+
+[node name="Button_advance_QIC" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=343319700]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "QIC  "
+
+[node name="Button_advance_gaia" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=1571860849]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Gaia  "
+
+[node name="Button_advance_economy" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=1000894560]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Eco  "
+
+[node name="Button_advance_science" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button" unique_id=721715469]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Sci  "
+
+[node name="Tech_tile_1" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=347387082]
+layout_mode = 2
+theme_override_constants/separation = -1
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=1075393270]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="Button_4c" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=973750943]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("39_bap56")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_kc" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=1282300466]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("40_mhh0w")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_opw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=1732536900]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("41_7my4y")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_oq" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=1752667958]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("42_e5lxr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_type_k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=1900837055]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("43_1n3sm")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_building" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1" unique_id=752824855]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("44_s1uol")
+icon_alignment = 1
+expand_icon = true
+
+[node name="tech_tile_2" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=329515070]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2" unique_id=947297128]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Button_4pw" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2" unique_id=679596631]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("45_xc510")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_mg3" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2" unique_id=35796122]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("46_t2sgx")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_7vp" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2" unique_id=34455167]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("47_lsbm8")
+icon_alignment = 1
+expand_icon = true
+
+[node name="tech_tile_spaceship" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1093251347]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=131108663]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="Label2" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=1292273573]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+texture = ExtResource("49_s1uol")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_o3k" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=1750799501]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("48_ymkn4")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label3" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=901839799]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+texture = ExtResource("51_xc510")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_navi1" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=2003499493]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("49_02tvh")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label4" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=549106437]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+texture = ExtResource("53_t2sgx")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Button_terra2_m" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship" unique_id=27644025]
+custom_minimum_size = Vector2(90, 70)
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("50_mxsl7")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=382940934]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_terraforming" to="." method="_on_button_advance_terraforming_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_navigation" to="." method="_on_button_advance_navigation_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_QIC" to="." method="_on_button_advance_qic_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_gaia" to="." method="_on_button_advance_gaia_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_economy" to="." method="_on_button_advance_economy_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Advance_Button/Button_advance_science" to="." method="_on_button_advance_science_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_4c" to="." method="_on_button_4c_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_kc" to="." method="_on_button_kc_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_opw" to="." method="_on_button_opw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_oq" to="." method="_on_button_oq_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_type_k" to="." method="_on_button_type_k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Tech_tile_1/Button_building" to="." method="_on_button_building_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2/Button_4pw" to="." method="_on_button_4_pw_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2/Button_mg3" to="." method="_on_button_mg_3_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_2/Button_7vp" to="." method="_on_button_7_vp_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship/Button_o3k" to="." method="_on_button_o_3k_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship/Button_navi1" to="." method="_on_button_navi_1_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/tech_tile_spaceship/Button_terra2_m" to="." method="_on_button_terra_2_m_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

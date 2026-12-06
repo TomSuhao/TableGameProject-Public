@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://vbc6bwqto3ju"]
+
+[ext_resource type="Resource" uid="uid://dxttbxb0tf28v" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/cyan_Space_Giants.tres" id="1_havxf"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_3h4hb"]
+[ext_resource type="Resource" uid="uid://c3dltydrfyjqp" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/cyan_Space_Giants.tres" id="3_3h4hb"]
+[ext_resource type="Resource" uid="uid://blxb40yu02ryd" path="res://Pro/Scripts/Config/Ability/ExpandAbility/1_navi.tres" id="3_gmet7"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_gd2m1"]
+[ext_resource type="Resource" uid="uid://cati5d78hlkjj" path="res://Pro/Scripts/Config/Ability/ExpandAbility/11_terra2.tres" id="4_si626"]
+[ext_resource type="Texture2D" uid="uid://c8hytmaviwpap" path="res://Assets/Images/种族头像/16.png" id="5_gd2m1"]
+[ext_resource type="Resource" uid="uid://n18g7dyovsdl" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/cyan_Space_Giants.tres" id="5_gmet7"]
+
+[resource]
+script = ExtResource("4_gd2m1")
+id = 17
+name = "巨人"
+description = "巨人种族"
+faction_type = 17
+planetary_institue = ExtResource("3_3h4hb")
+terraforming_board = ExtResource("5_gmet7")
+building_board = ExtResource("1_havxf")
+facton_ability = Array[ExtResource("2_3h4hb")]([ExtResource("3_gmet7"), ExtResource("4_si626")])
+icon = ExtResource("5_gd2m1")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

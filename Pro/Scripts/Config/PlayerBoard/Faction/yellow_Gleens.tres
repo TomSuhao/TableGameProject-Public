@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://c5rp0litbam10"]
+
+[ext_resource type="Resource" uid="uid://goxdw34i5om7" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/yellow_Gleens.tres" id="1_k7otf"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_i5niv"]
+[ext_resource type="Resource" uid="uid://frys0jx11840" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/yellow_Gleens.tres" id="3_i5niv"]
+[ext_resource type="Resource" uid="uid://blxb40yu02ryd" path="res://Pro/Scripts/Config/Ability/ExpandAbility/1_navi.tres" id="3_kql5t"]
+[ext_resource type="Resource" uid="uid://7txlrj84aule" path="res://Pro/Scripts/Config/Ability/ExpandAbility/12_range2.tres" id="4_l0u1a"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_mat71"]
+[ext_resource type="Resource" uid="uid://de82jp4gnpi1q" path="res://Pro/Scripts/Config/Ability/TriggerAbility/42_mg_2.tres" id="5_gp1tj"]
+[ext_resource type="Resource" uid="uid://wawkuwah27b5" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/yellow.tres" id="5_vyirn"]
+[ext_resource type="Resource" uid="uid://cxbc3y4464568" path="res://Pro/Scripts/Config/Ability/OverrideAbility/32_gain_q_forbidden.tres" id="6_r3fd2"]
+[ext_resource type="Resource" uid="uid://mqk26r52yoqq" path="res://Pro/Scripts/Config/Ability/OverrideAbility/35_green_cost_o.tres" id="7_1efhe"]
+[ext_resource type="Resource" uid="uid://i6glxkgbbha7" path="res://Pro/Scripts/Config/Ability/TriggerAbility/44_ac2_remove_q_forbidden.tres" id="8_4qfol"]
+[ext_resource type="Texture2D" uid="uid://t6h67svx07li" path="res://Assets/Images/种族头像/1.png" id="9_l0u1a"]
+
+[resource]
+script = ExtResource("4_mat71")
+id = 9
+name = "格伦"
+description = "格伦种族"
+faction_type = 9
+planetary_institue = ExtResource("3_i5niv")
+terraforming_board = ExtResource("5_vyirn")
+building_board = ExtResource("1_k7otf")
+facton_ability = Array[ExtResource("2_i5niv")]([ExtResource("4_l0u1a"), ExtResource("5_gp1tj"), ExtResource("6_r3fd2"), ExtResource("7_1efhe"), ExtResource("8_4qfol"), ExtResource("3_kql5t")])
+icon = ExtResource("9_l0u1a")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

@@ -1,0 +1,1081 @@
+[gd_scene format=3 uid="uid://cxs6sj0kp55u2"]
+
+[ext_resource type="Script" uid="uid://dex3yelfsnopg" path="res://Pro/Scripts/faction_stats_ui.gd" id="1_a0wkl"]
+[ext_resource type="Texture2D" uid="uid://80kabbxre88e" path="res://Assets/Images/种族头像/7.png" id="2_5sxa6"]
+[ext_resource type="Texture2D" uid="uid://mesces5xnn7h" path="res://Assets/Images/种族头像/8.png" id="3_fsex0"]
+[ext_resource type="Texture2D" uid="uid://c4kjblohgu5lb" path="res://Assets/Images/种族头像/5.png" id="4_aivfg"]
+[ext_resource type="Texture2D" uid="uid://c4wnqu7npqmx6" path="res://Assets/Images/种族头像/6.png" id="5_drnog"]
+[ext_resource type="Texture2D" uid="uid://bn23eajnrnumn" path="res://Assets/Images/种族头像/4.png" id="6_rd5sp"]
+[ext_resource type="Texture2D" uid="uid://biqbsommddbpg" path="res://Assets/Images/种族头像/3.png" id="7_c8ydk"]
+[ext_resource type="Texture2D" uid="uid://cq2jgubh0otxw" path="res://Assets/Images/种族头像/10.png" id="8_ul3wa"]
+[ext_resource type="Texture2D" uid="uid://bi3uxjyhoeia6" path="res://Assets/Images/种族头像/9.png" id="9_jcwdk"]
+[ext_resource type="Texture2D" uid="uid://t6h67svx07li" path="res://Assets/Images/种族头像/1.png" id="10_otu20"]
+[ext_resource type="Texture2D" uid="uid://cp4le1u7uartu" path="res://Assets/Images/种族头像/2.png" id="11_uxgew"]
+[ext_resource type="Texture2D" uid="uid://bdihy6slfpg2i" path="res://Assets/Images/种族头像/13.png" id="12_nt8mn"]
+[ext_resource type="Texture2D" uid="uid://bj3lhoktjp7bj" path="res://Assets/Images/种族头像/0.png" id="13_lrtms"]
+[ext_resource type="Texture2D" uid="uid://wgr2cjultpub" path="res://Assets/Images/种族头像/12.png" id="14_p6y5l"]
+[ext_resource type="Texture2D" uid="uid://ddbv3nef4127p" path="res://Assets/Images/种族头像/11.png" id="15_7e26a"]
+[ext_resource type="Texture2D" uid="uid://bscyampr2y2gt" path="res://Assets/Images/种族头像/15.png" id="16_3nykb"]
+[ext_resource type="Texture2D" uid="uid://bawhis80bbrt7" path="res://Assets/Images/种族头像/14.png" id="17_etedo"]
+[ext_resource type="Texture2D" uid="uid://dq1n0602lal3u" path="res://Assets/Images/种族头像/17.png" id="18_pulkf"]
+[ext_resource type="Texture2D" uid="uid://c8hytmaviwpap" path="res://Assets/Images/种族头像/16.png" id="19_5f1xm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vx00p"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="FactionStatsUI" type="Control" unique_id=1028729143]
+custom_minimum_size = Vector2(800, 1000)
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -1000.0
+offset_right = 400.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_a0wkl")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=890330498]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=194939413]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vx00p")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1143379279]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=198962865]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1941470904]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=1145091053]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "种族"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=1095786182]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "选择次数"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=2002474294]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "平均得分"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=256305965]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "平均排名"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=852727021]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "第一胜率"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/HBoxContainer" unique_id=767887585]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "最高得分"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="超星" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1991794752]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=642411530]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "超星"
+icon = ExtResource("2_5sxa6")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=1363885137]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=1718746019]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=1857561882]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=640352415]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/超星" unique_id=2011624861]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="伊塔" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=2139580501]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=1282476912]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "伊塔"
+icon = ExtResource("3_fsex0")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=2013442691]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=210645162]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=946862134]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=2146331919]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/伊塔" unique_id=976927743]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="人类" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1655317367]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=1039271143]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "人类"
+icon = ExtResource("4_aivfg")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=1184377098]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=705306577]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=2041624983]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=521312172]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/人类" unique_id=1752472971]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="海豚" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1448245392]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=207048152]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "海豚"
+icon = ExtResource("5_drnog")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=36317717]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=2129615027]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=1705383923]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=1211488408]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/海豚" unique_id=127854476]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="火鸡" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1028524575]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=1893422151]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "火鸡"
+icon = ExtResource("6_rd5sp")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=799234030]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=1926045828]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=708356989]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=1709971688]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火鸡" unique_id=1278707002]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="蜂人" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1070211694]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=876937240]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "蜂人"
+icon = ExtResource("7_c8ydk")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=224710119]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=1714326673]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=865084791]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=469578788]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/蜂人" unique_id=2055455833]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="精矿" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=340608516]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=256030274]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "精矿"
+icon = ExtResource("8_ul3wa")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=142822359]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=1814027692]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=606429443]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=1217215021]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/精矿" unique_id=1378299937]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="火人" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1059660866]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=50334661]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "火人"
+icon = ExtResource("9_jcwdk")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=1792047303]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=2027817376]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=923441953]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=1924476837]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/火人" unique_id=1257135731]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="格伦" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=956863071]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=1565580788]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "格伦"
+icon = ExtResource("10_otu20")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=1163795690]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=150358863]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=531940068]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=422834879]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/格伦" unique_id=770354022]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="异空" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1819868463]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=581960449]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "异空"
+icon = ExtResource("11_uxgew")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=42262392]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=1776378588]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=1658600464]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=2116256411]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/异空" unique_id=835314886]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="大使" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=634231257]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=1653719535]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "大使"
+icon = ExtResource("12_nt8mn")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=1719898691]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=1934894705]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=1013823137]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=1040034198]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/大使" unique_id=826591141]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="利爪" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1777797926]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=166817959]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "利爪"
+icon = ExtResource("13_lrtms")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=828936060]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=1703664995]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=2018309230]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=2101947482]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/利爪" unique_id=1637431682]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="章鱼" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1924304681]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=371840389]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "章鱼"
+icon = ExtResource("14_p6y5l")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=1385712497]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=296663498]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=515156248]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=2007751824]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/章鱼" unique_id=1243976527]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="机器" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=605450332]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=218384868]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "机器"
+icon = ExtResource("15_7e26a")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=2069193635]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=279412027]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=1913642905]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=529679111]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/机器" unique_id=759613163]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="女王" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=2061839377]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=5604814]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "女王"
+icon = ExtResource("16_3nykb")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=1209293384]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=139697525]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=545312173]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=1573487006]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/女王" unique_id=1551105485]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="智械" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1086640596]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=2144473767]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "智械"
+icon = ExtResource("17_etedo")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=63103650]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=253279067]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=888912091]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=1386171015]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/智械" unique_id=1896033490]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="主角" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1337768550]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=708598895]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "主角"
+icon = ExtResource("18_pulkf")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=595736906]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=1959618727]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=95718049]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=2013058164]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/主角" unique_id=1631569082]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="巨人" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2" unique_id=1812535710]
+layout_mode = 2
+
+[node name="Label" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=288377475]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "巨人"
+icon = ExtResource("19_5f1xm")
+flat = true
+alignment = 0
+expand_icon = true
+
+[node name="Label2" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=2108959511]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=1241944640]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=1435746975]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=1479579309]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/Panel/MarginContainer/VBoxContainer2/巨人" unique_id=1144191229]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button_close" type="Button" parent="MarginContainer/Panel" unique_id=751695321]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -8.0
+offset_bottom = 8.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "×"
+
+[connection signal="button_down" from="MarginContainer/Panel/Button_close" to="." method="_on_button_close_button_down"]

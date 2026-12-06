@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ActionConfig" format=3 uid="uid://bft63nt5elwd2"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_hh65w"]
+[ext_resource type="Script" uid="uid://blak54pvs128s" path="res://Pro/Scripts/Config/Effect/resource_gain_config.gd" id="2_duk77"]
+[ext_resource type="Script" uid="uid://it30j1bhtbrf" path="res://Pro/Scripts/Config/Action/action_config.gd" id="3_6el3m"]
+
+[sub_resource type="Resource" id="Resource_lwrki"]
+script = ExtResource("2_duk77")
+resource_gain = Dictionary[int, int]({
+0: 2,
+3: 1
+})
+metadata/_custom_type_script = "uid://blak54pvs128s"
+
+[resource]
+script = ExtResource("3_6el3m")
+id = 10
+action_type = 15
+is_qic_action = true
+name = "2c1q 2k"
+action_area = 1
+cost = Dictionary[int, int]({
+2: 2
+})
+effect_config = Array[ExtResource("1_hh65w")]([SubResource("Resource_lwrki")])
+metadata/_custom_type_script = "uid://it30j1bhtbrf"

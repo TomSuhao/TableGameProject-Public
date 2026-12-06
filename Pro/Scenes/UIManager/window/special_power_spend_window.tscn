@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dq8q6iydnkrpp"]
+
+[ext_resource type="Script" uid="uid://t7ueq5nouor8" path="res://Pro/Scripts/UIManager/RequestWindow/special_power_spend_window.gd" id="1_dre0n"]
+[ext_resource type="Texture2D" uid="uid://gxeo83jef2bx" path="res://Assets/Images/资源/11.png" id="2_dre0n"]
+[ext_resource type="Texture2D" uid="uid://ccv77x2qsqk4u" path="res://Assets/Images/资源/19.png" id="2_ei6c6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qksc1"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 1)
+
+[node name="SpecialPowerSpendWindow" type="Control" unique_id=271578627]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -75.0
+offset_right = 300.0
+offset_bottom = 75.0
+grow_vertical = 2
+script = ExtResource("1_dre0n")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1582583792]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=954214727]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qksc1")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=1388117423]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=526189967]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=1807282798]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+alignment = 1
+
+[node name="special_first_container" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1811846341]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="TextureButton2" type="TextureButton" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer/special_first_container" unique_id=981348145]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("2_ei6c6")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="normal_first_container" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1828485693]
+layout_mode = 2
+size_flags_horizontal = 6
+
+[node name="TextureButton" type="TextureButton" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer/normal_first_container" unique_id=1431391876]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+texture_normal = ExtResource("2_dre0n")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Button" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer/VBoxContainer" unique_id=445884924]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="Button_special" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Button" unique_id=634573095]
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "stone"
+
+[node name="Button_normal" type="Button" parent="MarginContainer/Panel/MarginContainer/VBoxContainer/Button" unique_id=1245413532]
+custom_minimum_size = Vector2(80, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "power"
+
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Button/Button_special" to="." method="_on_button_special_button_down"]
+[connection signal="button_down" from="MarginContainer/Panel/MarginContainer/VBoxContainer/Button/Button_normal" to="." method="_on_button_normal_button_down"]

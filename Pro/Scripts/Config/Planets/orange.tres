@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlanetConfig" format=3 uid="uid://bbnn8s1wy5nx3"]
+
+[ext_resource type="Texture2D" uid="uid://cqn4phcew26s" path="res://Assets/Images/星球/5.png" id="1_n67ha"]
+[ext_resource type="Script" uid="uid://g2mtpxdvg5te" path="res://Pro/Scripts/Config/Planets/planet_config.gd" id="2_c3b66"]
+
+[resource]
+script = ExtResource("2_c3b66")
+nanme = "橙星"
+planet_type = 2
+icon = ExtResource("1_n67ha")
+map_size = Vector2(100, 80)
+color = Color(1, 0.5568628, 0, 1)
+metadata/_custom_type_script = "uid://g2mtpxdvg5te"

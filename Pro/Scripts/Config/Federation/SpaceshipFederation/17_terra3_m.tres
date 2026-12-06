@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="FederationConfig" format=3 uid="uid://bnf77vreewslm"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_ipr3m"]
+[ext_resource type="Script" uid="uid://dix1ddiiiye2c" path="res://Pro/Scripts/Config/Effect/special_miner_config.gd" id="2_oa6h1"]
+[ext_resource type="Texture2D" uid="uid://7i020mqhfky7" path="res://Assets/Images/联邦标记/24.png" id="3_44hg0"]
+[ext_resource type="Script" uid="uid://buw3w6oqf7s5b" path="res://Pro/Scripts/Config/Federation/federation_config.gd" id="3_rq06s"]
+[ext_resource type="Texture2D" uid="uid://dln278jil1tdn" path="res://Assets/Images/联邦标记/4.png" id="4_ocpdj"]
+
+[sub_resource type="Resource" id="Resource_q53nb"]
+script = ExtResource("2_oa6h1")
+terra_free = 3
+miner_free = true
+metadata/_custom_type_script = "uid://dix1ddiiiye2c"
+
+[resource]
+script = ExtResource("3_rq06s")
+id = 17
+federation_type = 12
+name = "terra3_m"
+is_available = true
+effect_config = Array[ExtResource("1_ipr3m")]([SubResource("Resource_q53nb")])
+amount = 1
+federation_area = 1
+icon = ExtResource("3_44hg0")
+icon_back = ExtResource("4_ocpdj")
+metadata/_custom_type_script = "uid://buw3w6oqf7s5b"

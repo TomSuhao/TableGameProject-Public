@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="AdditionTechBoardConfig" format=3 uid="uid://bbpf17se3sxkr"]
+
+[ext_resource type="Texture2D" uid="uid://bhvbxdlt4tbqa" path="res://Assets/Images/其他/httpssteamusercontentaakamaihdnetugc25170195308754507590BB3B0E71CE0A424FFDB522DCBD19BD4D181C587.png" id="1_4fyut"]
+[ext_resource type="Script" uid="uid://bh3u17ouelu1q" path="res://Pro/Scripts/Config/ResearchBoard/AdditionTechBoard/addition_tech_board_config.gd" id="1_rr3wp"]
+
+[resource]
+script = ExtResource("1_rr3wp")
+name = "25VP"
+board_type = 1
+value = 25
+icon = ExtResource("1_4fyut")
+metadata/_custom_type_script = "uid://bh3u17ouelu1q"

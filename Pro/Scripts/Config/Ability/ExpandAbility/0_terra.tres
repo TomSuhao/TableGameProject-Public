@@ -1,0 +1,7 @@
+[gd_resource type="Resource" format=3 uid="uid://st32xytkbjxi"]
+
+[ext_resource type="Script" uid="uid://b08hihcny0rau" path="res://Pro/Scripts/Config/Ability/ExpandAbility/set_up_level.gd" id="1_iiea4"]
+
+[resource]
+script = ExtResource("1_iiea4")
+metadata/_custom_type_script = "uid://b08hihcny0rau"

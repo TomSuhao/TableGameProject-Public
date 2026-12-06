@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="BuildingBoardConfig" format=3 uid="uid://b2xv4eaeo8i2y"]
+
+[ext_resource type="Resource" uid="uid://cf8hxugywylw8" path="res://Pro/Scripts/Config/Action/BuildingAction/50_q.tres" id="1_igrva"]
+[ext_resource type="Script" uid="uid://b0xepaui2jck2" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/building_board_config.gd" id="2_34kpr"]
+[ext_resource type="Texture2D" uid="uid://be3bpnfrsf2c0" path="res://Assets/Images/种族学院收入/14.png" id="2_fxtc4"]
+[ext_resource type="Texture2D" uid="uid://dhlsf7mewsv22" path="res://Assets/Images/种族矿场收入/14.png" id="3_bm8fx"]
+[ext_resource type="Texture2D" uid="uid://cfodlke8dbucv" path="res://Assets/Images/种族要塞收入/14.png" id="4_3f5wt"]
+[ext_resource type="Texture2D" uid="uid://be136qfqv7kmo" path="res://Assets/Images/种族实验室收入/14.png" id="5_t8dpx"]
+[ext_resource type="Texture2D" uid="uid://coxnabkpx66li" path="res://Assets/Images/种族交易中心收入/14.png" id="7_knqt2"]
+
+[resource]
+script = ExtResource("2_34kpr")
+id = 15
+description = "智械建筑面板"
+base_resource = Dictionary[int, int]({
+0: 15,
+1: 4,
+2: 2,
+3: 1,
+5: 10
+})
+base_power = Dictionary[int, int]({
+0: 4,
+1: 2
+})
+base_income = Dictionary[int, int]({
+1: 1,
+2: 1
+})
+miner_income = Dictionary[int, Array]({
+1: [1, 1, 0, 1, 1, 1, 1, 1]
+})
+trading_center_income = Dictionary[int, Array]({
+0: [3, 4, 4, 5]
+})
+research_lab_income = Dictionary[int, Array]({
+2: [1, 1, 1]
+})
+academies_income = Dictionary[int, int]({
+2: 2
+})
+academies_aciton = ExtResource("1_igrva")
+planetary_institue_income = Dictionary[int, int]({
+5: 4,
+6: 1
+})
+academies_base_building = 2
+planetary_institue_base_building = 1
+free_building_placed = Dictionary[int, int]({
+3: 1
+})
+miner_income_icon = ExtResource("3_bm8fx")
+trading_center_income_icon = ExtResource("7_knqt2")
+research_lab_income_icon = ExtResource("5_t8dpx")
+academies_income_icon = ExtResource("2_fxtc4")
+planetary_institue_income_icon = ExtResource("4_3f5wt")
+metadata/_custom_type_script = "uid://b0xepaui2jck2"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ExchangeConfig" format=3 uid="uid://d1vtoelqsi86h"]
+
+[ext_resource type="Texture2D" uid="uid://d31rax7odcwyo" path="res://Assets/Images/快速行动/21.png" id="1_s1yxb"]
+[ext_resource type="Script" uid="uid://04la8rpf5r6w" path="res://Pro/Scripts/Config/Exchange/exchange_config.gd" id="2_f36lj"]
+
+[resource]
+script = ExtResource("2_f36lj")
+id = 22
+name = "brain_stone_3c"
+cost = Dictionary[int, int]({
+4: 3
+})
+gain = Dictionary[int, int]({
+0: 3
+})
+icon = ExtResource("1_s1yxb")
+metadata/_custom_type_script = "uid://04la8rpf5r6w"

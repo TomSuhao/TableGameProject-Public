@@ -1,0 +1,8 @@
+[gd_resource type="Resource" format=3 uid="uid://lrbvpbab26gi"]
+
+[ext_resource type="Script" uid="uid://dbwot548atlfb" path="res://Pro/Scripts/Config/Ability/ModifyAbility/ring_power.gd" id="1_eoi5d"]
+
+[resource]
+script = ExtResource("1_eoi5d")
+power_value = 2
+id = 25

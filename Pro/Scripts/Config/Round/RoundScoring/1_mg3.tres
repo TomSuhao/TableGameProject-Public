@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="RoundScoringConfig" format=3 uid="uid://yejb1b7r643v"]
+
+[ext_resource type="Script" uid="uid://dlvuehrsyjbry" path="res://Pro/Scripts/Config/Effect/score_effect_config.gd" id="1_34rhv"]
+[ext_resource type="Script" uid="uid://jrlplm5ysvuv" path="res://Pro/Scripts/Config/Round/RoundScoring/round_scoring_config.gd" id="2_j5sgp"]
+[ext_resource type="Texture2D" uid="uid://c7sqx1youdhd0" path="res://Assets/Images/回合计分/9.png" id="2_t6lxi"]
+[ext_resource type="Texture2D" uid="uid://8c2yvgw0nxls" path="res://Assets/Images/回合计分/0.png" id="3_xve83"]
+
+[sub_resource type="Resource" id="Resource_fxer4"]
+script = ExtResource("1_34rhv")
+condition = 5
+way = 1
+resource_type = 4
+count_value = 3
+metadata/_custom_type_script = "uid://dlvuehrsyjbry"
+
+[resource]
+script = ExtResource("2_j5sgp")
+id = 1
+round_type = 1
+effect_config = SubResource("Resource_fxer4")
+icon = ExtResource("2_t6lxi")
+icon_back = ExtResource("3_xve83")
+metadata/_custom_type_script = "uid://jrlplm5ysvuv"

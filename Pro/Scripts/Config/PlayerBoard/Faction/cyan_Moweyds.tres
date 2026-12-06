@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FactionConfig" format=3 uid="uid://cqmney0d7esou"]
+
+[ext_resource type="Resource" uid="uid://c3o6q0o47vj8r" path="res://Pro/Scripts/Config/PlayerBoard/BuildingBoard/cyan_Moweyds.tres" id="1_xjeh1"]
+[ext_resource type="Script" uid="uid://cu2vl1dxuenpy" path="res://Pro/Scripts/Config/Ability/ability_config.gd" id="2_rfgmp"]
+[ext_resource type="Resource" uid="uid://uifxdwrtrndf" path="res://Pro/Scripts/Config/Ability/ExpandAbility/3_gaia.tres" id="3_o5spg"]
+[ext_resource type="Resource" uid="uid://brsdsicqqovg2" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/cyan_Moweyds.tres" id="3_rfgmp"]
+[ext_resource type="Script" uid="uid://cwgofsrk08u51" path="res://Pro/Scripts/Config/PlayerBoard/Faction/faction_config.gd" id="4_0wdve"]
+[ext_resource type="Resource" uid="uid://cjch5dsg061bx" path="res://Pro/Scripts/Config/Ability/ExpandAbility/15_gaia_federation.tres" id="4_21mub"]
+[ext_resource type="Resource" uid="uid://lrbvpbab26gi" path="res://Pro/Scripts/Config/Ability/ModifyAbility/25_ring.tres" id="5_0wdve"]
+[ext_resource type="Resource" uid="uid://bn6witwycvli5" path="res://Pro/Scripts/Config/PlayerBoard/TerraformingBoard/cyan_Moweyds.tres" id="5_o5spg"]
+[ext_resource type="Texture2D" uid="uid://dq1n0602lal3u" path="res://Assets/Images/种族头像/17.png" id="6_21mub"]
+
+[resource]
+script = ExtResource("4_0wdve")
+id = 16
+name = "主角"
+description = "主角种族"
+faction_type = 16
+planetary_institue = ExtResource("3_rfgmp")
+terraforming_board = ExtResource("5_o5spg")
+building_board = ExtResource("1_xjeh1")
+facton_ability = Array[ExtResource("2_rfgmp")]([ExtResource("3_o5spg"), ExtResource("4_21mub"), ExtResource("5_0wdve")])
+icon = ExtResource("6_21mub")
+metadata/_custom_type_script = "uid://cwgofsrk08u51"

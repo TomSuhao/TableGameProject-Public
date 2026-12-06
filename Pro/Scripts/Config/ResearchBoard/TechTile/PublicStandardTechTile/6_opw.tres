@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="TechTileConfig" format=3 uid="uid://plgubgq1wsfi"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_xsvi2"]
+[ext_resource type="Script" uid="uid://dovgp1oqybe3a" path="res://Pro/Scripts/Config/Effect/income_effect_config.gd" id="2_j6g0a"]
+[ext_resource type="Texture2D" uid="uid://dsjxvh2xbbppy" path="res://Assets/Images/标准科技板/1.png" id="3_j6g0a"]
+[ext_resource type="Script" uid="uid://cxdsblxm5xcpj" path="res://Pro/Scripts/Config/ResearchBoard/TechTile/tech_tile_config.gd" id="3_kcndh"]
+
+[sub_resource type="Resource" id="Resource_5kkff"]
+script = ExtResource("2_j6g0a")
+income = Dictionary[int, int]({
+1: 1,
+5: 1
+})
+metadata/_custom_type_script = "uid://dovgp1oqybe3a"
+
+[resource]
+script = ExtResource("3_kcndh")
+id = 6
+name = "+op↑"
+tech_tile_type = 2
+effect_config = Array[ExtResource("1_xsvi2")]([SubResource("Resource_5kkff")])
+icon = ExtResource("3_j6g0a")
+metadata/_custom_type_script = "uid://cxdsblxm5xcpj"

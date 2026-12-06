@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InterspaceConfig" load_steps=2 format=3 uid="uid://bfrlycwrhrwve"]
+
+[ext_resource type="Script" uid="uid://dhqt6n6xqiwqn" path="res://Pro/Scripts/Config/MapBoard/Interspace/Interspace_config.gd" id="1_861cv"]
+
+[resource]
+script = ExtResource("1_861cv")
+number = 3
+tile_type = 2
+spaceship_type = 3
+metadata/_custom_type_script = "uid://dhqt6n6xqiwqn"

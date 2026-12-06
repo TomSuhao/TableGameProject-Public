@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PlanetaryInstitueConfig" format=3 uid="uid://c3dltydrfyjqp"]
+
+[ext_resource type="Script" uid="uid://bga5wuate31u1" path="res://Pro/Scripts/Config/Effect/base_effect_config.gd" id="1_g47ge"]
+[ext_resource type="Script" uid="uid://tkt0b5mpibwj" path="res://Pro/Scripts/Config/Effect/special_award_config.gd" id="2_q7lad"]
+[ext_resource type="Script" uid="uid://bm2t4n5nybjov" path="res://Pro/Scripts/Config/PlayerBoard/PlanetaryInstitue/planetary_institue_config.gd" id="4_ud6k6"]
+
+[sub_resource type="Resource" id="Resource_g47ge"]
+script = ExtResource("2_q7lad")
+metadata/_custom_type_script = "uid://tkt0b5mpibwj"
+
+[resource]
+script = ExtResource("4_ud6k6")
+id = 17
+description = "巨人要塞"
+effect_config = Array[ExtResource("1_g47ge")]([SubResource("Resource_g47ge")])
+metadata/_custom_type_script = "uid://bm2t4n5nybjov"
