@@ -10,6 +10,7 @@
 # Temporary files created while replacing native plugin binaries.
 ~*
 *.TMP
+*.tmp
 
 # Godot-specific ignores
 .import/
